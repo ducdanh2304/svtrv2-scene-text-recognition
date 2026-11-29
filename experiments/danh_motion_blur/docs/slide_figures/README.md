@@ -12,6 +12,7 @@ Open the PNG files directly or insert them into a slide deck. Each is 16:9.
 | `06_iiit5k_real_crops_blur.png` | Four real IIIT5K test crops with demonstrative motion blur |
 | `07_real_ocr_predictions.png` | Real B0/S2_AUG/A1+A2+A3 predictions on four selected real crops |
 | `08_adapter_paper_style_explained.png` | Paper-style view of A1+A2+A3 placement, internal residual block, and real feature changes |
+| `09_adapter_manual_calculation.png` | Enlarged adapter block with a six-step hand calculation below |
 
 **Figure 06 is an input illustration, not a per-image recognition result.**
 The original crops `test/1002_1.png`, `test/1002_2.png`, `test/101_2.png`,
@@ -90,3 +91,17 @@ and `adapter_feature_maps_channel_audit.json`.
 `capture_adapter_feature_maps.py` regenerates them using the Danh inference
 API and the exported weights. `make_adapter_paper_figure.py` regenerates the
 PNG from those arrays. No model weights are included here.
+
+## Figure 09: teaching calculation
+
+The upper panel enlarges the adapter block from figure 08 and uses the same
+genuine A1 before/after feature maps. The lower panel is a **separate toy
+calculation** with an invented one-channel five-position input
+`F=[0,0,4,0,0]`, an invented horizontal filter
+`k=[0,0.25,0.5,0.25,0]`, invented down/up weights `0.5` and `0.4`,
+zero biases, and simplified GroupNorm affine parameters `gamma=1, beta=0`.
+It ignores the tiny numerical epsilon to keep the arithmetic readable.
+The final `4.09693` is **not** a measured feature from the checkpoint.
+`adapter_toy_arithmetic_audit.json` contains the computed intermediate
+values; `make_adapter_hand_calculation.py` recomputes and checks them before
+drawing the slide.

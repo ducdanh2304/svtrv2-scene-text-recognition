@@ -1,0 +1,43 @@
+{
+  "toy_only": true,
+  "F": [
+    0.0,
+    0.0,
+    4.0,
+    0.0,
+    0.0
+  ],
+  "groupnorm_assumptions": {
+    "gamma": 1,
+    "beta": 0,
+    "epsilon_ignored": true
+  },
+  "mean": 0.8,
+  "variance": 2.560000000000001,
+  "std": 1.6000000000000003,
+  "normalized": [
+    -0.49999999999999994,
+    -0.49999999999999994,
+    1.9999999999999998,
+    -0.49999999999999994,
+    -0.49999999999999994
+  ],
+  "depthwise_kernel": [
+    0.0,
+    0.25,
+    0.5,
+    0.25,
+    0.0
+  ],
+  "depthwise_bias": 0,
+  "depthwise_center": 0.7499999999999999,
+  "down_weight": 0.5,
+  "down_bias": 0,
+  "down_result": 0.37499999999999994,
+  "normal_cdf_at_down_result": 0.6461697666727237,
+  "gelu_result": 0.24231366250227138,
+  "up_weight": 0.4,
+  "up_bias": 0,
+  "delta_center": 0.09692546500090855,
+  "output_center": 4.096925465000909
+}
