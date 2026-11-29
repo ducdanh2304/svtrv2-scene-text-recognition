@@ -102,6 +102,13 @@ calculation** with an invented one-channel five-position input
 zero biases, and simplified GroupNorm affine parameters `gamma=1, beta=0`.
 It ignores the tiny numerical epsilon to keep the arithmetic readable.
 The final `4.09693` is **not** a measured feature from the checkpoint.
+In the full model, `F` and `F'` are tensors with the same shape; `4.09693`
+is only one scalar at the center of a five-position toy row. The pictured
+A1 tensor has shape `1×128×10×28`; each colored heatmap is its channel-mean
+absolute magnitude, not the entire tensor. The illustrative filter values
+`[0,0.25,0.5,0.25,0]` were chosen for arithmetic, whereas the actual
+depthwise 1×5 coefficients are trainable parameters learned from the OCR
+training loss. They are not the kernel used to synthesize input motion blur.
 `adapter_toy_arithmetic_audit.json` contains the computed intermediate
 values; `make_adapter_hand_calculation.py` recomputes and checks them before
 drawing the slide.

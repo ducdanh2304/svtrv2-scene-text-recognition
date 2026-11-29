@@ -77,7 +77,7 @@ def main():
     # Expanded version of panel (b) in Figure 08.
     box(d,(70,225,3130,800),outline=EDGE,r=28)
     text(d,105,250,'(a) Phóng to adapter A1 (A2/A3 có cùng cấu trúc)',43,BLUE,True)
-    text(d,107,325,'Hai bản đồ màu là feature thật trước / sau A1 từ checkpoint; chúng dùng chung thang màu.',27,MUTED)
+    text(d,107,325,"F và F' ở A1 là tensor 1×128×10×28; hai ảnh màu lấy trung bình độ lớn qua 128 kênh, cùng thang màu.",27,MUTED)
     box(d,(115,405,410,605),GRAY,r=12)
     im.paste(heatmap(a,maximum),(128,425));center(d,263,614,'F gốc',27,INK,True)
     modules=[(500,735,'Chuẩn hóa',GRAY),(825,1155,'Lọc ngang 1 × 5',ORANGE_LIGHT),
@@ -105,15 +105,16 @@ def main():
     # Fully explicit toy calculation.
     box(d,(70,835,3130,1690),outline=EDGE,r=28)
     text(d,105,858,'(b) Bài tính tay tại vị trí giữa của 5 ô feature',43,BLUE,True)
-    text(d,107,927,'Tự đặt trọng số để học phép tính: k = [0; 0,25; 0,5; 0,25; 0], nén = 0,5, mở = 0,4; mọi bias = 0.',28,ORANGE)
+    text(d,107,915,"F và F' là cả tensor; ở đây chỉ lấy 5 ô của 1 kênh, rồi tính giá trị ô giữa.",27,INK)
+    text(d,107,953,'k = [0; 0,25; 0,5; 0,25; 0] là trọng số lọc do mình đặt cho ví dụ; trọng số thật được học khi train.',25,ORANGE)
     positions=[(100,1080),(1110,2090),(2120,3100)]
     y1,y2=995,1320
-    card(d,*positions[0],y1,y2,1,'F gốc và chuẩn hóa',[
+    card(d,*positions[0],y1,y2,1,'Một hàng F và chuẩn hóa',[
         'F = [0; 0; 4; 0; 0]',
         'μ = 4 ÷ 5 = 0,8',
         'σ² = [4×0,8² + 3,2²] ÷ 5 = 2,56',
         'σ = 1,6;  Z = (F - μ) ÷ σ'],result='Z = [-0,5; -0,5; 2; -0,5; -0,5]')
-    card(d,*positions[1],y1,y2,2,'Lọc ngang tại ô giữa',[
+    card(d,*positions[1],y1,y2,2,'Lọc ngang bằng trọng số k',[
         'U = 0×(-0,5) + 0,25×(-0,5)',
         '    + 0,5×2 + 0,25×(-0,5)',
         '    + 0×(-0,5)',
@@ -131,11 +132,11 @@ def main():
         'Trọng số mở kênh minh họa: 0,4.',
         'ΔF = 0,4 × G + bias',
         'ΔF = 0,4 × 0,24231 + 0'],result=f'ΔF ~ {delta:.5f}'.replace('.',','))
-    card(d,*positions[2],y1b,y2b,6,'Cộng với F gốc',[
-        'Ô giữa ban đầu có F = 4.',
-        'F mới = F gốc + phần sửa',
-        'F mới = 4 + 0,09692'],fill=TEAL_LIGHT,
-        result=f'F mới ~ {out:.5f}'.replace('.',','))
+    card(d,*positions[2],y1b,y2b,6,'Cộng vào ô gốc',[
+        "F' là cả tensor, cùng kích thước F.",
+        "Ô giữa: F' = F gốc + ΔF",
+        "Ô giữa: 4 + 0,09692"],fill=TEAL_LIGHT,
+        result=f'Chỉ ô giữa F\' ~ {out:.5f}'.replace('.',','))
 
     text(d,80,1732,'Chú ý: hệ số đặt để minh họa, không lấy từ checkpoint. A1 thật có 128 kênh và nén còn 32; A2/A3 có 256 kênh và nén còn 64.',24,MUTED)
     im.save(HERE/'09_adapter_manual_calculation.png',optimize=True)
