@@ -1,0 +1,53 @@
+{
+  "image": "IIIT5K test/101_2.png",
+  "ground_truth": "CHANNEL",
+  "blur": {
+    "length_frac": 0.31765,
+    "angle_deg": 120
+  },
+  "checkpoint_sha256": {
+    "b0_rctc": "3ec59b8b81ec84d2abf07b3156cb771949c7e255d7acd40563028b1414abc611",
+    "s2_aug": "3b98ad3307291b0ded8ba6ae5dab13ddb93e60cd06eb063237024ef3cc3bfe75",
+    "adapter_a123": "316d2a04c9b24c3697cf9e5dfdcb86bf449b05a8791041b084bb6da32c5e7a69"
+  },
+  "predictions": {
+    "b0": {
+      "text": "CHANNEA",
+      "confidence": 0.6725424528121948
+    },
+    "a123": {
+      "text": "CHANNEL",
+      "confidence": 0.877351701259613
+    }
+  },
+  "feature_stats": {
+    "A1": {
+      "shape": [
+        1,
+        128,
+        10,
+        28
+      ],
+      "relative_l2_delta": 0.3376600742340088
+    },
+    "A2": {
+      "shape": [
+        1,
+        256,
+        5,
+        28
+      ],
+      "relative_l2_delta": 0.24657827615737915
+    },
+    "A3": {
+      "shape": [
+        1,
+        256,
+        5,
+        28
+      ],
+      "relative_l2_delta": 0.09307312220335007
+    }
+  },
+  "map_definition": "mean absolute activation over channels; delta = adapter output - input"
+}

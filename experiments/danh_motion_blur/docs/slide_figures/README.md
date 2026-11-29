@@ -11,6 +11,7 @@ Open the PNG files directly or insert them into a slide deck. Each is 16:9.
 | `05_adapter_a123_architecture.png` | Separate A1+A2+A3 experiment; not part of the final E2E |
 | `06_iiit5k_real_crops_blur.png` | Four real IIIT5K test crops with demonstrative motion blur |
 | `07_real_ocr_predictions.png` | Real B0/S2_AUG/A1+A2+A3 predictions on four selected real crops |
+| `08_adapter_paper_style_explained.png` | Paper-style view of A1+A2+A3 placement, internal residual block, and real feature changes |
 
 **Figure 06 is an input illustration, not a per-image recognition result.**
 The original crops `test/1002_1.png`, `test/1002_2.png`, `test/101_2.png`,
@@ -64,3 +65,28 @@ Kaggle dataset version 1 with
 The exporter verified SHA256 of both sources and checked every inner entry
 of the Kaggle checkpoint archive before strict loading. Model weights are
 excluded from this folder, as required by the repository policy.
+
+## Figure 08: feature-level explanation
+
+Panel (a) marks three post-stage adapters in the frozen SVTRv2-T/RCTC model.
+Panel (b) expands the exact residual operation implemented in
+`inference/model.py`: GroupNorm(1,C), horizontal depthwise convolution 1×5,
+1×1 channel reduction, GELU, 1×1 expansion, then addition to the input.
+The expansion layer is zero-initialized. The before/after heatmaps are real
+mean-absolute feature activations at A1 on the selected IIIT5K `CHANNEL` crop.
+Both use the same color scale.
+
+Panel (c) shows the actual model outputs for a fixed illustrative blur of
+that crop: B0 `CHANNEA`; A1+A2+A3 `CHANNEL` (ground truth `CHANNEL`).
+The three heatmaps show mean absolute adapter changes, `|F'−F|`, averaged
+over channels. Each change map is scaled separately for display. The values
+33.8%, 24.7%, and 9.3% are **relative L2 feature change**
+`||F'−F||₂ / ||F||₂` at A1, A2, and A3; they are not OCR accuracy or pixels
+recovered. This one selected example cannot establish which adapter caused
+the corrected word or estimate dataset-level performance.
+
+The arrays and checkpoint hashes are in `adapter_feature_maps_channel.npz`
+and `adapter_feature_maps_channel_audit.json`.
+`capture_adapter_feature_maps.py` regenerates them using the Danh inference
+API and the exported weights. `make_adapter_paper_figure.py` regenerates the
+PNG from those arrays. No model weights are included here.
