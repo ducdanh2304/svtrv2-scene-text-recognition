@@ -10,6 +10,7 @@ Open the PNG files directly or insert them into a slide deck. Each is 16:9.
 | `04_s2_paired_outcomes.png` | Real paired fixed/broken counts versus B0 |
 | `05_adapter_a123_architecture.png` | Separate A1+A2+A3 experiment; not part of the final E2E |
 | `06_iiit5k_real_crops_blur.png` | Four real IIIT5K test crops with demonstrative motion blur |
+| `07_real_ocr_predictions.png` | Real B0/S2_AUG/A1+A2+A3 predictions on four selected real crops |
 
 **Figure 06 is an input illustration, not a per-image recognition result.**
 The original crops `test/1002_1.png`, `test/1002_2.png`, `test/101_2.png`,
@@ -34,3 +35,32 @@ The E2E numbers and architecture are described in the repository root README,
 `make_real_examples.py` regenerates figure 06 from `examples_source/` with
 Pillow, NumPy, OpenCV, and the included verbatim
 `motion_blur_aug_source.py` from the team's EXP-001 source.
+
+## Figure 07: actual model predictions
+
+The four examples are **selected after inspection**, so they demonstrate
+individual behavior and cannot estimate dataset accuracy. All three recognizers
+were correct on the original version of each crop. The same fixed illustrative
+blur (length `0.31765 × original crop height`, angle `120°`) was then applied
+to all three recognizers. Exact predictions and CTC confidence values are in
+`selected_demo_predictions.json`.
+
+| Ground truth | B0 on blur | S2_AUG on blur | A1+A2+A3 on blur |
+|---|---|---|---|
+| GABBANA | GAEBANA | GABBANA | GABBANA |
+| BANK | BAZ | BANK | BANZ |
+| CHANNEL | CHANNEA | CHANNEL | CHANNEL |
+| HERE | HERE | MERE | HERE |
+
+`run_selected_predictions.py` calls the [Danh inference API](../../inference/)
+to regenerate this JSON from the exported weights; `make_prediction_demo.py`
+regenerates figure 07 from the JSON and original image crops. Run the former
+with `--model-dir` pointing to the exported `b0_rctc_state.pt`,
+`s2_aug_state.pt`, and `adapter_a123_state.pt`, and `--openocr-root` pointing
+to OpenOCR commit `1ccfc6ee6161f7133b192e16af3a9265273997ba`.
+The weights were exported from the official B0 checkpoint and the team's
+Kaggle dataset version 1 with
+[`export_checkpoints.py`](../../inference/scripts/export_checkpoints.py).
+The exporter verified SHA256 of both sources and checked every inner entry
+of the Kaggle checkpoint archive before strict loading. Model weights are
+excluded from this folder, as required by the repository policy.

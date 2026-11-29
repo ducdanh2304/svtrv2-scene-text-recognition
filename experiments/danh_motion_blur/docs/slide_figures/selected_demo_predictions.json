@@ -1,0 +1,146 @@
+[
+  {
+    "filename": "100_2.png",
+    "truth": "GABBANA",
+    "length_frac": 0.31765,
+    "angle_deg": 120,
+    "predictions": {
+      "original": {
+        "b0": {
+          "text": "GABBANA",
+          "confidence": 0.9946692585945129
+        },
+        "s2_aug": {
+          "text": "GABBANA",
+          "confidence": 0.9989404678344727
+        },
+        "a123": {
+          "text": "GABBANA",
+          "confidence": 0.9955102205276489
+        }
+      },
+      "illustrative_strong": {
+        "b0": {
+          "text": "GAEBANA",
+          "confidence": 0.7790525555610657
+        },
+        "s2_aug": {
+          "text": "GABBANA",
+          "confidence": 0.9920918345451355
+        },
+        "a123": {
+          "text": "GABBANA",
+          "confidence": 0.823101818561554
+        }
+      }
+    }
+  },
+  {
+    "filename": "1016_2.png",
+    "truth": "BANK",
+    "length_frac": 0.31765,
+    "angle_deg": 120,
+    "predictions": {
+      "original": {
+        "b0": {
+          "text": "BANK",
+          "confidence": 0.997522234916687
+        },
+        "s2_aug": {
+          "text": "BANK",
+          "confidence": 0.9992607831954956
+        },
+        "a123": {
+          "text": "BANK",
+          "confidence": 0.9979254603385925
+        }
+      },
+      "illustrative_strong": {
+        "b0": {
+          "text": "BAZ",
+          "confidence": 0.5963189005851746
+        },
+        "s2_aug": {
+          "text": "BANK",
+          "confidence": 0.8269639611244202
+        },
+        "a123": {
+          "text": "BANZ",
+          "confidence": 0.8002911806106567
+        }
+      }
+    }
+  },
+  {
+    "filename": "101_2.png",
+    "truth": "CHANNEL",
+    "length_frac": 0.31765,
+    "angle_deg": 120,
+    "predictions": {
+      "original": {
+        "b0": {
+          "text": "CHANNEL",
+          "confidence": 0.9917870163917542
+        },
+        "s2_aug": {
+          "text": "CHANNEL",
+          "confidence": 0.9969140291213989
+        },
+        "a123": {
+          "text": "CHANNEL",
+          "confidence": 0.9956573843955994
+        }
+      },
+      "illustrative_strong": {
+        "b0": {
+          "text": "CHANNEA",
+          "confidence": 0.6725424528121948
+        },
+        "s2_aug": {
+          "text": "CHANNEL",
+          "confidence": 0.985298216342926
+        },
+        "a123": {
+          "text": "CHANNEL",
+          "confidence": 0.877351701259613
+        }
+      }
+    }
+  },
+  {
+    "filename": "140_2.png",
+    "truth": "HERE",
+    "length_frac": 0.31765,
+    "angle_deg": 120,
+    "predictions": {
+      "original": {
+        "b0": {
+          "text": "HERE",
+          "confidence": 0.9982675313949585
+        },
+        "s2_aug": {
+          "text": "HERE",
+          "confidence": 0.9736831784248352
+        },
+        "a123": {
+          "text": "HERE",
+          "confidence": 0.9989113807678223
+        }
+      },
+      "illustrative_strong": {
+        "b0": {
+          "text": "HERE",
+          "confidence": 0.8069047331809998
+        },
+        "s2_aug": {
+          "text": "MERE",
+          "confidence": 0.8924757838249207
+        },
+        "a123": {
+          "text": "HERE",
+          "confidence": 0.8656405806541443
+        }
+      }
+    }
+  }
+]
