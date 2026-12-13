@@ -1,0 +1,944 @@
+{
+  "blur_f008:160:original": {
+    "text": "tailgate",
+    "action_ms": 208.61378800009334,
+    "native_ms": 9.10200199996325,
+    "total_ms": 217.7157900000566,
+    "candidate_count": 6,
+    "candidates": [
+      "tailgate",
+      "talgate",
+      "tallgate",
+      "taillgate",
+      "tailigate",
+      "taalgate"
+    ]
+  },
+  "blur_f008:73:original": {
+    "text": "93",
+    "action_ms": 166.51855600002818,
+    "native_ms": 8.918344999983674,
+    "total_ms": 175.43690100001186,
+    "candidate_count": 6,
+    "candidates": [
+      "93",
+      "33",
+      "93e",
+      "83",
+      "n3",
+      "9"
+    ]
+  },
+  "blur_f008:122:original": {
+    "text": "one",
+    "action_ms": 190.71525100002873,
+    "native_ms": 9.850292000010086,
+    "total_ms": 200.56554300003882,
+    "candidate_count": 6,
+    "candidates": [
+      "one",
+      "rone",
+      "fone",
+      "sone",
+      "cone",
+      "hone"
+    ]
+  },
+  "blur_f008:89:original": {
+    "text": "062708",
+    "action_ms": 230.69337800006906,
+    "native_ms": 9.090552000088792,
+    "total_ms": 239.78393000015785,
+    "candidate_count": 6,
+    "candidates": [
+      "062708",
+      "06270",
+      "052708",
+      "062z08",
+      "06278",
+      "06708"
+    ]
+  },
+  "blur_f008:157:original": {
+    "text": "save",
+    "action_ms": 199.02922900018893,
+    "native_ms": 9.64989199997035,
+    "total_ms": 208.67912100015928,
+    "candidate_count": 6,
+    "candidates": [
+      "save",
+      "sove",
+      "sane",
+      "saye",
+      "saven",
+      "sae"
+    ]
+  },
+  "blur_f008:100:original": {
+    "text": "dog",
+    "action_ms": 156.28863199981424,
+    "native_ms": 8.201723999945898,
+    "total_ms": 164.49035599976014,
+    "candidate_count": 6,
+    "candidates": [
+      "dog",
+      "dogn",
+      "dag",
+      "dogs",
+      "dos",
+      "d0g"
+    ]
+  },
+  "blur_f008:101:original": {
+    "text": "road",
+    "action_ms": 193.26603900003647,
+    "native_ms": 8.558244999903764,
+    "total_ms": 201.82428399994023,
+    "candidate_count": 6,
+    "candidates": [
+      "road",
+      "rod",
+      "rood",
+      "koad",
+      "croad",
+      "r0ad"
+    ]
+  },
+  "blur_f008:16:original": {
+    "text": "monroe",
+    "action_ms": 223.04798000004666,
+    "native_ms": 8.954999000025055,
+    "total_ms": 232.00297900007172,
+    "candidate_count": 6,
+    "candidates": [
+      "monroe",
+      "monre",
+      "moroe",
+      "monro",
+      "monr0e",
+      "manroe"
+    ]
+  },
+  "blur_f018:177:original": {
+    "text": "fgalawfirm",
+    "action_ms": 242.7264280001964,
+    "native_ms": 9.536798999988605,
+    "total_ms": 252.263227000185,
+    "candidate_count": 4,
+    "candidates": [
+      "fgalawfirm",
+      "pgalawfirm",
+      "egalawfirm",
+      "fgalawfirn"
+    ]
+  },
+  "blur_f018:64:original": {
+    "text": "wwwcartoonstockcom",
+    "action_ms": 585.3039900000567,
+    "native_ms": 9.597300999985237,
+    "total_ms": 594.901291000042,
+    "candidate_count": 2,
+    "candidates": [
+      "wwwcartoonstockcom",
+      "wwwcartoonblockcom"
+    ]
+  },
+  "blur_f018:156:original": {
+    "text": "speech",
+    "action_ms": 219.58634599991456,
+    "native_ms": 8.468264999919484,
+    "total_ms": 228.05461099983404,
+    "candidate_count": 6,
+    "candidates": [
+      "speech",
+      "spech",
+      "speec",
+      "peech",
+      "speegh",
+      "speeh"
+    ]
+  },
+  "blur_f018:142:original": {
+    "text": "put",
+    "action_ms": 175.43791000002784,
+    "native_ms": 9.369204999984504,
+    "total_ms": 184.80711500001235,
+    "candidate_count": 5,
+    "candidates": [
+      "out",
+      "put",
+      "ouf",
+      "puf",
+      "but"
+    ]
+  },
+  "blur_f018:81:original": {
+    "text": "hoffman",
+    "action_ms": 218.59563499992873,
+    "native_ms": 9.404150999898775,
+    "total_ms": 227.9997859998275,
+    "candidate_count": 5,
+    "candidates": [
+      "hoffman",
+      "hofeman",
+      "roffman",
+      "hoefman",
+      "coffman"
+    ]
+  },
+  "blur_f018:160:original": {
+    "text": "taigate",
+    "action_ms": 215.5422929999986,
+    "native_ms": 9.93842200000472,
+    "total_ms": 225.48071500000333,
+    "candidate_count": 9,
+    "candidates": [
+      "taigate",
+      "tailgate",
+      "taigette",
+      "taigste",
+      "taigete",
+      "tailgatte",
+      "taiilgate",
+      "talgate",
+      "raigate"
+    ]
+  },
+  "blur_f018:70:original": {
+    "text": "with",
+    "action_ms": 197.17474800017953,
+    "native_ms": 9.61127199980183,
+    "total_ms": 206.78601999998136,
+    "candidate_count": 5,
+    "candidates": [
+      "with",
+      "wit",
+      "witk",
+      "vith",
+      "wich"
+    ]
+  },
+  "blur_f018:128:original": {
+    "text": "safe",
+    "action_ms": 196.50979600010032,
+    "native_ms": 8.322423999970852,
+    "total_ms": 204.83222000007117,
+    "candidate_count": 5,
+    "candidates": [
+      "safe",
+      "saff",
+      "sefe",
+      "sofe",
+      "sape"
+    ]
+  },
+  "blur_f030:87:original": {
+    "text": "807",
+    "action_ms": 187.94190499988872,
+    "native_ms": 9.93302799997764,
+    "total_ms": 197.87493299986636,
+    "candidate_count": 5,
+    "candidates": [
+      "807",
+      "607",
+      "007",
+      "8o7",
+      "407"
+    ]
+  },
+  "blur_f030:81:original": {
+    "text": "hoffman",
+    "action_ms": 214.46934300001885,
+    "native_ms": 9.033574000113731,
+    "total_ms": 223.50291700013258,
+    "candidate_count": 5,
+    "candidates": [
+      "hoffman",
+      "hofeman",
+      "hofman",
+      "hoefman",
+      "roffman"
+    ]
+  },
+  "blur_f030:73:original": {
+    "text": "93",
+    "action_ms": 189.12566900007732,
+    "native_ms": 9.31046999994578,
+    "total_ms": 198.4361390000231,
+    "candidate_count": 5,
+    "candidates": [
+      "93",
+      "98",
+      "99",
+      "33",
+      "83"
+    ]
+  },
+  "blur_f030:177:original": {
+    "text": "fgalawfirm",
+    "action_ms": 241.82488199994623,
+    "native_ms": 9.687464000080581,
+    "total_ms": 251.5123460000268,
+    "candidate_count": 4,
+    "candidates": [
+      "fgalawfirm",
+      "foalawfirm",
+      "pgalawfirm",
+      "poalawfirm"
+    ]
+  },
+  "blur_f030:71:original": {
+    "text": "com",
+    "action_ms": 201.72028999991198,
+    "native_ms": 9.141984000052616,
+    "total_ms": 210.8622739999646,
+    "candidate_count": 5,
+    "candidates": [
+      "com",
+      "con",
+      "comn",
+      "c0m",
+      "om"
+    ]
+  },
+  "blur_f030:100:original": {
+    "text": "dg",
+    "action_ms": 152.96604200011643,
+    "native_ms": 8.946466999987024,
+    "total_ms": 161.91250900010346,
+    "candidate_count": 4,
+    "candidates": [
+      "dg",
+      "dog",
+      "dig",
+      "ddg"
+    ]
+  },
+  "blur_f030:142:original": {
+    "text": "out",
+    "action_ms": 195.89341400001103,
+    "native_ms": 7.9581909999433265,
+    "total_ms": 203.85160499995436,
+    "candidate_count": 6,
+    "candidates": [
+      "of",
+      "out",
+      "ouf",
+      "or",
+      "put",
+      "ot"
+    ]
+  },
+  "blur_f030:122:original": {
+    "text": "one",
+    "action_ms": 198.3632359999774,
+    "native_ms": 10.029383000073722,
+    "total_ms": 208.39261900005113,
+    "candidate_count": 6,
+    "candidates": [
+      "one",
+      "hone",
+      "mone",
+      "dne",
+      "cone",
+      "ione"
+    ]
+  },
+  "iiit5k:102:original": {
+    "text": "this",
+    "action_ms": 197.91630800000348,
+    "native_ms": 8.065358999999717,
+    "total_ms": 205.9816670000032,
+    "candidate_count": 5,
+    "candidates": [
+      "this",
+      "thisn",
+      "thts",
+      "jhis",
+      "ihis"
+    ]
+  },
+  "iiit5k:2241:original": {
+    "text": "channel",
+    "action_ms": 284.48160500005315,
+    "native_ms": 9.557266999991043,
+    "total_ms": 294.0388720000442,
+    "candidate_count": 5,
+    "candidates": [
+      "channel",
+      "chanel",
+      "channeln",
+      "channei",
+      "channl"
+    ]
+  },
+  "iiit5k:683:original": {
+    "text": "reception",
+    "action_ms": 229.90116800002625,
+    "native_ms": 9.749004000013883,
+    "total_ms": 239.65017200004013,
+    "candidate_count": 6,
+    "candidates": [
+      "reception",
+      "receptin",
+      "recetion",
+      "regeption",
+      "receptiqn",
+      "reeption"
+    ]
+  },
+  "iiit5k:593:original": {
+    "text": "carter",
+    "action_ms": 209.83083799995939,
+    "native_ms": 8.327817000008508,
+    "total_ms": 218.1586549999679,
+    "candidate_count": 5,
+    "candidates": [
+      "carter",
+      "carte",
+      "garter",
+      "capter",
+      "cartar"
+    ]
+  },
+  "iiit5k:2292:original": {
+    "text": "tofu",
+    "action_ms": 179.99809700000924,
+    "native_ms": 8.592314999987138,
+    "total_ms": 188.59041199999638,
+    "candidate_count": 4,
+    "candidates": [
+      "tofu",
+      "tofui",
+      "toful",
+      "toru"
+    ]
+  },
+  "iiit5k:546:original": {
+    "text": "welcome",
+    "action_ms": 302.7621709999835,
+    "native_ms": 9.61864099997456,
+    "total_ms": 312.38081199995804,
+    "candidate_count": 5,
+    "candidates": [
+      "welcome",
+      "welcme",
+      "welcomes",
+      "welcom",
+      "welcomen"
+    ]
+  },
+  "iiit5k:1623:original": {
+    "text": "in",
+    "action_ms": 164.3092490000413,
+    "native_ms": 9.026223000034861,
+    "total_ms": 173.33547200007615,
+    "candidate_count": 5,
+    "candidates": [
+      "in",
+      "ine",
+      "n",
+      "on",
+      "nn"
+    ]
+  },
+  "iiit5k:2748:original": {
+    "text": "next",
+    "action_ms": 206.38870499999484,
+    "native_ms": 9.280648000014935,
+    "total_ms": 215.66935300000978,
+    "candidate_count": 6,
+    "candidates": [
+      "next",
+      "nex",
+      "nextn",
+      "nex7",
+      "net",
+      "nect"
+    ]
+  },
+  "ltb_clean_eval:377:controlled_blur": {
+    "text": "httpwwwseeliphotocapitalcom",
+    "action_ms": 1125.0863850000314,
+    "native_ms": 8.995772999924156,
+    "total_ms": 1134.0821579999556,
+    "candidate_count": 9,
+    "candidates": [
+      "httpwwwseephotocaptalcom",
+      "httpwwwseeliphotocapitalcom",
+      "httpwwwsaeliphotocaptalcom",
+      "httpwwwsaeliphotocapitalcom",
+      "httpwwwsellichcaptai",
+      "htpwwwseeliphotocapitalcom",
+      "httpwwwseeliphotocapicalcom",
+      "htpwwwseeliphotocaptalcom",
+      "httpwwwseelliphotocapitalcom"
+    ]
+  },
+  "ltb_clean_eval:2315:controlled_blur": {
+    "text": "",
+    "action_ms": 3321.0782079999035,
+    "native_ms": 9.7186560000182,
+    "total_ms": 3330.7968639999217,
+    "candidate_count": 10,
+    "candidates": [
+      "",
+      "360millionfamiliesofcommonctoicedonitassureaiotldonftcheatcutindryerpricefirsttderetoextreordinery",
+      "0nininiedermciettaedfdncefoanbepieindnetordie",
+      "100",
+      "360milionfamillesofcommonchoicedontassumeaotldontcheatcutindryerpricefirstdaretoextraordinary",
+      "360millionfamiliesofcommonctoicedonitassureaiotldonftcheatcutindryerpricefirsttderetoextreodinery",
+      "360millionfamilieofcommonchoicedotassureadonftcheatcutindryerpriceirtdaretoextraordinary",
+      "360millionfamifieldommonchoicedotsssureafdontutindryerpicefirstdavettoendsrdinary",
+      "360milionfamillesofcommonchoicedontassumeaiotfdontutindryerpricefirstdaretoextraordinary",
+      "360millionfamiliesofcommonctoicedonitassureaiotldonftcheatcutindryerpricefirstderetoextreordinery"
+    ]
+  },
+  "ltb_clean_eval:3772:controlled_blur": {
+    "text": "i",
+    "action_ms": 415.515361999951,
+    "native_ms": 8.08938499994838,
+    "total_ms": 423.60474699989936,
+    "candidate_count": 9,
+    "candidates": [
+      "was",
+      "i",
+      "",
+      "starbuckscoffee",
+      "wanas",
+      "wana",
+      "waeas",
+      "1",
+      "e"
+    ]
+  },
+  "ltb_clean_eval:4322:controlled_blur": {
+    "text": "afamedoratorandwriterfrederickdouglasswasakey",
+    "action_ms": 2679.4196849999707,
+    "native_ms": 11.133319000009578,
+    "total_ms": 2690.5530039999803,
+    "candidate_count": 5,
+    "candidates": [
+      "afamedoratorandwrerfrercolaswaskey",
+      "afamedoratorandwriterfrederickdouglasswasakey",
+      "afamedorawerfrk",
+      "afamedorandwriterfredoug",
+      "afamedorrwefrwke"
+    ]
+  },
+  "ltb_clean_eval:2235:controlled_blur": {
+    "text": "friderievsgvilllansistvdioantiovitatisdanigenalelartivaliberalivmmvsenmconstiiviemdcccnsnii",
+    "action_ms": 3970.47606000001,
+    "native_ms": 10.674111999946945,
+    "total_ms": 3981.150171999957,
+    "candidate_count": 11,
+    "candidates": [
+      "w",
+      "friderievsgvilnshistvdioanigvitatisdanigenalelartsalderalivapavsennconstiiviemdcconavs",
+      "wwwwswodgmicm",
+      "",
+      "animal",
+      "frideraievsgvilrnsiistvdioanhgvitalisdanigenaletartaalderalivapavsensconstitviemdconans",
+      "friderievsgvilnshistvdioanigvitatisdanigenalelartsalderalivapavsennconstiiviemdcavs",
+      "frideraievsgvilrnshistvdioanhgvitstisdanigenalllartaalberalivapmvsensconstitviemdconans",
+      "friderievsgvilllansistvdioantiovitatisdanigenalelartivaliberalivmmvsenmconstiiviemdcccnsnii",
+      "frideriessvillaandtydioantigvitatisdsnigenaletartivalireralivichesusconstiiviembronase",
+      "friderievsgvilrnshistvdicoanhgvitatisdanigenaletartivalireralivmmvsensconstitviemdconasii"
+    ]
+  },
+  "ltb_clean_eval:1038:controlled_blur": {
+    "text": "wwwmyspacecommarkwatsonthecomedian",
+    "action_ms": 890.2989410000828,
+    "native_ms": 10.1911320000454,
+    "total_ms": 900.4900730001282,
+    "candidate_count": 2,
+    "candidates": [
+      "wwwmyspacecommarkwatsonthecomedian",
+      "wwwmyspacecommarkwatso"
+    ]
+  },
+  "ltb_clean_eval:2271:controlled_blur": {
+    "text": "beimletztenmalritardandopocoapoco",
+    "action_ms": 1076.535075000038,
+    "native_ms": 11.918115999947076,
+    "total_ms": 1088.453190999985,
+    "candidate_count": 3,
+    "candidates": [
+      "beimlettenmalritardandopocoapoco",
+      "beimletztenmalritardandopocoapoco",
+      "beimletztenmalritardandop"
+    ]
+  },
+  "ltb_clean_eval:4016:controlled_blur": {
+    "text": "htpflickrcomphotosbrandonnguyenta",
+    "action_ms": 1130.4459980000274,
+    "native_ms": 8.443184000043402,
+    "total_ms": 1138.8891820000708,
+    "candidate_count": 11,
+    "candidates": [
+      "hpflickrcomphotostrandomgyenta",
+      "htpflickrcomphotosbrandonguyenta",
+      "hmpflickrcomphotostrandonnguayenta",
+      "htpflickrcomphotosbrandongyen",
+      "httpflickrcombranday",
+      "hmpflickrcomphotosbrandonnguyenta",
+      "htpflickrcomphotosbrandomgyen",
+      "hmpflickrcomphotosbrandonmguyenta",
+      "htpflickrcomphotosbrandonnguyenla",
+      "httpflickrcomphotosbrandonnguyenfla",
+      "htpflickrcomphotosbrandonnguyenta"
+    ]
+  },
+  "ltb_clean_eval:850:original": {
+    "text": "shannonpatrick17blogspotcom",
+    "action_ms": 845.5365800000436,
+    "native_ms": 9.052482000015516,
+    "total_ms": 854.5890620000591,
+    "candidate_count": 3,
+    "candidates": [
+      "shannonpatrick17blogspotcom",
+      "shannonpatrick17blogspot",
+      "shannonpatrik17blogspotcom"
+    ]
+  },
+  "ltb_clean_eval:4261:original": {
+    "text": "sabado28dejulioencortijobuenosaires",
+    "action_ms": 1068.452478999916,
+    "native_ms": 10.79303999995318,
+    "total_ms": 1079.245518999869,
+    "candidate_count": 3,
+    "candidates": [
+      "sabado28dejulioencortijobuenosaires",
+      "sabado28dejulioencortijob",
+      "sabado28dejulioncortijobuenosaire"
+    ]
+  },
+  "ltb_clean_eval:377:original": {
+    "text": "httpwwwseeliphotocapitalcom",
+    "action_ms": 918.5952620000535,
+    "native_ms": 10.043835000033141,
+    "total_ms": 928.6390970000866,
+    "candidate_count": 2,
+    "candidates": [
+      "httpwwwseeliphotocapitalcom",
+      "httpwwwseeliphotocapi"
+    ]
+  },
+  "ltb_clean_eval:2398:original": {
+    "text": "usingeverydayactivitiestohelpkidsconnect",
+    "action_ms": 1324.3336920002093,
+    "native_ms": 11.490178000030937,
+    "total_ms": 1335.8238700002403,
+    "candidate_count": 6,
+    "candidates": [
+      "usingeverydayactivitiestohelpkidsonneet",
+      "usingeverydayactivitiestohelpkidsconnect",
+      "usingeverydayactivitiestohelpkidsconneet",
+      "usingeverydayaciestohelpkisconect",
+      "uningeweyingactivitilieip",
+      "usingeverydayacestohelpkidsconnct"
+    ]
+  },
+  "ltb_clean_eval:618:original": {
+    "text": "doortodoordoortocydoortocfs",
+    "action_ms": 1038.7801580000087,
+    "native_ms": 10.259163000000626,
+    "total_ms": 1049.0393210000093,
+    "candidate_count": 2,
+    "candidates": [
+      "doortodoordoortocydoortocfs",
+      "doortodoordoortodoortocfs"
+    ]
+  },
+  "ltb_clean_eval:3362:original": {
+    "text": "centralparksenteroursweepstakesinsideforachancetowintheseprod",
+    "action_ms": 2638.5236550000855,
+    "native_ms": 10.369275000016387,
+    "total_ms": 2648.892930000102,
+    "candidate_count": 10,
+    "candidates": [
+      "centralparklsbrsaewhd",
+      "centralparklsenteroursweepstakesinsideforachancetowiotheseprod",
+      "centralparklsgetrspteeiacuebterhd",
+      "cntral",
+      "centralparkstoreconter",
+      "centralparklsenterourswveepstakesinsideforachancetowintheseprod",
+      "central",
+      "centralparksenteroursweepstakesinsideforachancetowintheseprod",
+      "centralparksurserveepstakesideforachancetowntheseprod",
+      "centralparklsoursweepstakesinsideforachancetowintheseprod"
+    ]
+  },
+  "ltb_clean_eval:4229:original": {
+    "text": "disabledrehabilitationcenter",
+    "action_ms": 664.8994129999437,
+    "native_ms": 7.989254999984041,
+    "total_ms": 672.8886679999277,
+    "candidate_count": 3,
+    "candidates": [
+      "disabledrehabilitationcenter",
+      "disabledrehabilitationcen",
+      "disabledrehabiitationcenter"
+    ]
+  },
+  "ltb_clean_eval:3389:original": {
+    "text": "motorvehicleinspectionstation",
+    "action_ms": 1311.227878000068,
+    "native_ms": 10.681394000016553,
+    "total_ms": 1321.9092720000845,
+    "candidate_count": 4,
+    "candidates": [
+      "motorvehiclenspectionstation",
+      "motorvehicleinspection",
+      "motorvehicleinspectionstation",
+      "motorvehiclenspectiionstation"
+    ]
+  },
+  "u14m_artistic:30:controlled_blur": {
+    "text": "v",
+    "action_ms": 182.66941100000622,
+    "native_ms": 10.249152000028516,
+    "total_ms": 192.91856300003474,
+    "candidate_count": 9,
+    "candidates": [
+      "",
+      "vogh",
+      "v",
+      "w",
+      "a",
+      "vogt",
+      "voge",
+      "m",
+      "s"
+    ]
+  },
+  "u14m_artistic:565:controlled_blur": {
+    "text": "pepper",
+    "action_ms": 203.13908100001754,
+    "native_ms": 9.74230100001705,
+    "total_ms": 212.8813820000346,
+    "candidate_count": 5,
+    "candidates": [
+      "pepper",
+      "papper",
+      "popper",
+      "ppepper",
+      "peoper"
+    ]
+  },
+  "u14m_artistic:281:controlled_blur": {
+    "text": "cosee",
+    "action_ms": 835.699687999977,
+    "native_ms": 15.206179999950109,
+    "total_ms": 850.9058679999271,
+    "candidate_count": 6,
+    "candidates": [
+      "cosee",
+      "cofee",
+      "codee",
+      "cossee",
+      "cofsee",
+      "coffee"
+    ]
+  },
+  "u14m_artistic:244:controlled_blur": {
+    "text": "cheldo",
+    "action_ms": 244.42082199999504,
+    "native_ms": 8.044801999972151,
+    "total_ms": 252.4656239999672,
+    "candidate_count": 12,
+    "candidates": [
+      "toendi",
+      "toenor",
+      "thende",
+      "cheldo",
+      "toende",
+      "tuendi",
+      "toendo",
+      "tiendi",
+      "toendr",
+      "tienor",
+      "thendi",
+      "trendi"
+    ]
+  },
+  "u14m_artistic:782:controlled_blur": {
+    "text": "parda",
+    "action_ms": 241.78435300007095,
+    "native_ms": 10.39586000001691,
+    "total_ms": 252.18021300008786,
+    "candidate_count": 7,
+    "candidates": [
+      "parda",
+      "panda",
+      "parida",
+      "parnda",
+      "parday",
+      "parpa",
+      "panrda"
+    ]
+  },
+  "u14m_artistic:886:controlled_blur": {
+    "text": "house",
+    "action_ms": 216.54838500001006,
+    "native_ms": 9.36130700006288,
+    "total_ms": 225.90969200007294,
+    "candidate_count": 5,
+    "candidates": [
+      "house",
+      "bouse",
+      "houst",
+      "pouse",
+      "louse"
+    ]
+  },
+  "u14m_artistic:657:controlled_blur": {
+    "text": "click",
+    "action_ms": 198.2550260000835,
+    "native_ms": 8.35404200006451,
+    "total_ms": 206.609068000148,
+    "candidate_count": 4,
+    "candidates": [
+      "click",
+      "clck",
+      "cluck",
+      "clik"
+    ]
+  },
+  "u14m_artistic:310:controlled_blur": {
+    "text": "town",
+    "action_ms": 195.39965900003153,
+    "native_ms": 8.63940499993987,
+    "total_ms": 204.0390639999714,
+    "candidate_count": 11,
+    "candidates": [
+      "tph",
+      "oa",
+      "ta",
+      "town",
+      "te",
+      "tah",
+      "tpa",
+      "goa",
+      "aa",
+      "sa",
+      "ca"
+    ]
+  },
+  "u14m_artistic:243:original": {
+    "text": "disney",
+    "action_ms": 223.22546400005194,
+    "native_ms": 9.424058000035984,
+    "total_ms": 232.64952200008793,
+    "candidate_count": 5,
+    "candidates": [
+      "disney",
+      "digney",
+      "disnep",
+      "dignep",
+      "disny"
+    ]
+  },
+  "u14m_artistic:833:original": {
+    "text": "whamm",
+    "action_ms": 324.63400500000716,
+    "native_ms": 9.294143999909465,
+    "total_ms": 333.92814899991663,
+    "candidate_count": 7,
+    "candidates": [
+      "whamm",
+      "wamm",
+      "wham",
+      "whammi",
+      "whamme",
+      "whamn",
+      "whamim"
+    ]
+  },
+  "u14m_artistic:852:original": {
+    "text": "thwap",
+    "action_ms": 326.127587999963,
+    "native_ms": 9.668934000046647,
+    "total_ms": 335.79652200000965,
+    "candidate_count": 5,
+    "candidates": [
+      "thwap",
+      "thap",
+      "thkap",
+      "thwar",
+      "thrap"
+    ]
+  },
+  "u14m_artistic:258:original": {
+    "text": "less",
+    "action_ms": 190.47368200006076,
+    "native_ms": 8.392195000055835,
+    "total_ms": 198.8658770001166,
+    "candidate_count": 6,
+    "candidates": [
+      "less",
+      "les",
+      "lessn",
+      "cess",
+      "eess",
+      "ess"
+    ]
+  },
+  "u14m_artistic:244:original": {
+    "text": "tienda",
+    "action_ms": 211.37554400002045,
+    "native_ms": 10.297259000026315,
+    "total_ms": 221.67280300004677,
+    "candidate_count": 4,
+    "candidates": [
+      "tienda",
+      "tiendr",
+      "tiemda",
+      "tiendn"
+    ]
+  },
+  "u14m_artistic:476:original": {
+    "text": "engineers",
+    "action_ms": 689.7101130000465,
+    "native_ms": 11.42875099998264,
+    "total_ms": 701.1388640000291,
+    "candidate_count": 6,
+    "candidates": [
+      "engineers",
+      "fengineers",
+      "enginers",
+      "eingineers",
+      "fingineers",
+      "fngineers"
+    ]
+  },
+  "u14m_artistic:822:original": {
+    "text": "",
+    "action_ms": 345.55767300003026,
+    "native_ms": 9.993929999950524,
+    "total_ms": 355.5516029999808,
+    "candidate_count": 6,
+    "candidates": [
+      "",
+      "p",
+      "m",
+      "e",
+      "8",
+      "a"
+    ]
+  },
+  "u14m_artistic:281:original": {
+    "text": "coffee",
+    "action_ms": 838.562331999924,
+    "native_ms": 14.61845800008632,
+    "total_ms": 853.1807900000103,
+    "candidate_count": 5,
+    "candidates": [
+      "cosee",
+      "coffee",
+      "cossee",
+      "cofsee",
+      "cofee"
+    ]
+  }
+}

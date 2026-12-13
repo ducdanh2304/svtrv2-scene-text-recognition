@@ -1,0 +1,32 @@
+{
+  "status": "ANNOTATION_PLAN_ONLY",
+  "seed": "CS406-STUDENT-P2-PILOT-v1:",
+  "source_images_scanned": 8281,
+  "known_hiertext_id_overlap": 0,
+  "historical_group_exclusions": 400,
+  "eligible_scene_counts": {
+    "word": 7887,
+    "long_26_55": 3433,
+    "long_56_100": 772,
+    "artistic": 5135
+  },
+  "eligible_region_counts": {
+    "word": 337122,
+    "long_26_55": 20462,
+    "long_56_100": 3017
+  },
+  "planned": {
+    "train:long_56_100": 84,
+    "internal_val:long_56_100": 16,
+    "train:long_26_55": 166,
+    "internal_val:long_26_55": 34,
+    "train:word": 250,
+    "internal_val:word": 50,
+    "train:artistic": 250,
+    "internal_val:artistic": 50
+  },
+  "reference_crop_hashes": 16746,
+  "reference_source_hashes": 4028,
+  "plan_sha256": "9e8acce1b81450e0d7f994fd71345665a6adeddf08beff44422a985acf35f092",
+  "reference_sha256": "c0c713b8d2be9f3cb6f02a4f13fdaad6b5104622458ee7cd85a668d916a08e47"
+}

@@ -1,0 +1,18 @@
+{
+  "parent_peak_allocated_bytes": 204776448,
+  "worker": {
+    "status": "ok",
+    "pid": 397,
+    "decoder_calls": 0,
+    "peak_allocated_bytes": 138492416,
+    "peak_reserved_bytes": 165675008
+  },
+  "smi_snapshot": {
+    "status": "ok",
+    "rows": [
+      "382, 364",
+      "397, 286"
+    ]
+  },
+  "note": "Separate allocator peaks; not a simultaneous total device peak."
+}

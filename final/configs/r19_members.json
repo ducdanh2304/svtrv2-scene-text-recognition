@@ -1,0 +1,11 @@
+{
+  "run_r19.py": "c785f9b0c1c318033ced4541288d281d24efdc6662fe50d36d7448864e67fa0d",
+  "reliability.py": "cc264fc6c75651a6376e9240d942bb9294aca9f6c1736378a132d38d8c57c6fb",
+  "test_r19.py": "ef01a540d5ebf6e0a1812b8364d654cb9840428e3b39f33f726dff17b5b11744",
+  "run_r18.py": "dfe84d70e5a3f14b149421f076958e71fd3a9c8d81df4f4cb1eaa2faa584d5e2",
+  "historical_hashes.json.gz": "096f9e8da0f6697aa6b96493a32fa1a0960eb8ef69ba01ad66547a2ca5f663a3",
+  "historical_models.json": "24287532211bdf3f529a4235de190bf5eb90fa43702a38b64017ee95a441f3d7",
+  "r18_manifest.jsonl": "b4659f8c8cdc7b37952bb9663be4e6945c3cc494da0c702435a5447900e666ea",
+  "r18_run_lock.json": "3be852f90ed220a7d7d8e291b99a92984c750c0d08d5eca55cdf9c88647e5e12",
+  "r18_short_blur.jsonl": "9daab1bfd21ffdeb6be64ffa7965261d4a48f35c34319b130924ec63ff746c4d"
+}

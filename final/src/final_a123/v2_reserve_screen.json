@@ -1,0 +1,32 @@
+{
+  "protocol": "V2_all_eligible_source_groups_before_hash_filtered_selection",
+  "candidate_rule": "one annotation-ranked crop per source and stratum; all eligible source groups screened",
+  "candidate_counts": {
+    "long_56_100": 135,
+    "long_26_55": 668,
+    "word": 1560,
+    "artistic": 2710
+  },
+  "hash_eligible_counts": {
+    "long_56_100": 3,
+    "long_26_55": 53,
+    "word": 613,
+    "artistic": 2697
+  },
+  "selected_counts": {
+    "long_56_100": 3,
+    "long_26_55": 52,
+    "word": 150,
+    "artistic": 150
+  },
+  "rejections": {
+    "artistic:crop_too_small": 13,
+    "long_26_55:historical_source_bytes": 615,
+    "long_26_55:within_selected_overlap": 1,
+    "long_56_100:historical_source_bytes": 132,
+    "word:historical_source_bytes": 947,
+    "word:within_selected_overlap": 15
+  },
+  "visited_candidates": 5073,
+  "no_inference": true
+}

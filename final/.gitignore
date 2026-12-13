@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.venv/
+.env
+.ipynb_checkpoints/
+work/
+outputs/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.mdb
+*.local.yaml
+*.local.yml
+/audit_recheck/

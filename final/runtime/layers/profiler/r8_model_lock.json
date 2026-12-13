@@ -1,0 +1,125 @@
+{
+  "alpha": 10.0,
+  "models": {
+    "centered_all": {
+      "cols": [
+        "mean_group_delta",
+        "relative_length_delta",
+        "median_group_delta",
+        "min_group_delta",
+        "max_group_delta",
+        "std_group_delta",
+        "fraction_positive_groups",
+        "mean_frame_normalized_delta",
+        "mean_scale_disagreement",
+        "relative_edit_distance",
+        "base_mean_ctc",
+        "candidate_mean_ctc"
+      ],
+      "beta": [
+        0.19375937377401278,
+        17.515569502543073,
+        -0.04058135356608393,
+        0.09141174370427037,
+        -0.21515558894208342,
+        0.12160140793133052,
+        0.5336953085730484,
+        -1.404557503952369,
+        0.46197132479545444,
+        -2.582648362982009,
+        0.0,
+        0.19375937377401423
+      ],
+      "mode": "centered_all",
+      "training_images": 512,
+      "contrast_images": 512,
+      "pairs": 330276,
+      "informative_pairs": 223784
+    },
+    "centered_evidence": {
+      "cols": [
+        "mean_group_delta",
+        "median_group_delta",
+        "min_group_delta",
+        "max_group_delta",
+        "std_group_delta",
+        "fraction_positive_groups",
+        "mean_frame_normalized_delta",
+        "mean_scale_disagreement"
+      ],
+      "beta": [
+        0.37046024475002143,
+        0.019592797088625078,
+        0.0905878554006358,
+        -0.1856082077735645,
+        0.09084859335616634,
+        -0.14864597016855016,
+        -3.8472519995486163,
+        0.6406779093288021
+      ],
+      "mode": "centered_evidence",
+      "training_images": 512,
+      "contrast_images": 512,
+      "pairs": 330276,
+      "informative_pairs": 223784
+    },
+    "matched_contrast": {
+      "cols": [
+        "mean_group_delta",
+        "median_group_delta",
+        "min_group_delta",
+        "max_group_delta",
+        "std_group_delta",
+        "fraction_positive_groups",
+        "mean_frame_normalized_delta",
+        "mean_scale_disagreement"
+      ],
+      "beta": [
+        0.2506403760529068,
+        -0.00617088271061544,
+        0.0684659424278771,
+        -0.12728090354799237,
+        0.10141438874968407,
+        -0.0644259831209139,
+        1.2232104273093076,
+        0.17035790489524524
+      ],
+      "mode": "matched_contrast",
+      "training_images": 512,
+      "contrast_images": 512,
+      "pairs": 330276,
+      "informative_pairs": 223784
+    },
+    "balanced_anchor_contrast": {
+      "cols": [
+        "mean_group_delta",
+        "median_group_delta",
+        "min_group_delta",
+        "max_group_delta",
+        "std_group_delta",
+        "fraction_positive_groups",
+        "mean_frame_normalized_delta",
+        "mean_scale_disagreement"
+      ],
+      "beta": [
+        0.3212361330194249,
+        0.00028237659295390286,
+        0.10681529304238199,
+        -0.14147223077731644,
+        0.08788772401799902,
+        0.1225929114895763,
+        -4.529286978539528,
+        0.4048305548103901
+      ],
+      "mode": "balanced_anchor_contrast",
+      "training_images": 512,
+      "contrast_images": 512,
+      "pairs": 330276,
+      "informative_pairs": 223784
+    }
+  },
+  "selected": "centered_all",
+  "selection": "synthetic validation exact accuracy, then CER, then method name; reused R7 validation; exploratory only",
+  "input_manifest_sha": "691e70bb7cb1a85597285225a23af0ad678bfbbd99da38d603be7e90460958cc",
+  "input_features_sha": "ef947873686e79edbb82b9ee89859632ff59c7664e811ac5d679faf56c0a7809"
+}

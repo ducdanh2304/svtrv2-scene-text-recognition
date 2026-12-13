@@ -1,0 +1,18 @@
+{
+  "old_handoff_hash_entries": 25,
+  "run_hash_entries": 70,
+  "source_hash_entries": 43,
+  "embedded_gpu_source_files": 34,
+  "embedded_source_matches_run": true,
+  "original_notebook_cells_preserved": 9,
+  "original_notebook_sha256": "6bdf4b2f5632cad8d52b87489e5a95615ee1efeda5eb9217f6ff3e37da58c838",
+  "original_run_sha256": "59de1368ef744abeb16c5cd8e4a45aa4237fddef381867692bf994e63aaa8bca",
+  "unchanged_policies": [
+    "final_candidate_policy.json",
+    "full_refit_policy.json",
+    "pairwise_edit_policy.json",
+    "freeze_lock.json",
+    "previous_runtime_lock.json"
+  ],
+  "verification": "GPU evidence from existing 10 Dec archive, CPU independent audit performed here; no new GPU run."
+}

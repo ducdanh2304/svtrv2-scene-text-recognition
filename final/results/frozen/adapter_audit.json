@@ -1,0 +1,276 @@
+{
+  "checkpoints": {
+    "b0_rctc_state.pt": "25d8cf625559fe1e8178d075096c237e84576836c998ec92efc2e5655e89bbe2",
+    "adapter_a123_state.pt": "f9749884dc1031084cf991698ac3a766493f871b16888d1b0c2a8407c619f115",
+    "s2_aug_state.pt": "2dcecb13c737219d7a9c11d0de2b4744da546737c92de59936a4e75df938278c"
+  },
+  "source_hashes": {
+    "model.py": "137a63aceed97aabd3e2e13de8d7ab006c0b7dfa4f7b7a75abf536ccb6286538",
+    "configs/inference.yml": "4c153e17372e2128e1831ea230420f349ac99c1a264e0957834927706b4619b6"
+  },
+  "adapter_parameters": 79648,
+  "raw_ctc_hook_counts": [
+    2,
+    2,
+    2
+  ],
+  "raw_ctc_parity": true,
+  "live_paths": [
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        18,
+        18,
+        18
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "path": "real_image_raw_ctc_parity",
+      "hook_counts": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "path": "full_image_prediction",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "raw_ctc_microbatch",
+      "hook_counts": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "path": "spatial_recognizer",
+      "hook_counts": [
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

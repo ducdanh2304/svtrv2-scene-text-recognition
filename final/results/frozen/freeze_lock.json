@@ -1,0 +1,29 @@
+{
+  "final_mode": "native_spatial_single",
+  "candidate_policy_sha256": "1edccf34ed8f1e3a66ffdb6e1a3886b61fbf67818854ee5f4b34bcd83ced02e1",
+  "full_refit_policy_sha256": "3a6048d4995c9d4897dcfeaf0bb7d48de59552a1e41b4119f62b2edd9ae67fc9",
+  "pairwise_edit_sha256": "40b1d2785048d3e609231f7194b17002b29b58880c3075cd64a2e35598208b3d",
+  "previous_acceptance_archive_sha256": "af960ceea185adb09ed14237c9c1e408b95a98f63739a581de49bfccf87c3e2a",
+  "candidate_training_feature_sha256": "b43f4e2538554bf660dd065e3d4ae55d2074914745aed4bd4d33a0233ceec3a8",
+  "data_policy": {
+    "seed": "CS406_FINAL_ACCEPT_20261207_V1:",
+    "groups": 450,
+    "observations": 900,
+    "clean_blur_paired": true,
+    "quotas": {
+      "word": 150,
+      "long_26_55": 100,
+      "long_56_100": 50,
+      "artistic": 150
+    },
+    "minimum_after_integrity_checks_per_stratum": 0.9
+  },
+  "acceptance": {
+    "speedup_min": 2.0,
+    "accuracy_delta_pp_min": -0.5,
+    "cer_delta_pp_max": 0.366,
+    "p95_no_increase": true,
+    "statistical_gate": "marginal paired group bootstrap 95% bounds; no multiple comparison correction"
+  },
+  "scope": "Candidate frozen on exposed P2A validation; selected official test crops only. No claim of upstream training exclusion or SOTA. True leave-one-specialist-out and external strong baseline official parity not implemented."
+}

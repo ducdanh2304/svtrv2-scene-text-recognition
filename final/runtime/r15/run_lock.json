@@ -1,0 +1,47 @@
+{
+  "experiment": "R9_LOCKED_FULL_V1",
+  "inputs": {
+    "SCOPE_R0_R1_INPUTS.zip": "001ad866e60b1c08f332fa2704973217ccb387eb94eab55665ea45c45225951a",
+    "R2_FULL_TRACE_RESULTS.zip": "1a0062ee7ee3097eafd8e0aa734fc970631cc680d3763caefa9379fd0ac386e9",
+    "r5_core.py": "eeb7883abd5e4d2920d8ff0da26b4d011aec0ca26f17533f17f5789a6f153f43",
+    "r6_core.py": "f95348e138727b711e819c28bc26b97c90c4ea465a3c441781616417c56d3627",
+    "r7_core.py": "02c3cefe70a8bca6ec3b5af592e54efa335244554b5f3155c601dbb16512d682",
+    "r7_ltb_hypothesis_features_blind.jsonl": "6e42952737f1bbf2d15af3c2474f3d78f695e021e3c27e7026d9f3983ca9e667",
+    "r7_ltb_blind_seal.json": "ac0c0b55df7e314be084d9f82c45ca0f56ddcc35ceb787347f7777e368857bb7",
+    "r7_ltb_predictions_blind.csv": "8ff2bfa6d041a0bc26ff3837d7e2efa55c6e22fa0eca08b95a8a5db10c28887b",
+    "r8.py": "9b16772f407854f975639d0a5aab9e77af18741545d2d4b10a9676b1eecd133b",
+    "r8_model_lock.json": "da4735ac40a22ee525d45752e9ce1a06a712fcbaa5e028f13c2d7829944561d4",
+    "r8_prediction_seal.json": "27f67553f5c23c4658d61266230203922099bc35300362d0c63aaa699424a5c6",
+    "r8_ltb_predictions_blind.csv": "fe36ed4077b0ad897f731744f4ea1769d549d3462fc73fc9a1ce9f2cfbd2220e"
+  },
+  "checkpoint": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+  "config": "f1ab35a0f5e44d3c24c940cdf1a07404068ad9191bad9fe232ad4fcf38bbbe29",
+  "source_hashes": {
+    "longtext_final.py": "039428e2ace009067468cdfe503fd606f261f3fc6805851ba3d515c7efa9cff6",
+    "longtext_v3.py": "be02ec8ec4146d878a3052cd2e8cb795a17aec5760b45103e1b8d47b84f85f4d",
+    "density_probe.py": "76aca1bfa48e4cf5746c20a03c8c6d3f00210a29a7be1462b5ea0eef75d0fd34",
+    "orientation_probe.py": "0653cd94eca4085bd7b5a99a0bb7c63822fee3a2453da8e790ab68e465e055ed",
+    "unified_router.py": "8ccd5750b252d18df40e2bc5e08bb4295f8cb4437effc3183e60c56a809d017d",
+    "alex_ctc.py": "55b129682c179e30e1f4a7bdcea74152539e54ec085c5d0881d874425bef7504",
+    "alex_c1.py": "5a8fe3f4db0c818dd52090b82da494e9412c416a4ebd32c13e89c997e89bc9c4",
+    "alex_e5.py": "fe914882d8c9a3dd5796efb77b3afc41838d38441b4550cae474593ca8483f8e",
+    "space_ctc.py": "8c38bd5859b786d84cf75e9e1986a22e8edeb2f721f6dcb5df50f387737a0c61",
+    "alex_e7.py": "e9bc5e56072f4b2f75a5540fefb26160cd1472d0c643a559920ca9704eb1ae30",
+    "scope_e7_fast.py": "03bf459969cad53824204c724e8975b7f293e2043ad5dea86011523cd231b4c4",
+    "scope_final_runtime_v3.py": "0fcdac855aa887f2e2ddac737533713db2971252bcbc1555d75f943dc067d90e",
+    "scope_coverage_runtime.py": "6dbe6a79339f0544e3e397dcae213a036f445f76d2fe4c4452beca723ca91950",
+    "scope_ctc_jit.py": "c18b83a0852c266f73dfad72215ed13f3ece20a228445b85e0cd55046f965a12",
+    "scope_beam_jit_v4.py": "07795f1b53cc001eb6c7fd4907c1b2fb5b608b85e8e7914540d4d2caf0c68d98",
+    "scope_safe_suite.py": "0552272d5c0f7d38c8f2385ef5e074c671cbd96c0bb47c6c04d615db647069e1"
+  },
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "gpu": "Tesla T4",
+  "batch": 2,
+  "methods": [
+    "v4",
+    "global_ctc",
+    "matched_contrast",
+    "centered_all"
+  ]
+}

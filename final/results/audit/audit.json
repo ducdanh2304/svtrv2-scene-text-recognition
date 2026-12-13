@@ -1,0 +1,36 @@
+{
+  "status": "CPU_RELEASE_AUDIT_PASS",
+  "archive": "CS406_ADAPTER_ABLATION_20261210T101451Z.zip",
+  "archive_sha256": "59de1368ef744abeb16c5cd8e4a45aa4237fddef381867692bf994e63aaa8bca",
+  "hash_entries": 70,
+  "n": 710,
+  "groups": 355,
+  "characters": 7178,
+  "methods": [
+    "native",
+    "s2_aug_final",
+    "final",
+    "symmetric_single",
+    "global_only",
+    "no_verifier",
+    "exact_only",
+    "pairwise_edit",
+    "mbr"
+  ],
+  "bootstrap_draws": 10000,
+  "coverage_complete": false,
+  "coverage": {
+    "word": 300,
+    "long_56_100": 6,
+    "long_26_55": 104,
+    "artistic": 300
+  },
+  "gpu": "Tesla T4",
+  "notes": [
+    "Archive/source/metric checks performed on recorded run, not new GPU inference.",
+    "No independent test or full official benchmark claim.",
+    "Frozen verifier/calibration, no refit.",
+    "No-verifier time nested; untimed same-pool methods have no latency.",
+    "Both motion models resident; not standalone deployment memory."
+  ]
+}

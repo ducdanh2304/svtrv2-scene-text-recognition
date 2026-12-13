@@ -1,0 +1,7 @@
+{
+  "status": "ADAPTER_ABLATION_COMPLETE",
+  "coverage_complete": false,
+  "v2_prediction_parity": true,
+  "v2_candidate_parity": true,
+  "scope": "Adapter A123 replaces S2_AUG in the latest final and spatial ablations; old final rerun as s2_aug_final. All calibration, R9 and 118-feature verifier coefficients unchanged, no refit. Exposed V2 cohort, 710 observations, no independent test claim. Old-final parity is checked against V2. No-verifier timing nested to MAP anchor."
+}

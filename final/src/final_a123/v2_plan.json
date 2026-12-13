@@ -1,0 +1,10069 @@
+[
+  {
+    "gt_raw": "quakecon 2002 mesquite, texas, USA august 2002 photo: yossarian holmberg (yossman@yossman.net)",
+    "gt": "quakecon2002mesquitetexasusaaugust2002photoyossarianholmbergyossmanyossmannet",
+    "bbox": [
+      4,
+      774,
+      595,
+      786
+    ],
+    "vertices": [
+      [
+        4,
+        774
+      ],
+      [
+        595,
+        774
+      ],
+      [
+        595,
+        786
+      ],
+      [
+        4,
+        786
+      ]
+    ],
+    "min_steps": 84,
+    "id": "hiertext:31fa236c486953d0:line:18:0",
+    "group": "hiertext:31fa236c486953d0",
+    "source_id": "31fa236c486953d0",
+    "source": "hiertext_test",
+    "bucket": "long_56_100",
+    "expected_size": [
+      1024,
+      789
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "March 7, 1975 Daytona International Speedway 750 Production Championship No. Cook Neilson-Ducati",
+    "gt": "march71975daytonainternationalspeedway750productionchampionshipnocookneilsonducati",
+    "bbox": [
+      311,
+      51,
+      795,
+      66
+    ],
+    "vertices": [
+      [
+        311,
+        55
+      ],
+      [
+        794,
+        51
+      ],
+      [
+        795,
+        63
+      ],
+      [
+        311,
+        66
+      ]
+    ],
+    "min_steps": 84,
+    "id": "hiertext:f7afb5cee78b2a1e:line:9:0",
+    "group": "hiertext:f7afb5cee78b2a1e",
+    "source_id": "f7afb5cee78b2a1e",
+    "source": "hiertext_test",
+    "bucket": "long_56_100",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Size represents total number of users, shade represent usage intesity",
+    "gt": "sizerepresentstotalnumberofusersshaderepresentusageintesity",
+    "bbox": [
+      2,
+      37,
+      406,
+      49
+    ],
+    "vertices": [
+      [
+        2,
+        37
+      ],
+      [
+        406,
+        37
+      ],
+      [
+        406,
+        49
+      ],
+      [
+        2,
+        49
+      ]
+    ],
+    "min_steps": 60,
+    "id": "hiertext:0315a15ad51043c9:line:47:0",
+    "group": "hiertext:0315a15ad51043c9",
+    "source_id": "0315a15ad51043c9",
+    "source": "hiertext_test",
+    "bucket": "long_56_100",
+    "expected_size": [
+      594,
+      752
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Da den er den kraftigste, vil den",
+    "gt": "dadenerdenkraftigstevilden",
+    "bbox": [
+      192,
+      1278,
+      1054,
+      1335
+    ],
+    "vertices": [
+      [
+        192,
+        1281
+      ],
+      [
+        1053,
+        1278
+      ],
+      [
+        1054,
+        1333
+      ],
+      [
+        192,
+        1335
+      ]
+    ],
+    "min_steps": 26,
+    "id": "hiertext:fe20e2e6612fa686:line:5:0",
+    "group": "hiertext:fe20e2e6612fa686",
+    "source_id": "fe20e2e6612fa686",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1228,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "E PLATAFORMAS NACIONAIS NA REDE",
+    "gt": "eplataformasnacionaisnarede",
+    "bbox": [
+      619,
+      285,
+      909,
+      302
+    ],
+    "vertices": [
+      [
+        620,
+        285
+      ],
+      [
+        909,
+        288
+      ],
+      [
+        909,
+        302
+      ],
+      [
+        619,
+        298
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:2dbf612249d21b9d:line:11:1",
+    "group": "hiertext:2dbf612249d21b9d",
+    "source_id": "2dbf612249d21b9d",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "The Globe-Werniche Co.. Ltd.. London. B 235",
+    "gt": "theglobewernichecoltdlondonb235",
+    "bbox": [
+      38,
+      777,
+      265,
+      790
+    ],
+    "vertices": [
+      [
+        38,
+        780
+      ],
+      [
+        264,
+        777
+      ],
+      [
+        265,
+        788
+      ],
+      [
+        38,
+        790
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:43cb34d8ebe2e5dd:line:19:0",
+    "group": "hiertext:43cb34d8ebe2e5dd",
+    "source_id": "43cb34d8ebe2e5dd",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1144,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Sopy's Image Sensor Technology",
+    "gt": "sopysimagesensortechnology",
+    "bbox": [
+      97,
+      623,
+      348,
+      645
+    ],
+    "vertices": [
+      [
+        98,
+        623
+      ],
+      [
+        348,
+        631
+      ],
+      [
+        348,
+        645
+      ],
+      [
+        97,
+        636
+      ]
+    ],
+    "min_steps": 26,
+    "id": "hiertext:92b687935c3bd84a:line:8:0",
+    "group": "hiertext:92b687935c3bd84a",
+    "source_id": "92b687935c3bd84a",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1024,
+      683
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "DIGH 402 Thirty Years' War-Religious-.pdf (593K)",
+    "gt": "digh402thirtyyearswarreligiouspdf593k",
+    "bbox": [
+      201,
+      249,
+      430,
+      261
+    ],
+    "vertices": [
+      [
+        201,
+        249
+      ],
+      [
+        430,
+        249
+      ],
+      [
+        430,
+        261
+      ],
+      [
+        201,
+        261
+      ]
+    ],
+    "min_steps": 39,
+    "id": "hiertext:4cc3969abd14a63e:line:4:0",
+    "group": "hiertext:4cc3969abd14a63e",
+    "source_id": "4cc3969abd14a63e",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      972,
+      926
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "(CC) Ricardo Ricote -- http://www.urbanity.es",
+    "gt": "ccricardoricotehttpwwwurbanityes",
+    "bbox": [
+      997,
+      1138,
+      1564,
+      1169
+    ],
+    "vertices": [
+      [
+        998,
+        1138
+      ],
+      [
+        1564,
+        1140
+      ],
+      [
+        1564,
+        1169
+      ],
+      [
+        997,
+        1167
+      ]
+    ],
+    "min_steps": 36,
+    "id": "hiertext:3ca62619951c7bd0:line:3:0",
+    "group": "hiertext:3ca62619951c7bd0",
+    "source_id": "3ca62619951c7bd0",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "The rear trunk of a 914 contains",
+    "gt": "thereartrunkofa914contains",
+    "bbox": [
+      67,
+      84,
+      413,
+      114
+    ],
+    "vertices": [
+      [
+        68,
+        84
+      ],
+      [
+        413,
+        92
+      ],
+      [
+        413,
+        114
+      ],
+      [
+        67,
+        105
+      ]
+    ],
+    "min_steps": 26,
+    "id": "hiertext:39ff5f504ce796b4:line:0:0",
+    "group": "hiertext:39ff5f504ce796b4",
+    "source_id": "39ff5f504ce796b4",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1137,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "become your companions in your maternal journey.",
+    "gt": "becomeyourcompanionsinyourmaternaljourney",
+    "bbox": [
+      67,
+      573,
+      309,
+      585
+    ],
+    "vertices": [
+      [
+        68,
+        573
+      ],
+      [
+        309,
+        574
+      ],
+      [
+        309,
+        585
+      ],
+      [
+        67,
+        583
+      ]
+    ],
+    "min_steps": 41,
+    "id": "hiertext:ecd90272bc881112:line:17:2",
+    "group": "hiertext:ecd90272bc881112",
+    "source_id": "ecd90272bc881112",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      360,
+      640
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "e-mail: solid@solidsecurity.pl, www.solidsecurity.pl",
+    "gt": "emailsolidsolidsecurityplwwwsolidsecuritypl",
+    "bbox": [
+      59,
+      821,
+      372,
+      876
+    ],
+    "vertices": [
+      [
+        59,
+        862
+      ],
+      [
+        370,
+        821
+      ],
+      [
+        372,
+        836
+      ],
+      [
+        60,
+        876
+      ]
+    ],
+    "min_steps": 45,
+    "id": "hiertext:6813719aa8b6be3f:line:19:0",
+    "group": "hiertext:6813719aa8b6be3f",
+    "source_id": "6813719aa8b6be3f",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Sistema Inteligente de Movilidad de Medellin.",
+    "gt": "sistemainteligentedemovilidaddemedellin",
+    "bbox": [
+      914,
+      702,
+      1179,
+      786
+    ],
+    "vertices": [
+      [
+        918,
+        702
+      ],
+      [
+        1179,
+        773
+      ],
+      [
+        1175,
+        786
+      ],
+      [
+        914,
+        715
+      ]
+    ],
+    "min_steps": 41,
+    "id": "hiertext:1e00a33bdd1d7ef8:line:24:0",
+    "group": "hiertext:1e00a33bdd1d7ef8",
+    "source_id": "1e00a33bdd1d7ef8",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1071
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "THE AUSTR ALIAN KOOK ABURRA 1 OZ. 999 SILVER",
+    "gt": "theaustraliankookaburra1oz999silver",
+    "bbox": [
+      1304,
+      629,
+      1557,
+      831
+    ],
+    "vertices": [
+      [
+        1314,
+        629
+      ],
+      [
+        1557,
+        641
+      ],
+      [
+        1548,
+        831
+      ],
+      [
+        1304,
+        819
+      ]
+    ],
+    "min_steps": 39,
+    "id": "hiertext:ae58d1bce7d9b332:line:0:0",
+    "group": "hiertext:ae58d1bce7d9b332",
+    "source_id": "ae58d1bce7d9b332",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "State Radio Ann Arbor Blind pig",
+    "gt": "stateradioannarborblindpig",
+    "bbox": [
+      52,
+      650,
+      170,
+      665
+    ],
+    "vertices": [
+      [
+        52,
+        657
+      ],
+      [
+        169,
+        650
+      ],
+      [
+        170,
+        659
+      ],
+      [
+        52,
+        665
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:3654d7018d3badab:line:15:4",
+    "group": "hiertext:3654d7018d3badab",
+    "source_id": "3654d7018d3badab",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "def get_players(self, game_name, player_code):",
+    "gt": "defgetplayersselfgamenameplayercode",
+    "bbox": [
+      334,
+      339,
+      533,
+      351
+    ],
+    "vertices": [
+      [
+        335,
+        339
+      ],
+      [
+        533,
+        340
+      ],
+      [
+        533,
+        351
+      ],
+      [
+        334,
+        349
+      ]
+    ],
+    "min_steps": 36,
+    "id": "hiertext:46d51e8e80adf72b:line:0:34",
+    "group": "hiertext:46d51e8e80adf72b",
+    "source_id": "46d51e8e80adf72b",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      640,
+      480
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "TARDIS VS DALEK SALT PEPPER SET",
+    "gt": "tardisvsdaleksaltpepperset",
+    "bbox": [
+      772,
+      659,
+      941,
+      711
+    ],
+    "vertices": [
+      [
+        772,
+        704
+      ],
+      [
+        939,
+        659
+      ],
+      [
+        941,
+        667
+      ],
+      [
+        774,
+        711
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:a0cda0575536a40e:line:7:0",
+    "group": "hiertext:a0cda0575536a40e",
+    "source_id": "a0cda0575536a40e",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "en of Blueorganiser and smartlinks",
+    "gt": "enofblueorganiserandsmartlinks",
+    "bbox": [
+      548,
+      365,
+      690,
+      378
+    ],
+    "vertices": [
+      [
+        548,
+        370
+      ],
+      [
+        689,
+        365
+      ],
+      [
+        690,
+        374
+      ],
+      [
+        548,
+        378
+      ]
+    ],
+    "min_steps": 30,
+    "id": "hiertext:aaf87f4e9f018f39:line:31:5",
+    "group": "hiertext:aaf87f4e9f018f39",
+    "source_id": "aaf87f4e9f018f39",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BOTANICAL LOCALITY RECORD CLUB",
+    "gt": "botanicallocalityrecordclub",
+    "bbox": [
+      692,
+      1288,
+      1015,
+      1307
+    ],
+    "vertices": [
+      [
+        693,
+        1288
+      ],
+      [
+        1015,
+        1292
+      ],
+      [
+        1015,
+        1307
+      ],
+      [
+        692,
+        1302
+      ]
+    ],
+    "min_steps": 28,
+    "id": "hiertext:25b1e20f7c8d0d72:line:22:0",
+    "group": "hiertext:25b1e20f7c8d0d72",
+    "source_id": "25b1e20f7c8d0d72",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1202,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Veiklos sritis: Socialinis verslas",
+    "gt": "veiklossritissocialinisverslas",
+    "bbox": [
+      356,
+      929,
+      554,
+      950
+    ],
+    "vertices": [
+      [
+        357,
+        929
+      ],
+      [
+        554,
+        936
+      ],
+      [
+        554,
+        950
+      ],
+      [
+        356,
+        942
+      ]
+    ],
+    "min_steps": 32,
+    "id": "hiertext:6bb8fbc7c58bb408:line:12:0",
+    "group": "hiertext:6bb8fbc7c58bb408",
+    "source_id": "6bb8fbc7c58bb408",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1067
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "the pri as good rathe egrettable",
+    "gt": "thepriasgoodratheegrettable",
+    "bbox": [
+      189,
+      297,
+      411,
+      326
+    ],
+    "vertices": [
+      [
+        189,
+        318
+      ],
+      [
+        411,
+        297
+      ],
+      [
+        411,
+        306
+      ],
+      [
+        189,
+        326
+      ]
+    ],
+    "min_steps": 30,
+    "id": "hiertext:367f45f1c65bde3f:line:2:11",
+    "group": "hiertext:367f45f1c65bde3f",
+    "source_id": "367f45f1c65bde3f",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      600,
+      450
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Mendeley Advisor Appreciation Day - Friday, September 21, 2012",
+    "gt": "mendeleyadvisorappreciationdayfridayseptember212012",
+    "bbox": [
+      685,
+      320,
+      1117,
+      338
+    ],
+    "vertices": [
+      [
+        686,
+        320
+      ],
+      [
+        1117,
+        324
+      ],
+      [
+        1117,
+        338
+      ],
+      [
+        685,
+        333
+      ]
+    ],
+    "min_steps": 52,
+    "id": "hiertext:ed376795e6656c6d:line:1:0",
+    "group": "hiertext:ed376795e6656c6d",
+    "source_id": "ed376795e6656c6d",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "etonomy Sound monetary policy helps",
+    "gt": "etonomysoundmonetarypolicyhelps",
+    "bbox": [
+      701,
+      372,
+      923,
+      393
+    ],
+    "vertices": [
+      [
+        701,
+        377
+      ],
+      [
+        922,
+        372
+      ],
+      [
+        923,
+        389
+      ],
+      [
+        701,
+        393
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:22ca64c104abf156:line:1:0",
+    "group": "hiertext:22ca64c104abf156",
+    "source_id": "22ca64c104abf156",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1456,
+      1328
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "washington, district of columbia at 12:22 pm",
+    "gt": "washingtondistrictofcolumbiaat1222pm",
+    "bbox": [
+      563,
+      297,
+      895,
+      313
+    ],
+    "vertices": [
+      [
+        563,
+        297
+      ],
+      [
+        895,
+        297
+      ],
+      [
+        895,
+        313
+      ],
+      [
+        563,
+        313
+      ]
+    ],
+    "min_steps": 39,
+    "id": "hiertext:cfca388f1c27dae5:line:52:1",
+    "group": "hiertext:cfca388f1c27dae5",
+    "source_id": "cfca388f1c27dae5",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1210,
+      1108
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BOLLYWOOD - KATRINA KAIF TURQUOTTE AND AJAY MISHRA",
+    "gt": "bollywoodkatrinakaifturquotteandajaymishra",
+    "bbox": [
+      19,
+      35,
+      992,
+      60
+    ],
+    "vertices": [
+      [
+        19,
+        35
+      ],
+      [
+        992,
+        35
+      ],
+      [
+        992,
+        60
+      ],
+      [
+        19,
+        60
+      ]
+    ],
+    "min_steps": 45,
+    "id": "hiertext:b4df4092eeea76ff:line:0:0",
+    "group": "hiertext:b4df4092eeea76ff",
+    "source_id": "b4df4092eeea76ff",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1382,
+      875
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "How Do They Feel When They Bring Their Personal Devices To Work?",
+    "gt": "howdotheyfeelwhentheybringtheirpersonaldevicestowork",
+    "bbox": [
+      69,
+      29,
+      545,
+      47
+    ],
+    "vertices": [
+      [
+        70,
+        29
+      ],
+      [
+        545,
+        31
+      ],
+      [
+        545,
+        47
+      ],
+      [
+        69,
+        44
+      ]
+    ],
+    "min_steps": 53,
+    "id": "hiertext:a40f4fd19a221603:line:0:0",
+    "group": "hiertext:a40f4fd19a221603",
+    "source_id": "a40f4fd19a221603",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      640,
+      427
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ASFF FUNDS, CUMULATIVE COMPARISON",
+    "gt": "asfffundscumulativecomparison",
+    "bbox": [
+      9,
+      52,
+      342,
+      71
+    ],
+    "vertices": [
+      [
+        9,
+        52
+      ],
+      [
+        342,
+        52
+      ],
+      [
+        342,
+        71
+      ],
+      [
+        9,
+        71
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:7f891eda29c52e58:line:1:0",
+    "group": "hiertext:7f891eda29c52e58",
+    "source_id": "7f891eda29c52e58",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      389,
+      723
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "100% COTTON 100% BAUMWOLLE 100% COTON",
+    "gt": "100cotton100baumwolle100coton",
+    "bbox": [
+      608,
+      954,
+      892,
+      1177
+    ],
+    "vertices": [
+      [
+        608,
+        1153
+      ],
+      [
+        874,
+        954
+      ],
+      [
+        892,
+        978
+      ],
+      [
+        625,
+        1177
+      ]
+    ],
+    "min_steps": 34,
+    "id": "hiertext:d3652e34be4440a7:line:3:0",
+    "group": "hiertext:d3652e34be4440a7",
+    "source_id": "d3652e34be4440a7",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "International Team Challenge",
+    "gt": "internationalteamchallenge",
+    "bbox": [
+      155,
+      231,
+      455,
+      250
+    ],
+    "vertices": [
+      [
+        156,
+        231
+      ],
+      [
+        455,
+        232
+      ],
+      [
+        455,
+        250
+      ],
+      [
+        155,
+        248
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:8f1ededdb8850bc9:line:0:1",
+    "group": "hiertext:8f1ededdb8850bc9",
+    "source_id": "8f1ededdb8850bc9",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      640,
+      480
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "the Resources and Leadership of",
+    "gt": "theresourcesandleadershipof",
+    "bbox": [
+      910,
+      1078,
+      1115,
+      1120
+    ],
+    "vertices": [
+      [
+        911,
+        1078
+      ],
+      [
+        1115,
+        1082
+      ],
+      [
+        1115,
+        1120
+      ],
+      [
+        910,
+        1115
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:3f6d768fe92b8ebf:line:2:1",
+    "group": "hiertext:3f6d768fe92b8ebf",
+    "source_id": "3f6d768fe92b8ebf",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Debut Album \"My Coming Day\" Releasing January 2009",
+    "gt": "debutalbummycomingdayreleasingjanuary2009",
+    "bbox": [
+      80,
+      479,
+      718,
+      531
+    ],
+    "vertices": [
+      [
+        81,
+        479
+      ],
+      [
+        718,
+        484
+      ],
+      [
+        718,
+        531
+      ],
+      [
+        80,
+        525
+      ]
+    ],
+    "min_steps": 43,
+    "id": "hiertext:47af8871cba6a0e2:line:3:0",
+    "group": "hiertext:47af8871cba6a0e2",
+    "source_id": "47af8871cba6a0e2",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      800,
+      1040
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Peregrin Meriman: am still floating?",
+    "gt": "peregrinmerimanamstillfloating",
+    "bbox": [
+      21,
+      869,
+      222,
+      883
+    ],
+    "vertices": [
+      [
+        21,
+        869
+      ],
+      [
+        222,
+        869
+      ],
+      [
+        222,
+        883
+      ],
+      [
+        21,
+        883
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:d3d640486ba3620c:line:9:0",
+    "group": "hiertext:d3d640486ba3620c",
+    "source_id": "d3d640486ba3620c",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      945
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "3 curvy bums 6 shapely thighs. O bony supermodels",
+    "gt": "3curvybums6shapelythighsobonysupermodels",
+    "bbox": [
+      941,
+      958,
+      1298,
+      993
+    ],
+    "vertices": [
+      [
+        942,
+        958
+      ],
+      [
+        1298,
+        976
+      ],
+      [
+        1297,
+        993
+      ],
+      [
+        941,
+        974
+      ]
+    ],
+    "min_steps": 40,
+    "id": "hiertext:50aac8725cd8130a:line:4:0",
+    "group": "hiertext:50aac8725cd8130a",
+    "source_id": "50aac8725cd8130a",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "http://whatdoyousee-tpg.tumblr.com/",
+    "gt": "httpwhatdoyouseetpgtumblrcom",
+    "bbox": [
+      312,
+      127,
+      647,
+      158
+    ],
+    "vertices": [
+      [
+        313,
+        127
+      ],
+      [
+        647,
+        133
+      ],
+      [
+        647,
+        158
+      ],
+      [
+        312,
+        151
+      ]
+    ],
+    "min_steps": 30,
+    "id": "hiertext:6b997615df0f3d4d:line:0:0",
+    "group": "hiertext:6b997615df0f3d4d",
+    "source_id": "6b997615df0f3d4d",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1067
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Email: swallow@deal.bedfordshire.gov.uk",
+    "gt": "emailswallowdealbedfordshiregovuk",
+    "bbox": [
+      325,
+      1415,
+      685,
+      1436
+    ],
+    "vertices": [
+      [
+        326,
+        1415
+      ],
+      [
+        685,
+        1417
+      ],
+      [
+        685,
+        1436
+      ],
+      [
+        325,
+        1433
+      ]
+    ],
+    "min_steps": 34,
+    "id": "hiertext:71c9e61748b9096a:line:12:0",
+    "group": "hiertext:71c9e61748b9096a",
+    "source_id": "71c9e61748b9096a",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1041,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Curacao, Neth. Antilles. 559 miles",
+    "gt": "curacaonethantilles559miles",
+    "bbox": [
+      712,
+      644,
+      863,
+      694
+    ],
+    "vertices": [
+      [
+        712,
+        673
+      ],
+      [
+        859,
+        644
+      ],
+      [
+        863,
+        666
+      ],
+      [
+        716,
+        694
+      ]
+    ],
+    "min_steps": 29,
+    "id": "hiertext:b4c832c157e48093:line:2:1",
+    "group": "hiertext:b4c832c157e48093",
+    "source_id": "b4c832c157e48093",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Gbe Globe-Werniche Co.. Ltd. London. B 235",
+    "gt": "gbeglobewernichecoltdlondonb235",
+    "bbox": [
+      43,
+      1000,
+      321,
+      1012
+    ],
+    "vertices": [
+      [
+        44,
+        1000
+      ],
+      [
+        321,
+        1001
+      ],
+      [
+        321,
+        1012
+      ],
+      [
+        43,
+        1010
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:a24b362c85e19e40:line:9:0",
+    "group": "hiertext:a24b362c85e19e40",
+    "source_id": "a24b362c85e19e40",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1470,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LA PLUS BELLE POUR ALLER DANSER",
+    "gt": "laplusbellepourallerdanser",
+    "bbox": [
+      139,
+      174,
+      253,
+      204
+    ],
+    "vertices": [
+      [
+        139,
+        198
+      ],
+      [
+        252,
+        174
+      ],
+      [
+        253,
+        181
+      ],
+      [
+        140,
+        204
+      ]
+    ],
+    "min_steps": 28,
+    "id": "hiertext:294e8c3df8641aec:line:1:2",
+    "group": "hiertext:294e8c3df8641aec",
+    "source_id": "294e8c3df8641aec",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      640,
+      480
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "www.fsc.org Cert no. SW-COC-002282",
+    "gt": "wwwfscorgcertnoswcoc002282",
+    "bbox": [
+      834,
+      1348,
+      998,
+      1363
+    ],
+    "vertices": [
+      [
+        834,
+        1352
+      ],
+      [
+        997,
+        1348
+      ],
+      [
+        998,
+        1360
+      ],
+      [
+        834,
+        1363
+      ]
+    ],
+    "min_steps": 30,
+    "id": "hiertext:13f5caa2ebb9e2c6:line:20:0",
+    "group": "hiertext:13f5caa2ebb9e2c6",
+    "source_id": "13f5caa2ebb9e2c6",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BLU captured all control points",
+    "gt": "blucapturedallcontrolpoints",
+    "bbox": [
+      682,
+      731,
+      901,
+      745
+    ],
+    "vertices": [
+      [
+        682,
+        731
+      ],
+      [
+        901,
+        731
+      ],
+      [
+        901,
+        745
+      ],
+      [
+        682,
+        745
+      ]
+    ],
+    "min_steps": 28,
+    "id": "hiertext:d9fb900a6913ba94:line:16:0",
+    "group": "hiertext:d9fb900a6913ba94",
+    "source_id": "d9fb900a6913ba94",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1000
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "But Definitely we do between Landlord-",
+    "gt": "butdefinitelywedobetweenlandlord",
+    "bbox": [
+      487,
+      212,
+      663,
+      225
+    ],
+    "vertices": [
+      [
+        487,
+        216
+      ],
+      [
+        662,
+        212
+      ],
+      [
+        663,
+        222
+      ],
+      [
+        487,
+        225
+      ]
+    ],
+    "min_steps": 33,
+    "id": "hiertext:388c7ad3fc5def33:line:22:0",
+    "group": "hiertext:388c7ad3fc5def33",
+    "source_id": "388c7ad3fc5def33",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      800,
+      712
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ASTE NAGUSIA XVIII. HIRI KROSA 20",
+    "gt": "astenagusiaxviiihirikrosa20",
+    "bbox": [
+      1133,
+      447,
+      1274,
+      473
+    ],
+    "vertices": [
+      [
+        1135,
+        447
+      ],
+      [
+        1274,
+        464
+      ],
+      [
+        1273,
+        473
+      ],
+      [
+        1133,
+        455
+      ]
+    ],
+    "min_steps": 29,
+    "id": "hiertext:31cb22c9ad934eeb:line:14:2",
+    "group": "hiertext:31cb22c9ad934eeb",
+    "source_id": "31cb22c9ad934eeb",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1064
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "D 50X50G8 TP5700 #002 9:58:4 LXT CPW9",
+    "gt": "d50x50g8tp57000029584lxtcpw9",
+    "bbox": [
+      0,
+      615,
+      1142,
+      746
+    ],
+    "vertices": [
+      [
+        1,
+        615
+      ],
+      [
+        1142,
+        715
+      ],
+      [
+        1139,
+        746
+      ],
+      [
+        -1,
+        645
+      ]
+    ],
+    "min_steps": 31,
+    "id": "hiertext:8f63d063307fe1bb:line:9:0",
+    "group": "hiertext:8f63d063307fe1bb",
+    "source_id": "8f63d063307fe1bb",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Museums & social issues jounal of",
+    "gt": "museumssocialissuesjounalof",
+    "bbox": [
+      62,
+      896,
+      216,
+      926
+    ],
+    "vertices": [
+      [
+        62,
+        918
+      ],
+      [
+        215,
+        896
+      ],
+      [
+        216,
+        905
+      ],
+      [
+        63,
+        926
+      ]
+    ],
+    "min_steps": 29,
+    "id": "hiertext:cc6166e35f555bc1:line:0:5",
+    "group": "hiertext:cc6166e35f555bc1",
+    "source_id": "cc6166e35f555bc1",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Historically, people at the lowest income levels have had to make",
+    "gt": "historicallypeopleatthelowestincomelevelshavehadtomake",
+    "bbox": [
+      412,
+      530,
+      907,
+      548
+    ],
+    "vertices": [
+      [
+        412,
+        530
+      ],
+      [
+        907,
+        530
+      ],
+      [
+        907,
+        548
+      ],
+      [
+        412,
+        548
+      ]
+    ],
+    "min_steps": 56,
+    "id": "hiertext:4fd49398412ee0f0:line:0:0",
+    "group": "hiertext:4fd49398412ee0f0",
+    "source_id": "4fd49398412ee0f0",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "We're here to join the conversation. We're here to raise the stakes.",
+    "gt": "wereheretojointheconversationwereheretoraisethestakes",
+    "bbox": [
+      276,
+      85,
+      816,
+      102
+    ],
+    "vertices": [
+      [
+        276,
+        85
+      ],
+      [
+        816,
+        85
+      ],
+      [
+        816,
+        102
+      ],
+      [
+        276,
+        102
+      ]
+    ],
+    "min_steps": 53,
+    "id": "hiertext:8d4c4249b12e37d8:line:1:0",
+    "group": "hiertext:8d4c4249b12e37d8",
+    "source_id": "8d4c4249b12e37d8",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1099,
+      772
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "TRADITIONAL IRISH RESTAURANT",
+    "gt": "traditionalirishrestaurant",
+    "bbox": [
+      843,
+      229,
+      1255,
+      394
+    ],
+    "vertices": [
+      [
+        852,
+        229
+      ],
+      [
+        1255,
+        368
+      ],
+      [
+        1246,
+        394
+      ],
+      [
+        843,
+        254
+      ]
+    ],
+    "min_steps": 26,
+    "id": "hiertext:417cfad1483563c3:line:2:0",
+    "group": "hiertext:417cfad1483563c3",
+    "source_id": "417cfad1483563c3",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Source: 2009 American Housing Survey, U.S. Census Bureau",
+    "gt": "source2009americanhousingsurveyuscensusbureau",
+    "bbox": [
+      37,
+      488,
+      392,
+      501
+    ],
+    "vertices": [
+      [
+        37,
+        488
+      ],
+      [
+        392,
+        488
+      ],
+      [
+        392,
+        501
+      ],
+      [
+        37,
+        501
+      ]
+    ],
+    "min_steps": 46,
+    "id": "hiertext:95661ff42f348069:line:3:0",
+    "group": "hiertext:95661ff42f348069",
+    "source_id": "95661ff42f348069",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      778,
+      512
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Business Support / Administration",
+    "gt": "businesssupportadministration",
+    "bbox": [
+      1318,
+      324,
+      1471,
+      342
+    ],
+    "vertices": [
+      [
+        1318,
+        331
+      ],
+      [
+        1470,
+        324
+      ],
+      [
+        1471,
+        336
+      ],
+      [
+        1318,
+        342
+      ]
+    ],
+    "min_steps": 32,
+    "id": "hiertext:e5d658ed794671c1:line:9:0",
+    "group": "hiertext:e5d658ed794671c1",
+    "source_id": "e5d658ed794671c1",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1036
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "We'll help you get clients for We!",
+    "gt": "wellhelpyougetclientsforwe",
+    "bbox": [
+      1032,
+      1127,
+      1164,
+      1199
+    ],
+    "vertices": [
+      [
+        1037,
+        1127
+      ],
+      [
+        1164,
+        1189
+      ],
+      [
+        1159,
+        1199
+      ],
+      [
+        1032,
+        1136
+      ]
+    ],
+    "min_steps": 27,
+    "id": "hiertext:d367fc3ce5af509a:line:15:0",
+    "group": "hiertext:d367fc3ce5af509a",
+    "source_id": "d367fc3ce5af509a",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "VIANIFESTATIONS LADELEIOLLS EN ANILUE",
+    "gt": "vianifestationsladeleiollsenanilue",
+    "bbox": [
+      6,
+      323,
+      1189,
+      376
+    ],
+    "vertices": [
+      [
+        6,
+        344
+      ],
+      [
+        1188,
+        323
+      ],
+      [
+        1189,
+        356
+      ],
+      [
+        6,
+        376
+      ]
+    ],
+    "min_steps": 35,
+    "id": "hiertext:8e979755bcb7c766:line:6:0",
+    "group": "hiertext:8e979755bcb7c766",
+    "source_id": "8e979755bcb7c766",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "e of eating quality Food at a reasonable",
+    "gt": "eofeatingqualityfoodatareasonable",
+    "bbox": [
+      887,
+      1102,
+      1200,
+      1244
+    ],
+    "vertices": [
+      [
+        887,
+        1206
+      ],
+      [
+        1198,
+        1102
+      ],
+      [
+        1211,
+        1141
+      ],
+      [
+        899,
+        1244
+      ]
+    ],
+    "min_steps": 34,
+    "id": "hiertext:a3f2606466e6ef64:line:0:3",
+    "group": "hiertext:a3f2606466e6ef64",
+    "source_id": "a3f2606466e6ef64",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "For non-emergency NYC info or comments, dial 311",
+    "gt": "fornonemergencynycinfoorcommentsdial311",
+    "bbox": [
+      20,
+      527,
+      303,
+      545
+    ],
+    "vertices": [
+      [
+        21,
+        527
+      ],
+      [
+        303,
+        532
+      ],
+      [
+        303,
+        545
+      ],
+      [
+        20,
+        539
+      ]
+    ],
+    "min_steps": 42,
+    "id": "hiertext:eb10dd70ef82672d:line:15:0",
+    "group": "hiertext:eb10dd70ef82672d",
+    "source_id": "eb10dd70ef82672d",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      640,
+      640
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "SCROP: Database (Access 2007) Microsoft Access",
+    "gt": "scropdatabaseaccess2007microsoftaccess",
+    "bbox": [
+      455,
+      6,
+      726,
+      20
+    ],
+    "vertices": [
+      [
+        455,
+        8
+      ],
+      [
+        725,
+        6
+      ],
+      [
+        726,
+        19
+      ],
+      [
+        455,
+        20
+      ]
+    ],
+    "min_steps": 43,
+    "id": "hiertext:9f18db1de906c2ac:line:15:0",
+    "group": "hiertext:9f18db1de906c2ac",
+    "source_id": "9f18db1de906c2ac",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1024,
+      768
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "REMOU LD IT NEARER TO THE HEARTS DESIRE",
+    "gt": "remoulditnearertotheheartsdesire",
+    "bbox": [
+      248,
+      30,
+      1346,
+      69
+    ],
+    "vertices": [
+      [
+        248,
+        32
+      ],
+      [
+        1345,
+        30
+      ],
+      [
+        1346,
+        68
+      ],
+      [
+        248,
+        69
+      ]
+    ],
+    "min_steps": 32,
+    "id": "hiertext:9f8bed4d96cb32c6:line:0:0",
+    "group": "hiertext:9f8bed4d96cb32c6",
+    "source_id": "9f8bed4d96cb32c6",
+    "source": "hiertext_test",
+    "bucket": "long_26_55",
+    "expected_size": [
+      1600,
+      1210
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Coca-Cola",
+    "gt": "cocacola",
+    "bbox": [
+      234,
+      212,
+      268,
+      224
+    ],
+    "vertices": [
+      [
+        234,
+        212
+      ],
+      [
+        268,
+        212
+      ],
+      [
+        268,
+        224
+      ],
+      [
+        234,
+        224
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:7cc97293bd4e2c73:word:0:21:0",
+    "group": "hiertext:7cc97293bd4e2c73",
+    "source_id": "7cc97293bd4e2c73",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      480,
+      282
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "OMN",
+    "gt": "omn",
+    "bbox": [
+      360,
+      500,
+      443,
+      521
+    ],
+    "vertices": [
+      [
+        360,
+        500
+      ],
+      [
+        443,
+        500
+      ],
+      [
+        443,
+        521
+      ],
+      [
+        360,
+        521
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:7e65409b38bbca51:word:12:0:0",
+    "group": "hiertext:7e65409b38bbca51",
+    "source_id": "7e65409b38bbca51",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "J.N.HENDERSON.",
+    "gt": "jnhenderson",
+    "bbox": [
+      364,
+      48,
+      556,
+      122
+    ],
+    "vertices": [
+      [
+        364,
+        95
+      ],
+      [
+        549,
+        48
+      ],
+      [
+        556,
+        76
+      ],
+      [
+        370,
+        122
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:179bddb0a59305a4:word:2:0:0",
+    "group": "hiertext:179bddb0a59305a4",
+    "source_id": "179bddb0a59305a4",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1067,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "trackstar",
+    "gt": "trackstar",
+    "bbox": [
+      964,
+      786,
+      1041,
+      822
+    ],
+    "vertices": [
+      [
+        964,
+        797
+      ],
+      [
+        1038,
+        786
+      ],
+      [
+        1041,
+        812
+      ],
+      [
+        967,
+        822
+      ]
+    ],
+    "min_steps": 9,
+    "id": "hiertext:a523053af545858a:word:9:0:0",
+    "group": "hiertext:a523053af545858a",
+    "source_id": "a523053af545858a",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "THEM",
+    "gt": "them",
+    "bbox": [
+      208,
+      136,
+      241,
+      154
+    ],
+    "vertices": [
+      [
+        210,
+        136
+      ],
+      [
+        241,
+        138
+      ],
+      [
+        240,
+        154
+      ],
+      [
+        208,
+        151
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:957a635f58bb5734:word:0:1:3",
+    "group": "hiertext:957a635f58bb5734",
+    "source_id": "957a635f58bb5734",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      944,
+      914
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "MINI-GOLF",
+    "gt": "minigolf",
+    "bbox": [
+      1415,
+      276,
+      1503,
+      299
+    ],
+    "vertices": [
+      [
+        1417,
+        276
+      ],
+      [
+        1503,
+        283
+      ],
+      [
+        1502,
+        299
+      ],
+      [
+        1415,
+        291
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:89ef0e5c35dcbcb5:word:2:0:0",
+    "group": "hiertext:89ef0e5c35dcbcb5",
+    "source_id": "89ef0e5c35dcbcb5",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      999
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "RON",
+    "gt": "ron",
+    "bbox": [
+      71,
+      637,
+      106,
+      662
+    ],
+    "vertices": [
+      [
+        71,
+        646
+      ],
+      [
+        101,
+        637
+      ],
+      [
+        106,
+        653
+      ],
+      [
+        75,
+        662
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:f71b331dc54bc76b:word:4:1:0",
+    "group": "hiertext:f71b331dc54bc76b",
+    "source_id": "f71b331dc54bc76b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1070
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "EDNA",
+    "gt": "edna",
+    "bbox": [
+      1320,
+      29,
+      1368,
+      54
+    ],
+    "vertices": [
+      [
+        1320,
+        44
+      ],
+      [
+        1364,
+        29
+      ],
+      [
+        1368,
+        39
+      ],
+      [
+        1323,
+        54
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:3579c5786069a7d7:word:11:3:0",
+    "group": "hiertext:3579c5786069a7d7",
+    "source_id": "3579c5786069a7d7",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Results",
+    "gt": "results",
+    "bbox": [
+      66,
+      180,
+      111,
+      192
+    ],
+    "vertices": [
+      [
+        66,
+        180
+      ],
+      [
+        111,
+        180
+      ],
+      [
+        111,
+        192
+      ],
+      [
+        66,
+        192
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:58b1eb95e3bdf981:word:16:0:1",
+    "group": "hiertext:58b1eb95e3bdf981",
+    "source_id": "58b1eb95e3bdf981",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      358,
+      608
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Ground",
+    "gt": "ground",
+    "bbox": [
+      1421,
+      719,
+      1539,
+      746
+    ],
+    "vertices": [
+      [
+        1421,
+        719
+      ],
+      [
+        1539,
+        719
+      ],
+      [
+        1539,
+        746
+      ],
+      [
+        1421,
+        746
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:9339c9c2639992c5:word:41:0:0",
+    "group": "hiertext:9339c9c2639992c5",
+    "source_id": "9339c9c2639992c5",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      847
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ZOFRI",
+    "gt": "zofri",
+    "bbox": [
+      427,
+      562,
+      603,
+      607
+    ],
+    "vertices": [
+      [
+        427,
+        569
+      ],
+      [
+        601,
+        562
+      ],
+      [
+        603,
+        600
+      ],
+      [
+        428,
+        607
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:1d070adce71bb744:word:0:0:0",
+    "group": "hiertext:1d070adce71bb744",
+    "source_id": "1d070adce71bb744",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "HERE",
+    "gt": "here",
+    "bbox": [
+      27,
+      196,
+      91,
+      222
+    ],
+    "vertices": [
+      [
+        27,
+        197
+      ],
+      [
+        90,
+        196
+      ],
+      [
+        91,
+        221
+      ],
+      [
+        27,
+        222
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:4511698ed5e9da0e:word:10:0:1",
+    "group": "hiertext:4511698ed5e9da0e",
+    "source_id": "4511698ed5e9da0e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1195
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "DasTelefonbuch.",
+    "gt": "dastelefonbuch",
+    "bbox": [
+      567,
+      135,
+      676,
+      163
+    ],
+    "vertices": [
+      [
+        569,
+        135
+      ],
+      [
+        676,
+        149
+      ],
+      [
+        675,
+        163
+      ],
+      [
+        567,
+        148
+      ]
+    ],
+    "min_steps": 14,
+    "id": "hiertext:0d7a151625d7ed38:word:2:0:0",
+    "group": "hiertext:0d7a151625d7ed38",
+    "source_id": "0d7a151625d7ed38",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      639
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "CHURCH",
+    "gt": "church",
+    "bbox": [
+      1100,
+      569,
+      1173,
+      581
+    ],
+    "vertices": [
+      [
+        1101,
+        569
+      ],
+      [
+        1173,
+        570
+      ],
+      [
+        1173,
+        581
+      ],
+      [
+        1100,
+        579
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:6fefe2049c1743bf:word:10:0:0",
+    "group": "hiertext:6fefe2049c1743bf",
+    "source_id": "6fefe2049c1743bf",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      934
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LOOOOOVE",
+    "gt": "looooove",
+    "bbox": [
+      571,
+      895,
+      729,
+      908
+    ],
+    "vertices": [
+      [
+        571,
+        895
+      ],
+      [
+        729,
+        895
+      ],
+      [
+        729,
+        908
+      ],
+      [
+        571,
+        908
+      ]
+    ],
+    "min_steps": 12,
+    "id": "hiertext:7f388c73f8ed7c39:word:5:0:2",
+    "group": "hiertext:7f388c73f8ed7c39",
+    "source_id": "7f388c73f8ed7c39",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "William",
+    "gt": "william",
+    "bbox": [
+      734,
+      433,
+      810,
+      453
+    ],
+    "vertices": [
+      [
+        734,
+        433
+      ],
+      [
+        810,
+        433
+      ],
+      [
+        810,
+        453
+      ],
+      [
+        734,
+        453
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:0d44ea16f816055c:word:0:120:0",
+    "group": "hiertext:0d44ea16f816055c",
+    "source_id": "0d44ea16f816055c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "INTERNATIOA",
+    "gt": "internatioa",
+    "bbox": [
+      184,
+      170,
+      323,
+      193
+    ],
+    "vertices": [
+      [
+        184,
+        170
+      ],
+      [
+        286,
+        171
+      ],
+      [
+        290,
+        173
+      ],
+      [
+        297,
+        173
+      ],
+      [
+        317,
+        174
+      ],
+      [
+        323,
+        174
+      ],
+      [
+        323,
+        192
+      ],
+      [
+        317,
+        192
+      ],
+      [
+        297,
+        192
+      ],
+      [
+        290,
+        192
+      ],
+      [
+        286,
+        193
+      ],
+      [
+        184,
+        192
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:7217c3ed645e6c9a:word:3:0:0",
+    "group": "hiertext:7217c3ed645e6c9a",
+    "source_id": "7217c3ed645e6c9a",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1059
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "FELLOWS",
+    "gt": "fellows",
+    "bbox": [
+      409,
+      1045,
+      794,
+      1204
+    ],
+    "vertices": [
+      [
+        426,
+        1045
+      ],
+      [
+        794,
+        1147
+      ],
+      [
+        778,
+        1204
+      ],
+      [
+        409,
+        1102
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:cf207ec4c3159dc9:word:48:0:0",
+    "group": "hiertext:cf207ec4c3159dc9",
+    "source_id": "cf207ec4c3159dc9",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "AFFILIATED",
+    "gt": "affiliated",
+    "bbox": [
+      835,
+      607,
+      892,
+      622
+    ],
+    "vertices": [
+      [
+        835,
+        614
+      ],
+      [
+        891,
+        607
+      ],
+      [
+        892,
+        615
+      ],
+      [
+        836,
+        622
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:062016e70bedb7f7:word:3:1:0",
+    "group": "hiertext:062016e70bedb7f7",
+    "source_id": "062016e70bedb7f7",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ARG",
+    "gt": "arg",
+    "bbox": [
+      308,
+      294,
+      362,
+      321
+    ],
+    "vertices": [
+      [
+        310,
+        294
+      ],
+      [
+        347,
+        298
+      ],
+      [
+        349,
+        300
+      ],
+      [
+        362,
+        304
+      ],
+      [
+        357,
+        321
+      ],
+      [
+        344,
+        317
+      ],
+      [
+        344,
+        317
+      ],
+      [
+        308,
+        310
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:aa745cd2a7d34d86:word:9:0:0",
+    "group": "hiertext:aa745cd2a7d34d86",
+    "source_id": "aa745cd2a7d34d86",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      900,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "PLAINS",
+    "gt": "plains",
+    "bbox": [
+      956,
+      1150,
+      982,
+      1162
+    ],
+    "vertices": [
+      [
+        958,
+        1150
+      ],
+      [
+        982,
+        1153
+      ],
+      [
+        981,
+        1162
+      ],
+      [
+        956,
+        1158
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:11a08a22fa42a55f:word:2:1:1",
+    "group": "hiertext:11a08a22fa42a55f",
+    "source_id": "11a08a22fa42a55f",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1070,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "SWANSCOMBE",
+    "gt": "swanscombe",
+    "bbox": [
+      239,
+      219,
+      372,
+      276
+    ],
+    "vertices": [
+      [
+        244,
+        219
+      ],
+      [
+        372,
+        264
+      ],
+      [
+        367,
+        276
+      ],
+      [
+        239,
+        231
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:c4d19566a68b33bb:word:2:0:0",
+    "group": "hiertext:c4d19566a68b33bb",
+    "source_id": "c4d19566a68b33bb",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      428,
+      401
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "DESI",
+    "gt": "desi",
+    "bbox": [
+      1136,
+      270,
+      1195,
+      299
+    ],
+    "vertices": [
+      [
+        1136,
+        272
+      ],
+      [
+        1194,
+        270
+      ],
+      [
+        1195,
+        297
+      ],
+      [
+        1136,
+        299
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:83555a1da1e23994:word:14:1:0",
+    "group": "hiertext:83555a1da1e23994",
+    "source_id": "83555a1da1e23994",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "FlossugAR",
+    "gt": "flossugar",
+    "bbox": [
+      1226,
+      1069,
+      1287,
+      1097
+    ],
+    "vertices": [
+      [
+        1229,
+        1069
+      ],
+      [
+        1287,
+        1075
+      ],
+      [
+        1284,
+        1097
+      ],
+      [
+        1226,
+        1090
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:435502e1df0bd7ac:word:8:36:0",
+    "group": "hiertext:435502e1df0bd7ac",
+    "source_id": "435502e1df0bd7ac",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BAND",
+    "gt": "band",
+    "bbox": [
+      29,
+      328,
+      82,
+      348
+    ],
+    "vertices": [
+      [
+        31,
+        328
+      ],
+      [
+        82,
+        331
+      ],
+      [
+        81,
+        348
+      ],
+      [
+        29,
+        344
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:dc8ec134e24c88c8:word:4:1:0",
+    "group": "hiertext:dc8ec134e24c88c8",
+    "source_id": "dc8ec134e24c88c8",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      700,
+      467
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "M22",
+    "gt": "m22",
+    "bbox": [
+      598,
+      923,
+      648,
+      950
+    ],
+    "vertices": [
+      [
+        601,
+        923
+      ],
+      [
+        648,
+        927
+      ],
+      [
+        646,
+        950
+      ],
+      [
+        598,
+        945
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:f9a5f14f332cba11:word:4:0:0",
+    "group": "hiertext:f9a5f14f332cba11",
+    "source_id": "f9a5f14f332cba11",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      768,
+      1024
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "OVER",
+    "gt": "over",
+    "bbox": [
+      1094,
+      963,
+      1160,
+      985
+    ],
+    "vertices": [
+      [
+        1094,
+        970
+      ],
+      [
+        1158,
+        963
+      ],
+      [
+        1160,
+        978
+      ],
+      [
+        1095,
+        985
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:c1ec3ef1916d6671:word:18:2:0",
+    "group": "hiertext:c1ec3ef1916d6671",
+    "source_id": "c1ec3ef1916d6671",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1170
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Energisk",
+    "gt": "energisk",
+    "bbox": [
+      645,
+      286,
+      750,
+      313
+    ],
+    "vertices": [
+      [
+        645,
+        287
+      ],
+      [
+        749,
+        286
+      ],
+      [
+        750,
+        312
+      ],
+      [
+        645,
+        313
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:c36cf5cab2244dae:word:0:0:0",
+    "group": "hiertext:c36cf5cab2244dae",
+    "source_id": "c36cf5cab2244dae",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1071
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "GREENVILL",
+    "gt": "greenvill",
+    "bbox": [
+      1540,
+      147,
+      1599,
+      160
+    ],
+    "vertices": [
+      [
+        1540,
+        151
+      ],
+      [
+        1598,
+        147
+      ],
+      [
+        1599,
+        156
+      ],
+      [
+        1540,
+        160
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:d0a1b65a110bfe7b:word:57:1:0",
+    "group": "hiertext:d0a1b65a110bfe7b",
+    "source_id": "d0a1b65a110bfe7b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1098
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ACHIEVEMENT",
+    "gt": "achievement",
+    "bbox": [
+      410,
+      430,
+      475,
+      445
+    ],
+    "vertices": [
+      [
+        412,
+        430
+      ],
+      [
+        475,
+        438
+      ],
+      [
+        474,
+        445
+      ],
+      [
+        410,
+        437
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:a9c9d4233525a014:word:1:1:1",
+    "group": "hiertext:a9c9d4233525a014",
+    "source_id": "a9c9d4233525a014",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      600,
+      800
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "edia",
+    "gt": "edia",
+    "bbox": [
+      492,
+      560,
+      539,
+      580
+    ],
+    "vertices": [
+      [
+        492,
+        560
+      ],
+      [
+        500,
+        560
+      ],
+      [
+        500,
+        560
+      ],
+      [
+        539,
+        562
+      ],
+      [
+        539,
+        579
+      ],
+      [
+        498,
+        580
+      ],
+      [
+        498,
+        580
+      ],
+      [
+        492,
+        578
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:391876022d90453c:word:12:0:0",
+    "group": "hiertext:391876022d90453c",
+    "source_id": "391876022d90453c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "R21",
+    "gt": "r21",
+    "bbox": [
+      298,
+      486,
+      340,
+      512
+    ],
+    "vertices": [
+      [
+        298,
+        486
+      ],
+      [
+        340,
+        486
+      ],
+      [
+        340,
+        512
+      ],
+      [
+        298,
+        512
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:3a19bc21fa663733:word:8:0:0",
+    "group": "hiertext:3a19bc21fa663733",
+    "source_id": "3a19bc21fa663733",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "220",
+    "gt": "220",
+    "bbox": [
+      457,
+      261,
+      486,
+      273
+    ],
+    "vertices": [
+      [
+        457,
+        261
+      ],
+      [
+        486,
+        261
+      ],
+      [
+        486,
+        273
+      ],
+      [
+        457,
+        273
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:b8818e92e586325b:word:17:0:0",
+    "group": "hiertext:b8818e92e586325b",
+    "source_id": "b8818e92e586325b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      600,
+      600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Exchange",
+    "gt": "exchange",
+    "bbox": [
+      359,
+      36,
+      484,
+      96
+    ],
+    "vertices": [
+      [
+        367,
+        36
+      ],
+      [
+        484,
+        66
+      ],
+      [
+        476,
+        96
+      ],
+      [
+        359,
+        66
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:6684c35822b57c29:word:3:0:0",
+    "group": "hiertext:6684c35822b57c29",
+    "source_id": "6684c35822b57c29",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "web",
+    "gt": "web",
+    "bbox": [
+      251,
+      29,
+      296,
+      47
+    ],
+    "vertices": [
+      [
+        251,
+        29
+      ],
+      [
+        296,
+        29
+      ],
+      [
+        296,
+        47
+      ],
+      [
+        251,
+        47
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:35469301b7035ea6:word:0:0:3",
+    "group": "hiertext:35469301b7035ea6",
+    "source_id": "35469301b7035ea6",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1087,
+      355
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ngs",
+    "gt": "ngs",
+    "bbox": [
+      475,
+      308,
+      545,
+      342
+    ],
+    "vertices": [
+      [
+        475,
+        309
+      ],
+      [
+        544,
+        308
+      ],
+      [
+        545,
+        341
+      ],
+      [
+        475,
+        342
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:a419d5dadfa98eec:word:4:4:0",
+    "group": "hiertext:a419d5dadfa98eec",
+    "source_id": "a419d5dadfa98eec",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1142
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LONGER",
+    "gt": "longer",
+    "bbox": [
+      1536,
+      66,
+      1572,
+      78
+    ],
+    "vertices": [
+      [
+        1538,
+        66
+      ],
+      [
+        1572,
+        70
+      ],
+      [
+        1571,
+        78
+      ],
+      [
+        1536,
+        73
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:c27bdcf8c1f6d30b:word:3:1:1",
+    "group": "hiertext:c27bdcf8c1f6d30b",
+    "source_id": "c27bdcf8c1f6d30b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Carlucies",
+    "gt": "carlucies",
+    "bbox": [
+      577,
+      36,
+      623,
+      48
+    ],
+    "vertices": [
+      [
+        578,
+        36
+      ],
+      [
+        623,
+        36
+      ],
+      [
+        623,
+        48
+      ],
+      [
+        577,
+        47
+      ]
+    ],
+    "min_steps": 9,
+    "id": "hiertext:a6d18bfdf042ee58:word:7:1:0",
+    "group": "hiertext:a6d18bfdf042ee58",
+    "source_id": "a6d18bfdf042ee58",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      800,
+      600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "unconference",
+    "gt": "unconference",
+    "bbox": [
+      1018,
+      339,
+      1222,
+      398
+    ],
+    "vertices": [
+      [
+        1020,
+        339
+      ],
+      [
+        1222,
+        345
+      ],
+      [
+        1221,
+        398
+      ],
+      [
+        1018,
+        391
+      ]
+    ],
+    "min_steps": 12,
+    "id": "hiertext:84aeabcca4806a58:word:8:0:0",
+    "group": "hiertext:84aeabcca4806a58",
+    "source_id": "84aeabcca4806a58",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1074
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "TEXAS",
+    "gt": "texas",
+    "bbox": [
+      244,
+      643,
+      316,
+      676
+    ],
+    "vertices": [
+      [
+        314,
+        676
+      ],
+      [
+        274,
+        666
+      ],
+      [
+        267,
+        665
+      ],
+      [
+        244,
+        652
+      ],
+      [
+        250,
+        643
+      ],
+      [
+        272,
+        655
+      ],
+      [
+        276,
+        657
+      ],
+      [
+        316,
+        667
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:ef3f08080fc73e50:word:0:0:0",
+    "group": "hiertext:ef3f08080fc73e50",
+    "source_id": "ef3f08080fc73e50",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "PLAYBOY",
+    "gt": "playboy",
+    "bbox": [
+      699,
+      622,
+      883,
+      634
+    ],
+    "vertices": [
+      [
+        699,
+        622
+      ],
+      [
+        883,
+        622
+      ],
+      [
+        883,
+        634
+      ],
+      [
+        699,
+        634
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:65478ac384075489:word:6:0:0",
+    "group": "hiertext:65478ac384075489",
+    "source_id": "65478ac384075489",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LOROSO",
+    "gt": "loroso",
+    "bbox": [
+      1112,
+      740,
+      1189,
+      757
+    ],
+    "vertices": [
+      [
+        1112,
+        742
+      ],
+      [
+        1188,
+        740
+      ],
+      [
+        1189,
+        755
+      ],
+      [
+        1112,
+        757
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:a54cc1ddf13f7f63:word:10:0:0",
+    "group": "hiertext:a54cc1ddf13f7f63",
+    "source_id": "a54cc1ddf13f7f63",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "bundfald.",
+    "gt": "bundfald",
+    "bbox": [
+      337,
+      826,
+      393,
+      841
+    ],
+    "vertices": [
+      [
+        337,
+        828
+      ],
+      [
+        392,
+        826
+      ],
+      [
+        393,
+        839
+      ],
+      [
+        337,
+        841
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:c91c3f82ca46e526:word:3:5:1",
+    "group": "hiertext:c91c3f82ca46e526",
+    "source_id": "c91c3f82ca46e526",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LEAD",
+    "gt": "lead",
+    "bbox": [
+      342,
+      297,
+      410,
+      317
+    ],
+    "vertices": [
+      [
+        343,
+        297
+      ],
+      [
+        410,
+        297
+      ],
+      [
+        410,
+        317
+      ],
+      [
+        342,
+        316
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:f55ef0e25c0ead94:word:10:0:0",
+    "group": "hiertext:f55ef0e25c0ead94",
+    "source_id": "f55ef0e25c0ead94",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "dai",
+    "gt": "dai",
+    "bbox": [
+      441,
+      438,
+      493,
+      476
+    ],
+    "vertices": [
+      [
+        441,
+        447
+      ],
+      [
+        488,
+        438
+      ],
+      [
+        493,
+        468
+      ],
+      [
+        446,
+        476
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:76e8136c2c3cd044:word:4:0:0",
+    "group": "hiertext:76e8136c2c3cd044",
+    "source_id": "76e8136c2c3cd044",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "185051",
+    "gt": "185051",
+    "bbox": [
+      1018,
+      644,
+      1108,
+      669
+    ],
+    "vertices": [
+      [
+        1018,
+        648
+      ],
+      [
+        1107,
+        644
+      ],
+      [
+        1108,
+        665
+      ],
+      [
+        1018,
+        669
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:c2be3423e145c8f4:word:13:0:0",
+    "group": "hiertext:c2be3423e145c8f4",
+    "source_id": "c2be3423e145c8f4",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "NIGHTINGALE",
+    "gt": "nightingale",
+    "bbox": [
+      221,
+      287,
+      1099,
+      451
+    ],
+    "vertices": [
+      [
+        227,
+        287
+      ],
+      [
+        1099,
+        408
+      ],
+      [
+        1093,
+        451
+      ],
+      [
+        221,
+        329
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:a7692eff7235b38e:word:0:0:1",
+    "group": "hiertext:a7692eff7235b38e",
+    "source_id": "a7692eff7235b38e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Seiniley",
+    "gt": "seiniley",
+    "bbox": [
+      503,
+      8,
+      535,
+      30
+    ],
+    "vertices": [
+      [
+        508,
+        8
+      ],
+      [
+        535,
+        21
+      ],
+      [
+        530,
+        30
+      ],
+      [
+        503,
+        17
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:9dfcb48d0df76698:word:4:15:0",
+    "group": "hiertext:9dfcb48d0df76698",
+    "source_id": "9dfcb48d0df76698",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      633,
+      300
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "studia.",
+    "gt": "studia",
+    "bbox": [
+      95,
+      185,
+      138,
+      197
+    ],
+    "vertices": [
+      [
+        95,
+        186
+      ],
+      [
+        137,
+        185
+      ],
+      [
+        138,
+        196
+      ],
+      [
+        95,
+        197
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:bdecd43ccfa639ee:word:5:8:2",
+    "group": "hiertext:bdecd43ccfa639ee",
+    "source_id": "bdecd43ccfa639ee",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ANAHTAR",
+    "gt": "anahtar",
+    "bbox": [
+      803,
+      485,
+      887,
+      500
+    ],
+    "vertices": [
+      [
+        803,
+        487
+      ],
+      [
+        886,
+        485
+      ],
+      [
+        887,
+        498
+      ],
+      [
+        803,
+        500
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:4f9c6a4107ac156f:word:8:0:0",
+    "group": "hiertext:4f9c6a4107ac156f",
+    "source_id": "4f9c6a4107ac156f",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1024,
+      725
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "one",
+    "gt": "one",
+    "bbox": [
+      467,
+      516,
+      514,
+      539
+    ],
+    "vertices": [
+      [
+        467,
+        517
+      ],
+      [
+        513,
+        516
+      ],
+      [
+        514,
+        538
+      ],
+      [
+        467,
+        539
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:f30dff7ca99c1c21:word:10:0:1",
+    "group": "hiertext:f30dff7ca99c1c21",
+    "source_id": "f30dff7ca99c1c21",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "POPEIL",
+    "gt": "popeil",
+    "bbox": [
+      124,
+      88,
+      181,
+      100
+    ],
+    "vertices": [
+      [
+        124,
+        88
+      ],
+      [
+        181,
+        88
+      ],
+      [
+        181,
+        100
+      ],
+      [
+        124,
+        100
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:1bb6a749fb607b1a:word:0:2:0",
+    "group": "hiertext:1bb6a749fb607b1a",
+    "source_id": "1bb6a749fb607b1a",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      640,
+      480
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LYDWELL",
+    "gt": "lydwell",
+    "bbox": [
+      942,
+      421,
+      1038,
+      439
+    ],
+    "vertices": [
+      [
+        942,
+        422
+      ],
+      [
+        1037,
+        421
+      ],
+      [
+        1038,
+        438
+      ],
+      [
+        942,
+        439
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:ebbfaef97fb368a3:word:5:0:1",
+    "group": "hiertext:ebbfaef97fb368a3",
+    "source_id": "ebbfaef97fb368a3",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "CFC",
+    "gt": "cfc",
+    "bbox": [
+      537,
+      584,
+      565,
+      597
+    ],
+    "vertices": [
+      [
+        537,
+        584
+      ],
+      [
+        547,
+        584
+      ],
+      [
+        547,
+        585
+      ],
+      [
+        565,
+        585
+      ],
+      [
+        565,
+        597
+      ],
+      [
+        547,
+        597
+      ],
+      [
+        547,
+        597
+      ],
+      [
+        537,
+        597
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:4800d73b26dbcb56:word:2:1:0",
+    "group": "hiertext:4800d73b26dbcb56",
+    "source_id": "4800d73b26dbcb56",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1120
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "PASTA",
+    "gt": "pasta",
+    "bbox": [
+      779,
+      451,
+      809,
+      470
+    ],
+    "vertices": [
+      [
+        779,
+        462
+      ],
+      [
+        806,
+        451
+      ],
+      [
+        809,
+        460
+      ],
+      [
+        782,
+        470
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:e82b8f468848d297:word:4:1:0",
+    "group": "hiertext:e82b8f468848d297",
+    "source_id": "e82b8f468848d297",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      921,
+      596
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "PATROL",
+    "gt": "patrol",
+    "bbox": [
+      36,
+      111,
+      159,
+      176
+    ],
+    "vertices": [
+      [
+        42,
+        111
+      ],
+      [
+        159,
+        123
+      ],
+      [
+        153,
+        176
+      ],
+      [
+        36,
+        164
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:6775e0b065bd6a22:word:0:0:0",
+    "group": "hiertext:6775e0b065bd6a22",
+    "source_id": "6775e0b065bd6a22",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      700,
+      700
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "the",
+    "gt": "the",
+    "bbox": [
+      234,
+      391,
+      323,
+      410
+    ],
+    "vertices": [
+      [
+        234,
+        392
+      ],
+      [
+        297,
+        391
+      ],
+      [
+        298,
+        393
+      ],
+      [
+        322,
+        392
+      ],
+      [
+        323,
+        408
+      ],
+      [
+        299,
+        409
+      ],
+      [
+        297,
+        409
+      ],
+      [
+        234,
+        410
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:d1f21f6b4cd3b4db:word:1:6:3",
+    "group": "hiertext:d1f21f6b4cd3b4db",
+    "source_id": "d1f21f6b4cd3b4db",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1227,
+      1500
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Four",
+    "gt": "four",
+    "bbox": [
+      614,
+      940,
+      673,
+      961
+    ],
+    "vertices": [
+      [
+        614,
+        940
+      ],
+      [
+        673,
+        940
+      ],
+      [
+        673,
+        961
+      ],
+      [
+        614,
+        961
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:050447dc6fb45d63:word:20:0:3",
+    "group": "hiertext:050447dc6fb45d63",
+    "source_id": "050447dc6fb45d63",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      984
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "www.delcampe.net",
+    "gt": "wwwdelcampenet",
+    "bbox": [
+      831,
+      754,
+      1002,
+      771
+    ],
+    "vertices": [
+      [
+        832,
+        754
+      ],
+      [
+        1002,
+        756
+      ],
+      [
+        1002,
+        771
+      ],
+      [
+        831,
+        768
+      ]
+    ],
+    "min_steps": 16,
+    "id": "hiertext:e2b33490460c37cc:word:9:0:0",
+    "group": "hiertext:e2b33490460c37cc",
+    "source_id": "e2b33490460c37cc",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1019,
+      772
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "automatically",
+    "gt": "automatically",
+    "bbox": [
+      387,
+      1358,
+      474,
+      1379
+    ],
+    "vertices": [
+      [
+        387,
+        1363
+      ],
+      [
+        473,
+        1358
+      ],
+      [
+        474,
+        1374
+      ],
+      [
+        387,
+        1379
+      ]
+    ],
+    "min_steps": 14,
+    "id": "hiertext:193dd2231f6b6e19:word:1:0:0",
+    "group": "hiertext:193dd2231f6b6e19",
+    "source_id": "193dd2231f6b6e19",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ENS",
+    "gt": "ens",
+    "bbox": [
+      385,
+      305,
+      413,
+      321
+    ],
+    "vertices": [
+      [
+        387,
+        305
+      ],
+      [
+        413,
+        306
+      ],
+      [
+        412,
+        321
+      ],
+      [
+        385,
+        319
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:fd010465ddd22a17:word:2:1:1",
+    "group": "hiertext:fd010465ddd22a17",
+    "source_id": "fd010465ddd22a17",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ama",
+    "gt": "ama",
+    "bbox": [
+      560,
+      831,
+      653,
+      874
+    ],
+    "vertices": [
+      [
+        560,
+        858
+      ],
+      [
+        585,
+        851
+      ],
+      [
+        587,
+        847
+      ],
+      [
+        648,
+        831
+      ],
+      [
+        653,
+        849
+      ],
+      [
+        592,
+        865
+      ],
+      [
+        590,
+        867
+      ],
+      [
+        565,
+        874
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:ae487a726de382ee:word:6:1:0",
+    "group": "hiertext:ae487a726de382ee",
+    "source_id": "ae487a726de382ee",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "600",
+    "gt": "600",
+    "bbox": [
+      775,
+      263,
+      799,
+      280
+    ],
+    "vertices": [
+      [
+        775,
+        263
+      ],
+      [
+        799,
+        263
+      ],
+      [
+        799,
+        280
+      ],
+      [
+        775,
+        280
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:ce5f526fcfa1f5d5:word:15:0:0",
+    "group": "hiertext:ce5f526fcfa1f5d5",
+    "source_id": "ce5f526fcfa1f5d5",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1567
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "106",
+    "gt": "106",
+    "bbox": [
+      822,
+      649,
+      847,
+      663
+    ],
+    "vertices": [
+      [
+        824,
+        649
+      ],
+      [
+        847,
+        650
+      ],
+      [
+        846,
+        663
+      ],
+      [
+        822,
+        661
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:4cdf416ac6bf1681:word:17:0:0",
+    "group": "hiertext:4cdf416ac6bf1681",
+    "source_id": "4cdf416ac6bf1681",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1059
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BEFORE",
+    "gt": "before",
+    "bbox": [
+      572,
+      902,
+      666,
+      927
+    ],
+    "vertices": [
+      [
+        572,
+        902
+      ],
+      [
+        666,
+        902
+      ],
+      [
+        666,
+        927
+      ],
+      [
+        572,
+        927
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:b6186be74496cbaf:word:7:8:0",
+    "group": "hiertext:b6186be74496cbaf",
+    "source_id": "b6186be74496cbaf",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "notiar",
+    "gt": "notiar",
+    "bbox": [
+      737,
+      857,
+      826,
+      880
+    ],
+    "vertices": [
+      [
+        738,
+        857
+      ],
+      [
+        826,
+        858
+      ],
+      [
+        826,
+        880
+      ],
+      [
+        737,
+        878
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:620a91d49a2e8429:word:52:2:4",
+    "group": "hiertext:620a91d49a2e8429",
+    "source_id": "620a91d49a2e8429",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1236
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "FROST",
+    "gt": "frost",
+    "bbox": [
+      1025,
+      880,
+      1060,
+      898
+    ],
+    "vertices": [
+      [
+        1028,
+        880
+      ],
+      [
+        1060,
+        889
+      ],
+      [
+        1057,
+        898
+      ],
+      [
+        1025,
+        888
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:6841e5ba64adc62c:word:1:12:1",
+    "group": "hiertext:6841e5ba64adc62c",
+    "source_id": "6841e5ba64adc62c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1066,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Sots",
+    "gt": "sots",
+    "bbox": [
+      825,
+      1448,
+      850,
+      1464
+    ],
+    "vertices": [
+      [
+        829,
+        1448
+      ],
+      [
+        850,
+        1455
+      ],
+      [
+        847,
+        1464
+      ],
+      [
+        825,
+        1456
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:3d95445c25739eef:word:46:1:0",
+    "group": "hiertext:3d95445c25739eef",
+    "source_id": "3d95445c25739eef",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Cisco",
+    "gt": "cisco",
+    "bbox": [
+      103,
+      97,
+      127,
+      113
+    ],
+    "vertices": [
+      [
+        103,
+        97
+      ],
+      [
+        127,
+        97
+      ],
+      [
+        127,
+        113
+      ],
+      [
+        103,
+        113
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:10408741c6db9515:word:12:0:0",
+    "group": "hiertext:10408741c6db9515",
+    "source_id": "10408741c6db9515",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      800,
+      600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Emergency",
+    "gt": "emergency",
+    "bbox": [
+      547,
+      527,
+      607,
+      541
+    ],
+    "vertices": [
+      [
+        548,
+        527
+      ],
+      [
+        607,
+        528
+      ],
+      [
+        607,
+        541
+      ],
+      [
+        547,
+        539
+      ]
+    ],
+    "min_steps": 9,
+    "id": "hiertext:a700c66cdb55a4bf:word:5:0:0",
+    "group": "hiertext:a700c66cdb55a4bf",
+    "source_id": "a700c66cdb55a4bf",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1068
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "fun.",
+    "gt": "fun",
+    "bbox": [
+      723,
+      76,
+      773,
+      108
+    ],
+    "vertices": [
+      [
+        729,
+        76
+      ],
+      [
+        773,
+        89
+      ],
+      [
+        768,
+        108
+      ],
+      [
+        723,
+        94
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:1148824448adf382:word:0:1:3",
+    "group": "hiertext:1148824448adf382",
+    "source_id": "1148824448adf382",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      900
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "GL+6,130",
+    "gt": "gl6130",
+    "bbox": [
+      946,
+      901,
+      996,
+      913
+    ],
+    "vertices": [
+      [
+        946,
+        902
+      ],
+      [
+        995,
+        901
+      ],
+      [
+        996,
+        912
+      ],
+      [
+        946,
+        913
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:89b0ea80c329b3ba:word:23:0:0",
+    "group": "hiertext:89b0ea80c329b3ba",
+    "source_id": "89b0ea80c329b3ba",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1249,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "MOURL",
+    "gt": "mourl",
+    "bbox": [
+      972,
+      995,
+      1003,
+      1007
+    ],
+    "vertices": [
+      [
+        974,
+        995
+      ],
+      [
+        1003,
+        999
+      ],
+      [
+        1002,
+        1007
+      ],
+      [
+        972,
+        1002
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:ec59710746674aa6:word:26:17:0",
+    "group": "hiertext:ec59710746674aa6",
+    "source_id": "ec59710746674aa6",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "AIRBUS",
+    "gt": "airbus",
+    "bbox": [
+      97,
+      172,
+      328,
+      298
+    ],
+    "vertices": [
+      [
+        111,
+        172
+      ],
+      [
+        328,
+        267
+      ],
+      [
+        314,
+        298
+      ],
+      [
+        97,
+        203
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:d7c4c5fdbc715f17:word:0:0:0",
+    "group": "hiertext:d7c4c5fdbc715f17",
+    "source_id": "d7c4c5fdbc715f17",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1024,
+      768
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ENTERTAINMENT",
+    "gt": "entertainment",
+    "bbox": [
+      405,
+      426,
+      519,
+      441
+    ],
+    "vertices": [
+      [
+        405,
+        428
+      ],
+      [
+        518,
+        426
+      ],
+      [
+        519,
+        439
+      ],
+      [
+        405,
+        441
+      ]
+    ],
+    "min_steps": 13,
+    "id": "hiertext:dcc167a617aa442e:word:0:0:0",
+    "group": "hiertext:dcc167a617aa442e",
+    "source_id": "dcc167a617aa442e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "JOHN",
+    "gt": "john",
+    "bbox": [
+      1445,
+      416,
+      1486,
+      429
+    ],
+    "vertices": [
+      [
+        1445,
+        417
+      ],
+      [
+        1485,
+        416
+      ],
+      [
+        1486,
+        428
+      ],
+      [
+        1445,
+        429
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:4ed3f2c8c09ff269:word:8:2:0",
+    "group": "hiertext:4ed3f2c8c09ff269",
+    "source_id": "4ed3f2c8c09ff269",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Hostess",
+    "gt": "hostess",
+    "bbox": [
+      359,
+      435,
+      607,
+      537
+    ],
+    "vertices": [
+      [
+        359,
+        461
+      ],
+      [
+        599,
+        435
+      ],
+      [
+        607,
+        511
+      ],
+      [
+        367,
+        537
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:f3adba8fffc24867:word:0:1:0",
+    "group": "hiertext:f3adba8fffc24867",
+    "source_id": "f3adba8fffc24867",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      916
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "MEXICO",
+    "gt": "mexico",
+    "bbox": [
+      236,
+      658,
+      563,
+      738
+    ],
+    "vertices": [
+      [
+        240,
+        658
+      ],
+      [
+        251,
+        662
+      ],
+      [
+        302,
+        681
+      ],
+      [
+        312,
+        684
+      ],
+      [
+        359,
+        702
+      ],
+      [
+        369,
+        705
+      ],
+      [
+        419,
+        721
+      ],
+      [
+        424,
+        722
+      ],
+      [
+        482,
+        726
+      ],
+      [
+        492,
+        727
+      ],
+      [
+        552,
+        725
+      ],
+      [
+        563,
+        725
+      ],
+      [
+        563,
+        737
+      ],
+      [
+        552,
+        737
+      ],
+      [
+        491,
+        738
+      ],
+      [
+        481,
+        737
+      ],
+      [
+        422,
+        732
+      ],
+      [
+        417,
+        731
+      ],
+      [
+        365,
+        715
+      ],
+      [
+        356,
+        713
+      ],
+      [
+        308,
+        695
+      ],
+      [
+        299,
+        692
+      ],
+      [
+        247,
+        673
+      ],
+      [
+        236,
+        669
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:90fc4083be61cd56:word:11:0:0",
+    "group": "hiertext:90fc4083be61cd56",
+    "source_id": "90fc4083be61cd56",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      653,
+      800
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "6AFRICAN",
+    "gt": "6african",
+    "bbox": [
+      147,
+      868,
+      189,
+      883
+    ],
+    "vertices": [
+      [
+        149,
+        868
+      ],
+      [
+        189,
+        876
+      ],
+      [
+        187,
+        883
+      ],
+      [
+        147,
+        875
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:a516f7abfda557d9:word:22:0:0",
+    "group": "hiertext:a516f7abfda557d9",
+    "source_id": "a516f7abfda557d9",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BOURNEMOUTH",
+    "gt": "bournemouth",
+    "bbox": [
+      1196,
+      877,
+      1245,
+      894
+    ],
+    "vertices": [
+      [
+        1196,
+        886
+      ],
+      [
+        1244,
+        877
+      ],
+      [
+        1245,
+        886
+      ],
+      [
+        1197,
+        894
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:c08753f4013b1288:word:2:1:0",
+    "group": "hiertext:c08753f4013b1288",
+    "source_id": "c08753f4013b1288",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "EIN",
+    "gt": "ein",
+    "bbox": [
+      231,
+      146,
+      288,
+      160
+    ],
+    "vertices": [
+      [
+        232,
+        146
+      ],
+      [
+        288,
+        155
+      ],
+      [
+        287,
+        160
+      ],
+      [
+        231,
+        151
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:2aa805c64f6ca1bd:word:1:43:0",
+    "group": "hiertext:2aa805c64f6ca1bd",
+    "source_id": "2aa805c64f6ca1bd",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      800,
+      576
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Newly",
+    "gt": "newly",
+    "bbox": [
+      339,
+      354,
+      375,
+      366
+    ],
+    "vertices": [
+      [
+        339,
+        355
+      ],
+      [
+        374,
+        354
+      ],
+      [
+        375,
+        365
+      ],
+      [
+        339,
+        366
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:82cd324db17f0791:word:6:0:0",
+    "group": "hiertext:82cd324db17f0791",
+    "source_id": "82cd324db17f0791",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "EXTILONE",
+    "gt": "extilone",
+    "bbox": [
+      933,
+      861,
+      966,
+      873
+    ],
+    "vertices": [
+      [
+        933,
+        866
+      ],
+      [
+        965,
+        861
+      ],
+      [
+        966,
+        868
+      ],
+      [
+        934,
+        873
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:83fcb07416555a37:word:0:12:1",
+    "group": "hiertext:83fcb07416555a37",
+    "source_id": "83fcb07416555a37",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1063
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "hoT",
+    "gt": "hot",
+    "bbox": [
+      685,
+      779,
+      719,
+      803
+    ],
+    "vertices": [
+      [
+        688,
+        779
+      ],
+      [
+        719,
+        781
+      ],
+      [
+        717,
+        803
+      ],
+      [
+        685,
+        800
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:288e8f2ff38e640e:word:23:0:0",
+    "group": "hiertext:288e8f2ff38e640e",
+    "source_id": "288e8f2ff38e640e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      899
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Entrance",
+    "gt": "entrance",
+    "bbox": [
+      74,
+      474,
+      136,
+      486
+    ],
+    "vertices": [
+      [
+        74,
+        474
+      ],
+      [
+        136,
+        474
+      ],
+      [
+        136,
+        486
+      ],
+      [
+        74,
+        486
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:6f7098e3c98596cb:word:33:0:0",
+    "group": "hiertext:6f7098e3c98596cb",
+    "source_id": "6f7098e3c98596cb",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Building",
+    "gt": "building",
+    "bbox": [
+      13,
+      418,
+      93,
+      436
+    ],
+    "vertices": [
+      [
+        14,
+        418
+      ],
+      [
+        93,
+        419
+      ],
+      [
+        93,
+        436
+      ],
+      [
+        13,
+        434
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:2cc3b2a88ced9761:word:0:0:1",
+    "group": "hiertext:2cc3b2a88ced9761",
+    "source_id": "2cc3b2a88ced9761",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1059
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Lastoragione",
+    "gt": "lastoragione",
+    "bbox": [
+      215,
+      1448,
+      269,
+      1464
+    ],
+    "vertices": [
+      [
+        216,
+        1448
+      ],
+      [
+        269,
+        1449
+      ],
+      [
+        269,
+        1464
+      ],
+      [
+        215,
+        1462
+      ]
+    ],
+    "min_steps": 12,
+    "id": "hiertext:3184e0c2ea6399c6:word:5:0:1",
+    "group": "hiertext:3184e0c2ea6399c6",
+    "source_id": "3184e0c2ea6399c6",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1143,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "SURY",
+    "gt": "sury",
+    "bbox": [
+      425,
+      508,
+      449,
+      522
+    ],
+    "vertices": [
+      [
+        425,
+        516
+      ],
+      [
+        446,
+        508
+      ],
+      [
+        449,
+        514
+      ],
+      [
+        427,
+        522
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:e7c6795312d61419:word:26:1:0",
+    "group": "hiertext:e7c6795312d61419",
+    "source_id": "e7c6795312d61419",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1061
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BEA",
+    "gt": "bea",
+    "bbox": [
+      824,
+      514,
+      852,
+      537
+    ],
+    "vertices": [
+      [
+        824,
+        529
+      ],
+      [
+        846,
+        514
+      ],
+      [
+        852,
+        522
+      ],
+      [
+        829,
+        537
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:1972ea2128c38dc1:word:5:0:2",
+    "group": "hiertext:1972ea2128c38dc1",
+    "source_id": "1972ea2128c38dc1",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "North",
+    "gt": "north",
+    "bbox": [
+      400,
+      935,
+      437,
+      955
+    ],
+    "vertices": [
+      [
+        435,
+        955
+      ],
+      [
+        400,
+        947
+      ],
+      [
+        403,
+        935
+      ],
+      [
+        437,
+        942
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:a02870b999ad1563:word:59:0:0",
+    "group": "hiertext:a02870b999ad1563",
+    "source_id": "a02870b999ad1563",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Loki",
+    "gt": "loki",
+    "bbox": [
+      654,
+      1221,
+      694,
+      1239
+    ],
+    "vertices": [
+      [
+        694,
+        1239
+      ],
+      [
+        654,
+        1239
+      ],
+      [
+        654,
+        1221
+      ],
+      [
+        694,
+        1221
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:0addbad1de5dfe68:word:0:0:0",
+    "group": "hiertext:0addbad1de5dfe68",
+    "source_id": "0addbad1de5dfe68",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      898,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "473",
+    "gt": "473",
+    "bbox": [
+      560,
+      1015,
+      592,
+      1037
+    ],
+    "vertices": [
+      [
+        562,
+        1015
+      ],
+      [
+        592,
+        1017
+      ],
+      [
+        590,
+        1037
+      ],
+      [
+        560,
+        1034
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:1ba3ae48fcc56592:word:8:0:0",
+    "group": "hiertext:1ba3ae48fcc56592",
+    "source_id": "1ba3ae48fcc56592",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "WILL",
+    "gt": "will",
+    "bbox": [
+      245,
+      426,
+      332,
+      488
+    ],
+    "vertices": [
+      [
+        245,
+        437
+      ],
+      [
+        326,
+        426
+      ],
+      [
+        332,
+        478
+      ],
+      [
+        251,
+        488
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:4625242e5eade8d2:word:1:0:0",
+    "group": "hiertext:4625242e5eade8d2",
+    "source_id": "4625242e5eade8d2",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1269,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Nachrichten",
+    "gt": "nachrichten",
+    "bbox": [
+      217,
+      4,
+      264,
+      23
+    ],
+    "vertices": [
+      [
+        220,
+        4
+      ],
+      [
+        264,
+        12
+      ],
+      [
+        262,
+        23
+      ],
+      [
+        217,
+        15
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:19263af1c9181741:word:10:0:1",
+    "group": "hiertext:19263af1c9181741",
+    "source_id": "19263af1c9181741",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      800,
+      601
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "NAL",
+    "gt": "nal",
+    "bbox": [
+      1075,
+      478,
+      1124,
+      509
+    ],
+    "vertices": [
+      [
+        1075,
+        479
+      ],
+      [
+        1123,
+        478
+      ],
+      [
+        1124,
+        508
+      ],
+      [
+        1075,
+        509
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:f75ffcc060c02b92:word:16:0:0",
+    "group": "hiertext:f75ffcc060c02b92",
+    "source_id": "f75ffcc060c02b92",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BCE",
+    "gt": "bce",
+    "bbox": [
+      1524,
+      200,
+      1564,
+      222
+    ],
+    "vertices": [
+      [
+        1524,
+        210
+      ],
+      [
+        1560,
+        200
+      ],
+      [
+        1564,
+        212
+      ],
+      [
+        1527,
+        222
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:ef9a93746f5a9d74:word:8:0:0",
+    "group": "hiertext:ef9a93746f5a9d74",
+    "source_id": "ef9a93746f5a9d74",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1015
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "DINNER",
+    "gt": "dinner",
+    "bbox": [
+      926,
+      808,
+      996,
+      834
+    ],
+    "vertices": [
+      [
+        927,
+        808
+      ],
+      [
+        996,
+        809
+      ],
+      [
+        996,
+        834
+      ],
+      [
+        926,
+        832
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:0c13fa689764c767:word:11:0:0",
+    "group": "hiertext:0c13fa689764c767",
+    "source_id": "0c13fa689764c767",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "SCALE",
+    "gt": "scale",
+    "bbox": [
+      532,
+      642,
+      562,
+      656
+    ],
+    "vertices": [
+      [
+        535,
+        642
+      ],
+      [
+        562,
+        649
+      ],
+      [
+        560,
+        656
+      ],
+      [
+        532,
+        649
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:0be69541683e2edb:word:26:0:0",
+    "group": "hiertext:0be69541683e2edb",
+    "source_id": "0be69541683e2edb",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      900
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BASKET",
+    "gt": "basket",
+    "bbox": [
+      718,
+      766,
+      862,
+      809
+    ],
+    "vertices": [
+      [
+        718,
+        766
+      ],
+      [
+        846,
+        766
+      ],
+      [
+        849,
+        782
+      ],
+      [
+        859,
+        781
+      ],
+      [
+        862,
+        808
+      ],
+      [
+        852,
+        809
+      ],
+      [
+        846,
+        809
+      ],
+      [
+        718,
+        809
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:addfc6ee73d4b8b7:word:5:5:1",
+    "group": "hiertext:addfc6ee73d4b8b7",
+    "source_id": "addfc6ee73d4b8b7",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Composition",
+    "gt": "composition",
+    "bbox": [
+      9,
+      452,
+      81,
+      467
+    ],
+    "vertices": [
+      [
+        10,
+        452
+      ],
+      [
+        81,
+        453
+      ],
+      [
+        81,
+        467
+      ],
+      [
+        9,
+        465
+      ]
+    ],
+    "min_steps": 11,
+    "id": "hiertext:b94f96bf42bb8a7a:word:17:0:0",
+    "group": "hiertext:b94f96bf42bb8a7a",
+    "source_id": "b94f96bf42bb8a7a",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1145,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "CENTER",
+    "gt": "center",
+    "bbox": [
+      166,
+      1103,
+      292,
+      1143
+    ],
+    "vertices": [
+      [
+        166,
+        1122
+      ],
+      [
+        289,
+        1103
+      ],
+      [
+        292,
+        1124
+      ],
+      [
+        169,
+        1143
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:331d598b3229b88e:word:27:0:0",
+    "group": "hiertext:331d598b3229b88e",
+    "source_id": "331d598b3229b88e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1597,
+      1336
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "SAMSUNG",
+    "gt": "samsung",
+    "bbox": [
+      419,
+      65,
+      474,
+      82
+    ],
+    "vertices": [
+      [
+        419,
+        74
+      ],
+      [
+        473,
+        65
+      ],
+      [
+        474,
+        74
+      ],
+      [
+        420,
+        82
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:d9ce3cc3080a374b:word:37:0:0",
+    "group": "hiertext:d9ce3cc3080a374b",
+    "source_id": "d9ce3cc3080a374b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1024,
+      683
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Crime",
+    "gt": "crime",
+    "bbox": [
+      253,
+      1105,
+      461,
+      1165
+    ],
+    "vertices": [
+      [
+        254,
+        1105
+      ],
+      [
+        461,
+        1105
+      ],
+      [
+        461,
+        1165
+      ],
+      [
+        253,
+        1164
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:33dd76e1b274d13d:word:4:0:0",
+    "group": "hiertext:33dd76e1b274d13d",
+    "source_id": "33dd76e1b274d13d",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1236,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Tyv",
+    "gt": "tyv",
+    "bbox": [
+      645,
+      546,
+      685,
+      567
+    ],
+    "vertices": [
+      [
+        646,
+        546
+      ],
+      [
+        685,
+        546
+      ],
+      [
+        685,
+        567
+      ],
+      [
+        645,
+        566
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:53b4a6f07d1b4116:word:5:26:0",
+    "group": "hiertext:53b4a6f07d1b4116",
+    "source_id": "53b4a6f07d1b4116",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "eisillegal.org",
+    "gt": "eisillegalorg",
+    "bbox": [
+      0,
+      259,
+      123,
+      278
+    ],
+    "vertices": [
+      [
+        0,
+        259
+      ],
+      [
+        123,
+        259
+      ],
+      [
+        123,
+        278
+      ],
+      [
+        0,
+        278
+      ]
+    ],
+    "min_steps": 14,
+    "id": "hiertext:b44e68d0820a80d9:word:4:2:0",
+    "group": "hiertext:b44e68d0820a80d9",
+    "source_id": "b44e68d0820a80d9",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1064
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "RIVE.",
+    "gt": "rive",
+    "bbox": [
+      1167,
+      144,
+      1205,
+      160
+    ],
+    "vertices": [
+      [
+        1170,
+        144
+      ],
+      [
+        1174,
+        145
+      ],
+      [
+        1174,
+        144
+      ],
+      [
+        1205,
+        145
+      ],
+      [
+        1205,
+        160
+      ],
+      [
+        1174,
+        159
+      ],
+      [
+        1171,
+        158
+      ],
+      [
+        1167,
+        157
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:42d58fc6d5f3b296:word:2:5:0",
+    "group": "hiertext:42d58fc6d5f3b296",
+    "source_id": "42d58fc6d5f3b296",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1043
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "$5.00",
+    "gt": "500",
+    "bbox": [
+      243,
+      440,
+      297,
+      460
+    ],
+    "vertices": [
+      [
+        244,
+        440
+      ],
+      [
+        297,
+        440
+      ],
+      [
+        297,
+        460
+      ],
+      [
+        243,
+        459
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:2da7c302f37b9f01:word:15:0:0",
+    "group": "hiertext:2da7c302f37b9f01",
+    "source_id": "2da7c302f37b9f01",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      480,
+      640
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Hunger",
+    "gt": "hunger",
+    "bbox": [
+      254,
+      167,
+      305,
+      183
+    ],
+    "vertices": [
+      [
+        254,
+        168
+      ],
+      [
+        304,
+        167
+      ],
+      [
+        305,
+        182
+      ],
+      [
+        254,
+        183
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:a43793e91991450c:word:4:0:1",
+    "group": "hiertext:a43793e91991450c",
+    "source_id": "a43793e91991450c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ChocoNut",
+    "gt": "choconut",
+    "bbox": [
+      780,
+      292,
+      863,
+      313
+    ],
+    "vertices": [
+      [
+        780,
+        293
+      ],
+      [
+        862,
+        292
+      ],
+      [
+        863,
+        312
+      ],
+      [
+        780,
+        313
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:b24e7fcf35924845:word:9:0:0",
+    "group": "hiertext:b24e7fcf35924845",
+    "source_id": "b24e7fcf35924845",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1050,
+      750
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "oping",
+    "gt": "oping",
+    "bbox": [
+      0,
+      345,
+      38,
+      365
+    ],
+    "vertices": [
+      [
+        0,
+        346
+      ],
+      [
+        37,
+        345
+      ],
+      [
+        38,
+        364
+      ],
+      [
+        0,
+        365
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:147e1e4f1858bd87:word:9:3:0",
+    "group": "hiertext:147e1e4f1858bd87",
+    "source_id": "147e1e4f1858bd87",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "MANTIS",
+    "gt": "mantis",
+    "bbox": [
+      1303,
+      754,
+      1328,
+      767
+    ],
+    "vertices": [
+      [
+        1306,
+        754
+      ],
+      [
+        1328,
+        760
+      ],
+      [
+        1326,
+        767
+      ],
+      [
+        1303,
+        761
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:a9b13569c571bf43:word:18:0:0",
+    "group": "hiertext:a9b13569c571bf43",
+    "source_id": "a9b13569c571bf43",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "WEB",
+    "gt": "web",
+    "bbox": [
+      873,
+      200,
+      980,
+      242
+    ],
+    "vertices": [
+      [
+        873,
+        208
+      ],
+      [
+        977,
+        200
+      ],
+      [
+        980,
+        234
+      ],
+      [
+        875,
+        242
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:4f9c94d3c8cba03f:word:0:0:1",
+    "group": "hiertext:4f9c94d3c8cba03f",
+    "source_id": "4f9c94d3c8cba03f",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Genie",
+    "gt": "genie",
+    "bbox": [
+      323,
+      471,
+      402,
+      494
+    ],
+    "vertices": [
+      [
+        402,
+        494
+      ],
+      [
+        323,
+        494
+      ],
+      [
+        323,
+        471
+      ],
+      [
+        402,
+        471
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:00077e330dbb3c57:word:5:2:0",
+    "group": "hiertext:00077e330dbb3c57",
+    "source_id": "00077e330dbb3c57",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Hard",
+    "gt": "hard",
+    "bbox": [
+      1074,
+      327,
+      1132,
+      351
+    ],
+    "vertices": [
+      [
+        1076,
+        327
+      ],
+      [
+        1132,
+        329
+      ],
+      [
+        1131,
+        351
+      ],
+      [
+        1074,
+        348
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:508d291dbb33dc9f:word:0:6:0",
+    "group": "hiertext:508d291dbb33dc9f",
+    "source_id": "508d291dbb33dc9f",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1062
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Circus",
+    "gt": "circus",
+    "bbox": [
+      738,
+      322,
+      769,
+      339
+    ],
+    "vertices": [
+      [
+        738,
+        324
+      ],
+      [
+        768,
+        322
+      ],
+      [
+        769,
+        337
+      ],
+      [
+        739,
+        339
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:2aec601d9f1c0dcc:word:5:0:1",
+    "group": "hiertext:2aec601d9f1c0dcc",
+    "source_id": "2aec601d9f1c0dcc",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "THAMES",
+    "gt": "thames",
+    "bbox": [
+      211,
+      87,
+      296,
+      107
+    ],
+    "vertices": [
+      [
+        211,
+        87
+      ],
+      [
+        296,
+        87
+      ],
+      [
+        296,
+        107
+      ],
+      [
+        211,
+        107
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:bf749e1c812f749d:word:18:2:0",
+    "group": "hiertext:bf749e1c812f749d",
+    "source_id": "bf749e1c812f749d",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1137,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Rose",
+    "gt": "rose",
+    "bbox": [
+      703,
+      227,
+      733,
+      242
+    ],
+    "vertices": [
+      [
+        703,
+        227
+      ],
+      [
+        733,
+        227
+      ],
+      [
+        733,
+        242
+      ],
+      [
+        703,
+        242
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:8cb5ff8b26c062b3:word:8:0:1",
+    "group": "hiertext:8cb5ff8b26c062b3",
+    "source_id": "8cb5ff8b26c062b3",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1024,
+      311
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Counts",
+    "gt": "counts",
+    "bbox": [
+      486,
+      26,
+      554,
+      40
+    ],
+    "vertices": [
+      [
+        487,
+        26
+      ],
+      [
+        554,
+        26
+      ],
+      [
+        554,
+        40
+      ],
+      [
+        486,
+        39
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:60af25bb385f7c10:word:7:0:0",
+    "group": "hiertext:60af25bb385f7c10",
+    "source_id": "60af25bb385f7c10",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      769,
+      394
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "world",
+    "gt": "world",
+    "bbox": [
+      913,
+      407,
+      1016,
+      437
+    ],
+    "vertices": [
+      [
+        913,
+        409
+      ],
+      [
+        1015,
+        407
+      ],
+      [
+        1016,
+        435
+      ],
+      [
+        913,
+        437
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:fe7dcff4909cf3b5:word:7:2:2",
+    "group": "hiertext:fe7dcff4909cf3b5",
+    "source_id": "fe7dcff4909cf3b5",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Here",
+    "gt": "here",
+    "bbox": [
+      1054,
+      564,
+      1156,
+      607
+    ],
+    "vertices": [
+      [
+        1054,
+        570
+      ],
+      [
+        1153,
+        564
+      ],
+      [
+        1156,
+        601
+      ],
+      [
+        1056,
+        607
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:65857b36bb1d2489:word:1:1:0",
+    "group": "hiertext:65857b36bb1d2489",
+    "source_id": "65857b36bb1d2489",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1092
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "azi",
+    "gt": "azi",
+    "bbox": [
+      448,
+      218,
+      478,
+      236
+    ],
+    "vertices": [
+      [
+        448,
+        222
+      ],
+      [
+        476,
+        218
+      ],
+      [
+        478,
+        232
+      ],
+      [
+        450,
+        236
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:d2ec53f121a1e03e:word:0:5:0",
+    "group": "hiertext:d2ec53f121a1e03e",
+    "source_id": "d2ec53f121a1e03e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      480,
+      361
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "KIRSTEN",
+    "gt": "kirsten",
+    "bbox": [
+      779,
+      145,
+      826,
+      157
+    ],
+    "vertices": [
+      [
+        779,
+        147
+      ],
+      [
+        825,
+        145
+      ],
+      [
+        826,
+        155
+      ],
+      [
+        779,
+        157
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:ecaee10dc26d9e6e:word:0:1:0",
+    "group": "hiertext:ecaee10dc26d9e6e",
+    "source_id": "ecaee10dc26d9e6e",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1062
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "STOP",
+    "gt": "stop",
+    "bbox": [
+      870,
+      224,
+      905,
+      250
+    ],
+    "vertices": [
+      [
+        877,
+        224
+      ],
+      [
+        905,
+        235
+      ],
+      [
+        899,
+        250
+      ],
+      [
+        870,
+        238
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:f863ede5956e766c:word:0:0:0",
+    "group": "hiertext:f863ede5956e766c",
+    "source_id": "f863ede5956e766c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1024,
+      683
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "FANEXPO",
+    "gt": "fanexpo",
+    "bbox": [
+      479,
+      356,
+      586,
+      385
+    ],
+    "vertices": [
+      [
+        479,
+        359
+      ],
+      [
+        585,
+        356
+      ],
+      [
+        586,
+        382
+      ],
+      [
+        479,
+        385
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:a45f3ee60450f1b8:word:13:0:0",
+    "group": "hiertext:a45f3ee60450f1b8",
+    "source_id": "a45f3ee60450f1b8",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "yoMI",
+    "gt": "yomi",
+    "bbox": [
+      953,
+      742,
+      1104,
+      796
+    ],
+    "vertices": [
+      [
+        958,
+        742
+      ],
+      [
+        1104,
+        759
+      ],
+      [
+        1100,
+        796
+      ],
+      [
+        953,
+        778
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:12d5fb117f3e56c2:word:1:0:0",
+    "group": "hiertext:12d5fb117f3e56c2",
+    "source_id": "12d5fb117f3e56c2",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "sweetriot",
+    "gt": "sweetriot",
+    "bbox": [
+      5,
+      896,
+      97,
+      928
+    ],
+    "vertices": [
+      [
+        5,
+        912
+      ],
+      [
+        60,
+        904
+      ],
+      [
+        62,
+        900
+      ],
+      [
+        95,
+        896
+      ],
+      [
+        97,
+        913
+      ],
+      [
+        64,
+        917
+      ],
+      [
+        63,
+        920
+      ],
+      [
+        7,
+        928
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:904454bf44ff2b17:word:11:13:0",
+    "group": "hiertext:904454bf44ff2b17",
+    "source_id": "904454bf44ff2b17",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1071
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "www.v",
+    "gt": "wwwv",
+    "bbox": [
+      842,
+      354,
+      866,
+      369
+    ],
+    "vertices": [
+      [
+        866,
+        358
+      ],
+      [
+        844,
+        369
+      ],
+      [
+        842,
+        365
+      ],
+      [
+        864,
+        354
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:f3c8794b6b24839b:word:18:1:1",
+    "group": "hiertext:f3c8794b6b24839b",
+    "source_id": "f3c8794b6b24839b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "3.ft.",
+    "gt": "3ft",
+    "bbox": [
+      510,
+      895,
+      546,
+      911
+    ],
+    "vertices": [
+      [
+        510,
+        895
+      ],
+      [
+        546,
+        895
+      ],
+      [
+        546,
+        911
+      ],
+      [
+        510,
+        911
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:9b51c245b0faa1b3:word:10:0:0",
+    "group": "hiertext:9b51c245b0faa1b3",
+    "source_id": "9b51c245b0faa1b3",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      945,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Budweise",
+    "gt": "budweise",
+    "bbox": [
+      1049,
+      565,
+      1163,
+      618
+    ],
+    "vertices": [
+      [
+        1056,
+        565
+      ],
+      [
+        1163,
+        598
+      ],
+      [
+        1157,
+        618
+      ],
+      [
+        1049,
+        584
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:f54e5810028093d2:word:0:47:0",
+    "group": "hiertext:f54e5810028093d2",
+    "source_id": "f54e5810028093d2",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "DESAHUCIOS",
+    "gt": "desahucios",
+    "bbox": [
+      1358,
+      286,
+      1530,
+      307
+    ],
+    "vertices": [
+      [
+        1358,
+        286
+      ],
+      [
+        1530,
+        286
+      ],
+      [
+        1530,
+        307
+      ],
+      [
+        1358,
+        307
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:cdcb2cbd5f2b0e64:word:1:1:0",
+    "group": "hiertext:cdcb2cbd5f2b0e64",
+    "source_id": "cdcb2cbd5f2b0e64",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1062
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "ter",
+    "gt": "ter",
+    "bbox": [
+      565,
+      1227,
+      602,
+      1243
+    ],
+    "vertices": [
+      [
+        566,
+        1227
+      ],
+      [
+        602,
+        1227
+      ],
+      [
+        602,
+        1243
+      ],
+      [
+        565,
+        1242
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:40807770e431cb3b:word:24:0:1",
+    "group": "hiertext:40807770e431cb3b",
+    "source_id": "40807770e431cb3b",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1066,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "F-ANT",
+    "gt": "fant",
+    "bbox": [
+      1296,
+      649,
+      1452,
+      739
+    ],
+    "vertices": [
+      [
+        1296,
+        690
+      ],
+      [
+        1438,
+        649
+      ],
+      [
+        1452,
+        698
+      ],
+      [
+        1309,
+        739
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:564d0719fbaf4ca3:word:0:0:0",
+    "group": "hiertext:564d0719fbaf4ca3",
+    "source_id": "564d0719fbaf4ca3",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Saints",
+    "gt": "saints",
+    "bbox": [
+      823,
+      543,
+      860,
+      559
+    ],
+    "vertices": [
+      [
+        823,
+        545
+      ],
+      [
+        859,
+        543
+      ],
+      [
+        860,
+        557
+      ],
+      [
+        823,
+        559
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:0d3caf3010227812:word:0:0:1",
+    "group": "hiertext:0d3caf3010227812",
+    "source_id": "0d3caf3010227812",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      899
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "feedly",
+    "gt": "feedly",
+    "bbox": [
+      452,
+      773,
+      487,
+      790
+    ],
+    "vertices": [
+      [
+        454,
+        773
+      ],
+      [
+        487,
+        777
+      ],
+      [
+        485,
+        790
+      ],
+      [
+        452,
+        785
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:4d23492e51d13220:word:17:0:0",
+    "group": "hiertext:4d23492e51d13220",
+    "source_id": "4d23492e51d13220",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1200,
+      1600
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "XERIC",
+    "gt": "xeric",
+    "bbox": [
+      708,
+      407,
+      855,
+      465
+    ],
+    "vertices": [
+      [
+        709,
+        407
+      ],
+      [
+        855,
+        407
+      ],
+      [
+        855,
+        465
+      ],
+      [
+        708,
+        464
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:aa8844ed36bf40ce:word:25:0:0",
+    "group": "hiertext:aa8844ed36bf40ce",
+    "source_id": "aa8844ed36bf40ce",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1279
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "elho",
+    "gt": "elho",
+    "bbox": [
+      203,
+      400,
+      244,
+      418
+    ],
+    "vertices": [
+      [
+        203,
+        408
+      ],
+      [
+        209,
+        408
+      ],
+      [
+        211,
+        400
+      ],
+      [
+        244,
+        401
+      ],
+      [
+        243,
+        418
+      ],
+      [
+        210,
+        417
+      ],
+      [
+        209,
+        416
+      ],
+      [
+        203,
+        416
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:0967dc193e9a5dfc:word:18:3:0",
+    "group": "hiertext:0967dc193e9a5dfc",
+    "source_id": "0967dc193e9a5dfc",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Crestwood",
+    "gt": "crestwood",
+    "bbox": [
+      250,
+      258,
+      300,
+      278
+    ],
+    "vertices": [
+      [
+        250,
+        270
+      ],
+      [
+        298,
+        258
+      ],
+      [
+        300,
+        266
+      ],
+      [
+        252,
+        278
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:b4687ba1dbfa35c6:word:9:0:0",
+    "group": "hiertext:b4687ba1dbfa35c6",
+    "source_id": "b4687ba1dbfa35c6",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      320,
+      480
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "EOBBY",
+    "gt": "eobby",
+    "bbox": [
+      199,
+      139,
+      272,
+      164
+    ],
+    "vertices": [
+      [
+        201,
+        139
+      ],
+      [
+        272,
+        143
+      ],
+      [
+        271,
+        164
+      ],
+      [
+        199,
+        159
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:08604d1f619f30d3:word:0:0:0",
+    "group": "hiertext:08604d1f619f30d3",
+    "source_id": "08604d1f619f30d3",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1200
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "medidas",
+    "gt": "medidas",
+    "bbox": [
+      1218,
+      226,
+      1420,
+      264
+    ],
+    "vertices": [
+      [
+        1218,
+        228
+      ],
+      [
+        1419,
+        226
+      ],
+      [
+        1420,
+        262
+      ],
+      [
+        1218,
+        264
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:acbfce6cca50abcb:word:2:0:1",
+    "group": "hiertext:acbfce6cca50abcb",
+    "source_id": "acbfce6cca50abcb",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Alphabet",
+    "gt": "alphabet",
+    "bbox": [
+      447,
+      344,
+      503,
+      363
+    ],
+    "vertices": [
+      [
+        447,
+        348
+      ],
+      [
+        501,
+        344
+      ],
+      [
+        503,
+        359
+      ],
+      [
+        448,
+        363
+      ]
+    ],
+    "min_steps": 8,
+    "id": "hiertext:6cdc6e864d9e0943:word:0:4:1",
+    "group": "hiertext:6cdc6e864d9e0943",
+    "source_id": "6cdc6e864d9e0943",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1224
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "med",
+    "gt": "med",
+    "bbox": [
+      346,
+      481,
+      381,
+      494
+    ],
+    "vertices": [
+      [
+        346,
+        481
+      ],
+      [
+        381,
+        481
+      ],
+      [
+        381,
+        494
+      ],
+      [
+        346,
+        494
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:3ca6c06877317d5d:word:33:0:1",
+    "group": "hiertext:3ca6c06877317d5d",
+    "source_id": "3ca6c06877317d5d",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      900
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BAR",
+    "gt": "bar",
+    "bbox": [
+      513,
+      373,
+      565,
+      400
+    ],
+    "vertices": [
+      [
+        515,
+        373
+      ],
+      [
+        565,
+        376
+      ],
+      [
+        563,
+        400
+      ],
+      [
+        513,
+        396
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:4812875fa886caed:word:1:0:1",
+    "group": "hiertext:4812875fa886caed",
+    "source_id": "4812875fa886caed",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1198
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "BRUNO",
+    "gt": "bruno",
+    "bbox": [
+      28,
+      27,
+      354,
+      167
+    ],
+    "vertices": [
+      [
+        28,
+        27
+      ],
+      [
+        354,
+        27
+      ],
+      [
+        354,
+        167
+      ],
+      [
+        28,
+        167
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:b30c7bccddb45f79:word:5:1:0",
+    "group": "hiertext:b30c7bccddb45f79",
+    "source_id": "b30c7bccddb45f79",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1588
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "end.",
+    "gt": "end",
+    "bbox": [
+      92,
+      231,
+      139,
+      257
+    ],
+    "vertices": [
+      [
+        92,
+        239
+      ],
+      [
+        136,
+        231
+      ],
+      [
+        139,
+        250
+      ],
+      [
+        94,
+        257
+      ]
+    ],
+    "min_steps": 3,
+    "id": "hiertext:3b2a32a98412afbd:word:2:11:0",
+    "group": "hiertext:3b2a32a98412afbd",
+    "source_id": "3b2a32a98412afbd",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      612,
+      612
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "LAND",
+    "gt": "land",
+    "bbox": [
+      277,
+      405,
+      316,
+      435
+    ],
+    "vertices": [
+      [
+        285,
+        405
+      ],
+      [
+        316,
+        425
+      ],
+      [
+        309,
+        435
+      ],
+      [
+        277,
+        415
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:53abf7cf53c52044:word:2:0:1",
+    "group": "hiertext:53abf7cf53c52044",
+    "source_id": "53abf7cf53c52044",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1064
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "MINI",
+    "gt": "mini",
+    "bbox": [
+      415,
+      177,
+      463,
+      190
+    ],
+    "vertices": [
+      [
+        415,
+        179
+      ],
+      [
+        462,
+        177
+      ],
+      [
+        463,
+        188
+      ],
+      [
+        415,
+        190
+      ]
+    ],
+    "min_steps": 4,
+    "id": "hiertext:b8057296fa8f593a:word:7:1:0",
+    "group": "hiertext:b8057296fa8f593a",
+    "source_id": "b8057296fa8f593a",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      612,
+      612
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "STICKS",
+    "gt": "sticks",
+    "bbox": [
+      188,
+      494,
+      241,
+      511
+    ],
+    "vertices": [
+      [
+        188,
+        497
+      ],
+      [
+        240,
+        494
+      ],
+      [
+        241,
+        508
+      ],
+      [
+        188,
+        511
+      ]
+    ],
+    "min_steps": 6,
+    "id": "hiertext:3d3cc1a8144b7f86:word:3:0:1",
+    "group": "hiertext:3d3cc1a8144b7f86",
+    "source_id": "3d3cc1a8144b7f86",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      640,
+      640
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Board",
+    "gt": "board",
+    "bbox": [
+      99,
+      406,
+      132,
+      421
+    ],
+    "vertices": [
+      [
+        99,
+        408
+      ],
+      [
+        131,
+        406
+      ],
+      [
+        132,
+        419
+      ],
+      [
+        99,
+        421
+      ]
+    ],
+    "min_steps": 5,
+    "id": "hiertext:7393639d4fc04fe1:word:12:0:0",
+    "group": "hiertext:7393639d4fc04fe1",
+    "source_id": "7393639d4fc04fe1",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "privilegio",
+    "gt": "privilegio",
+    "bbox": [
+      1043,
+      55,
+      1089,
+      71
+    ],
+    "vertices": [
+      [
+        1043,
+        55
+      ],
+      [
+        1089,
+        55
+      ],
+      [
+        1089,
+        71
+      ],
+      [
+        1043,
+        71
+      ]
+    ],
+    "min_steps": 10,
+    "id": "hiertext:8416f75f5da6150c:word:0:208:1",
+    "group": "hiertext:8416f75f5da6150c",
+    "source_id": "8416f75f5da6150c",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1223,
+      1027
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "gt_raw": "Driving",
+    "gt": "driving",
+    "bbox": [
+      927,
+      513,
+      981,
+      542
+    ],
+    "vertices": [
+      [
+        927,
+        527
+      ],
+      [
+        977,
+        513
+      ],
+      [
+        981,
+        529
+      ],
+      [
+        931,
+        542
+      ]
+    ],
+    "min_steps": 7,
+    "id": "hiertext:6dee6dbc4e73aba6:word:5:0:0",
+    "group": "hiertext:6dee6dbc4e73aba6",
+    "source_id": "6dee6dbc4e73aba6",
+    "source": "hiertext_test",
+    "bucket": "word",
+    "expected_size": [
+      1600,
+      1066
+    ],
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4469.png",
+    "group": "wordart15:testA:new4469.png",
+    "source_id": "new4469.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4469.png",
+    "gt_raw": "Love,",
+    "gt": "love",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1361.png",
+    "group": "wordart15:testA:new1361.png",
+    "source_id": "new1361.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1361.png",
+    "gt_raw": "AVG",
+    "gt": "avg",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5462.png",
+    "group": "wordart15:testA:new5462.png",
+    "source_id": "new5462.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5462.png",
+    "gt_raw": "OKAY",
+    "gt": "okay",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5619.png",
+    "group": "wordart15:testA:new5619.png",
+    "source_id": "new5619.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5619.png",
+    "gt_raw": "eat",
+    "gt": "eat",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1689.png",
+    "group": "wordart15:testA:new1689.png",
+    "source_id": "new1689.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1689.png",
+    "gt_raw": "TOUR",
+    "gt": "tour",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3391.png",
+    "group": "wordart15:testA:new3391.png",
+    "source_id": "new3391.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3391.png",
+    "gt_raw": "HAPPY",
+    "gt": "happy",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6369.png",
+    "group": "wordart15:testA:new6369.png",
+    "source_id": "new6369.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6369.png",
+    "gt_raw": "LABS",
+    "gt": "labs",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5967.png",
+    "group": "wordart15:testA:new5967.png",
+    "source_id": "new5967.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5967.png",
+    "gt_raw": "CAROLINA",
+    "gt": "carolina",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3242.png",
+    "group": "wordart15:testA:new3242.png",
+    "source_id": "new3242.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3242.png",
+    "gt_raw": "Hello",
+    "gt": "hello",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1344.png",
+    "group": "wordart15:testA:new1344.png",
+    "source_id": "new1344.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1344.png",
+    "gt_raw": "JESUS",
+    "gt": "jesus",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4538.png",
+    "group": "wordart15:testA:new4538.png",
+    "source_id": "new4538.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4538.png",
+    "gt_raw": "CAFE",
+    "gt": "cafe",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1268.png",
+    "group": "wordart15:testA:new1268.png",
+    "source_id": "new1268.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1268.png",
+    "gt_raw": "City",
+    "gt": "city",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2252.png",
+    "group": "wordart15:testA:new2252.png",
+    "source_id": "new2252.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2252.png",
+    "gt_raw": "Dladse",
+    "gt": "dladse",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4206.png",
+    "group": "wordart15:testA:new4206.png",
+    "source_id": "new4206.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4206.png",
+    "gt_raw": "PUNK",
+    "gt": "punk",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new185.png",
+    "group": "wordart15:testA:new185.png",
+    "source_id": "new185.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new185.png",
+    "gt_raw": "COLLECTION",
+    "gt": "collection",
+    "min_steps": 11,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2464.png",
+    "group": "wordart15:testA:new2464.png",
+    "source_id": "new2464.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2464.png",
+    "gt_raw": "rabbit",
+    "gt": "rabbit",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1985.png",
+    "group": "wordart15:testA:new1985.png",
+    "source_id": "new1985.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1985.png",
+    "gt_raw": "MODELLING",
+    "gt": "modelling",
+    "min_steps": 10,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new921.png",
+    "group": "wordart15:testA:new921.png",
+    "source_id": "new921.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new921.png",
+    "gt_raw": "eggs",
+    "gt": "eggs",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1690.png",
+    "group": "wordart15:testA:new1690.png",
+    "source_id": "new1690.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1690.png",
+    "gt_raw": "Studio",
+    "gt": "studio",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1904.png",
+    "group": "wordart15:testA:new1904.png",
+    "source_id": "new1904.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1904.png",
+    "gt_raw": "SAR",
+    "gt": "sar",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2030.png",
+    "group": "wordart15:testA:new2030.png",
+    "source_id": "new2030.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2030.png",
+    "gt_raw": "NEW",
+    "gt": "new",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1579.png",
+    "group": "wordart15:testA:new1579.png",
+    "source_id": "new1579.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1579.png",
+    "gt_raw": "Diego",
+    "gt": "diego",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3451.png",
+    "group": "wordart15:testA:new3451.png",
+    "source_id": "new3451.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3451.png",
+    "gt_raw": "Love",
+    "gt": "love",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5322.png",
+    "group": "wordart15:testA:new5322.png",
+    "source_id": "new5322.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5322.png",
+    "gt_raw": "WORLD",
+    "gt": "world",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5644.png",
+    "group": "wordart15:testA:new5644.png",
+    "source_id": "new5644.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5644.png",
+    "gt_raw": "FOOD",
+    "gt": "food",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new56.png",
+    "group": "wordart15:testA:new56.png",
+    "source_id": "new56.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new56.png",
+    "gt_raw": "Fanta",
+    "gt": "fanta",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1517.png",
+    "group": "wordart15:testA:new1517.png",
+    "source_id": "new1517.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1517.png",
+    "gt_raw": "Sun",
+    "gt": "sun",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1177.png",
+    "group": "wordart15:testA:new1177.png",
+    "source_id": "new1177.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1177.png",
+    "gt_raw": "Pepper",
+    "gt": "pepper",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1509.png",
+    "group": "wordart15:testA:new1509.png",
+    "source_id": "new1509.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1509.png",
+    "gt_raw": "Your",
+    "gt": "your",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5594.png",
+    "group": "wordart15:testA:new5594.png",
+    "source_id": "new5594.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5594.png",
+    "gt_raw": "Burger",
+    "gt": "burger",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new598.png",
+    "group": "wordart15:testA:new598.png",
+    "source_id": "new598.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new598.png",
+    "gt_raw": "MOTOR",
+    "gt": "motor",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4214.png",
+    "group": "wordart15:testA:new4214.png",
+    "source_id": "new4214.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4214.png",
+    "gt_raw": "Rock",
+    "gt": "rock",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4149.png",
+    "group": "wordart15:testA:new4149.png",
+    "source_id": "new4149.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4149.png",
+    "gt_raw": "DOG",
+    "gt": "dog",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3002.png",
+    "group": "wordart15:testA:new3002.png",
+    "source_id": "new3002.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3002.png",
+    "gt_raw": "HAP",
+    "gt": "hap",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4724.png",
+    "group": "wordart15:testA:new4724.png",
+    "source_id": "new4724.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4724.png",
+    "gt_raw": "LADY.",
+    "gt": "lady",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1943.png",
+    "group": "wordart15:testA:new1943.png",
+    "source_id": "new1943.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1943.png",
+    "gt_raw": "breaking",
+    "gt": "breaking",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6351.png",
+    "group": "wordart15:testA:new6351.png",
+    "source_id": "new6351.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6351.png",
+    "gt_raw": "nekape",
+    "gt": "nekape",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5448.png",
+    "group": "wordart15:testA:new5448.png",
+    "source_id": "new5448.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5448.png",
+    "gt_raw": "TERROR",
+    "gt": "terror",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6272.png",
+    "group": "wordart15:testA:new6272.png",
+    "source_id": "new6272.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6272.png",
+    "gt_raw": "FUN",
+    "gt": "fun",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6242.png",
+    "group": "wordart15:testA:new6242.png",
+    "source_id": "new6242.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6242.png",
+    "gt_raw": "THE",
+    "gt": "the",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1159.png",
+    "group": "wordart15:testA:new1159.png",
+    "source_id": "new1159.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1159.png",
+    "gt_raw": "Back",
+    "gt": "back",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1732.png",
+    "group": "wordart15:testA:new1732.png",
+    "source_id": "new1732.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1732.png",
+    "gt_raw": "PIXAR",
+    "gt": "pixar",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new685.png",
+    "group": "wordart15:testA:new685.png",
+    "source_id": "new685.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new685.png",
+    "gt_raw": "Work",
+    "gt": "work",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4678.png",
+    "group": "wordart15:testA:new4678.png",
+    "source_id": "new4678.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4678.png",
+    "gt_raw": "unaigahsalary",
+    "gt": "unaigahsalary",
+    "min_steps": 13,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5305.png",
+    "group": "wordart15:testA:new5305.png",
+    "source_id": "new5305.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5305.png",
+    "gt_raw": "LOVE",
+    "gt": "love",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new311.png",
+    "group": "wordart15:testA:new311.png",
+    "source_id": "new311.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new311.png",
+    "gt_raw": "SUNSHINE.",
+    "gt": "sunshine",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3133.png",
+    "group": "wordart15:testA:new3133.png",
+    "source_id": "new3133.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3133.png",
+    "gt_raw": "GIRL",
+    "gt": "girl",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new713.png",
+    "group": "wordart15:testA:new713.png",
+    "source_id": "new713.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new713.png",
+    "gt_raw": "S.ea,",
+    "gt": "sea",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new894.png",
+    "group": "wordart15:testA:new894.png",
+    "source_id": "new894.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new894.png",
+    "gt_raw": "More",
+    "gt": "more",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5930.png",
+    "group": "wordart15:testA:new5930.png",
+    "source_id": "new5930.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5930.png",
+    "gt_raw": "Smile",
+    "gt": "smile",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5196.png",
+    "group": "wordart15:testA:new5196.png",
+    "source_id": "new5196.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5196.png",
+    "gt_raw": "NEU",
+    "gt": "neu",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5459.png",
+    "group": "wordart15:testA:new5459.png",
+    "source_id": "new5459.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5459.png",
+    "gt_raw": "PROMISE",
+    "gt": "promise",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5649.png",
+    "group": "wordart15:testA:new5649.png",
+    "source_id": "new5649.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5649.png",
+    "gt_raw": "FISH",
+    "gt": "fish",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new614.png",
+    "group": "wordart15:testA:new614.png",
+    "source_id": "new614.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new614.png",
+    "gt_raw": "BOYS",
+    "gt": "boys",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2.png",
+    "group": "wordart15:testA:new2.png",
+    "source_id": "new2.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2.png",
+    "gt_raw": "HOEK",
+    "gt": "hoek",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4351.png",
+    "group": "wordart15:testA:new4351.png",
+    "source_id": "new4351.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4351.png",
+    "gt_raw": "Bhai",
+    "gt": "bhai",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new201.png",
+    "group": "wordart15:testA:new201.png",
+    "source_id": "new201.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new201.png",
+    "gt_raw": "LOROS",
+    "gt": "loros",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new463.png",
+    "group": "wordart15:testA:new463.png",
+    "source_id": "new463.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new463.png",
+    "gt_raw": "Maxdepy",
+    "gt": "maxdepy",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4306.png",
+    "group": "wordart15:testA:new4306.png",
+    "source_id": "new4306.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4306.png",
+    "gt_raw": "BOYZ",
+    "gt": "boyz",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2419.png",
+    "group": "wordart15:testA:new2419.png",
+    "source_id": "new2419.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2419.png",
+    "gt_raw": "CALL",
+    "gt": "call",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new923.png",
+    "group": "wordart15:testA:new923.png",
+    "source_id": "new923.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new923.png",
+    "gt_raw": "pet",
+    "gt": "pet",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4278.png",
+    "group": "wordart15:testA:new4278.png",
+    "source_id": "new4278.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4278.png",
+    "gt_raw": "Sneaker",
+    "gt": "sneaker",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6583.png",
+    "group": "wordart15:testA:new6583.png",
+    "source_id": "new6583.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6583.png",
+    "gt_raw": "CLEVER",
+    "gt": "clever",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new872.png",
+    "group": "wordart15:testA:new872.png",
+    "source_id": "new872.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new872.png",
+    "gt_raw": "#CRUSH",
+    "gt": "crush",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2100.png",
+    "group": "wordart15:testA:new2100.png",
+    "source_id": "new2100.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2100.png",
+    "gt_raw": "SPACE",
+    "gt": "space",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1952.png",
+    "group": "wordart15:testA:new1952.png",
+    "source_id": "new1952.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1952.png",
+    "gt_raw": "Jobx",
+    "gt": "jobx",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new442.png",
+    "group": "wordart15:testA:new442.png",
+    "source_id": "new442.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new442.png",
+    "gt_raw": "TODAY",
+    "gt": "today",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5301.png",
+    "group": "wordart15:testA:new5301.png",
+    "source_id": "new5301.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5301.png",
+    "gt_raw": "HAPPY",
+    "gt": "happy",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new81.png",
+    "group": "wordart15:testA:new81.png",
+    "source_id": "new81.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new81.png",
+    "gt_raw": "DONUTS",
+    "gt": "donuts",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1295.png",
+    "group": "wordart15:testA:new1295.png",
+    "source_id": "new1295.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1295.png",
+    "gt_raw": "Enjoy!",
+    "gt": "enjoy",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1246.png",
+    "group": "wordart15:testA:new1246.png",
+    "source_id": "new1246.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1246.png",
+    "gt_raw": "SCRATCHY",
+    "gt": "scratchy",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5256.png",
+    "group": "wordart15:testA:new5256.png",
+    "source_id": "new5256.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5256.png",
+    "gt_raw": "JUST",
+    "gt": "just",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1709.png",
+    "group": "wordart15:testA:new1709.png",
+    "source_id": "new1709.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1709.png",
+    "gt_raw": "THE",
+    "gt": "the",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new874.png",
+    "group": "wordart15:testA:new874.png",
+    "source_id": "new874.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new874.png",
+    "gt_raw": "Ciush",
+    "gt": "ciush",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4458.png",
+    "group": "wordart15:testA:new4458.png",
+    "source_id": "new4458.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4458.png",
+    "gt_raw": "Organic",
+    "gt": "organic",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3668.png",
+    "group": "wordart15:testA:new3668.png",
+    "source_id": "new3668.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3668.png",
+    "gt_raw": "friend",
+    "gt": "friend",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4397.png",
+    "group": "wordart15:testA:new4397.png",
+    "source_id": "new4397.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4397.png",
+    "gt_raw": "Beauty",
+    "gt": "beauty",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3662.png",
+    "group": "wordart15:testA:new3662.png",
+    "source_id": "new3662.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3662.png",
+    "gt_raw": "take",
+    "gt": "take",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3655.png",
+    "group": "wordart15:testA:new3655.png",
+    "source_id": "new3655.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3655.png",
+    "gt_raw": "dog",
+    "gt": "dog",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new584.png",
+    "group": "wordart15:testA:new584.png",
+    "source_id": "new584.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new584.png",
+    "gt_raw": "NEVER",
+    "gt": "never",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2667.png",
+    "group": "wordart15:testA:new2667.png",
+    "source_id": "new2667.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2667.png",
+    "gt_raw": "Cherry",
+    "gt": "cherry",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4405.png",
+    "group": "wordart15:testA:new4405.png",
+    "source_id": "new4405.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4405.png",
+    "gt_raw": "Barbie",
+    "gt": "barbie",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6389.png",
+    "group": "wordart15:testA:new6389.png",
+    "source_id": "new6389.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6389.png",
+    "gt_raw": "CREATE",
+    "gt": "create",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5297.png",
+    "group": "wordart15:testA:new5297.png",
+    "source_id": "new5297.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5297.png",
+    "gt_raw": "party",
+    "gt": "party",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5531.png",
+    "group": "wordart15:testA:new5531.png",
+    "source_id": "new5531.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5531.png",
+    "gt_raw": "hotel",
+    "gt": "hotel",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1275.png",
+    "group": "wordart15:testA:new1275.png",
+    "source_id": "new1275.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1275.png",
+    "gt_raw": "birdhouse",
+    "gt": "birdhouse",
+    "min_steps": 9,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4716.png",
+    "group": "wordart15:testA:new4716.png",
+    "source_id": "new4716.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4716.png",
+    "gt_raw": "CANDY",
+    "gt": "candy",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5557.png",
+    "group": "wordart15:testA:new5557.png",
+    "source_id": "new5557.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5557.png",
+    "gt_raw": "coFFee",
+    "gt": "coffee",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new743.png",
+    "group": "wordart15:testA:new743.png",
+    "source_id": "new743.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new743.png",
+    "gt_raw": "puRse",
+    "gt": "purse",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1846.png",
+    "group": "wordart15:testA:new1846.png",
+    "source_id": "new1846.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1846.png",
+    "gt_raw": "Concert",
+    "gt": "concert",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new244.png",
+    "group": "wordart15:testA:new244.png",
+    "source_id": "new244.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new244.png",
+    "gt_raw": "NinE",
+    "gt": "nine",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5237.png",
+    "group": "wordart15:testA:new5237.png",
+    "source_id": "new5237.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5237.png",
+    "gt_raw": "FOOD",
+    "gt": "food",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2668.png",
+    "group": "wordart15:testA:new2668.png",
+    "source_id": "new2668.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2668.png",
+    "gt_raw": "Cherry",
+    "gt": "cherry",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3700.png",
+    "group": "wordart15:testA:new3700.png",
+    "source_id": "new3700.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3700.png",
+    "gt_raw": "MARS",
+    "gt": "mars",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1187.png",
+    "group": "wordart15:testA:new1187.png",
+    "source_id": "new1187.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1187.png",
+    "gt_raw": "pumpkins",
+    "gt": "pumpkins",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1491.png",
+    "group": "wordart15:testA:new1491.png",
+    "source_id": "new1491.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1491.png",
+    "gt_raw": "Fabulous",
+    "gt": "fabulous",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5996.png",
+    "group": "wordart15:testA:new5996.png",
+    "source_id": "new5996.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5996.png",
+    "gt_raw": "Yat",
+    "gt": "yat",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new750.png",
+    "group": "wordart15:testA:new750.png",
+    "source_id": "new750.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new750.png",
+    "gt_raw": "GRANNY",
+    "gt": "granny",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2245.png",
+    "group": "wordart15:testA:new2245.png",
+    "source_id": "new2245.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2245.png",
+    "gt_raw": "HEi!",
+    "gt": "hei",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1477.png",
+    "group": "wordart15:testA:new1477.png",
+    "source_id": "new1477.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1477.png",
+    "gt_raw": "SHACK",
+    "gt": "shack",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6158.png",
+    "group": "wordart15:testA:new6158.png",
+    "source_id": "new6158.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6158.png",
+    "gt_raw": "gymR",
+    "gt": "gymr",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new108.png",
+    "group": "wordart15:testA:new108.png",
+    "source_id": "new108.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new108.png",
+    "gt_raw": "LocoR",
+    "gt": "locor",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new715.png",
+    "group": "wordart15:testA:new715.png",
+    "source_id": "new715.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new715.png",
+    "gt_raw": "BaIG",
+    "gt": "baig",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new60.png",
+    "group": "wordart15:testA:new60.png",
+    "source_id": "new60.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new60.png",
+    "gt_raw": "ROLL",
+    "gt": "roll",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5938.png",
+    "group": "wordart15:testA:new5938.png",
+    "source_id": "new5938.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5938.png",
+    "gt_raw": "DOG",
+    "gt": "dog",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1121.png",
+    "group": "wordart15:testA:new1121.png",
+    "source_id": "new1121.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1121.png",
+    "gt_raw": "icon",
+    "gt": "icon",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5754.png",
+    "group": "wordart15:testA:new5754.png",
+    "source_id": "new5754.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5754.png",
+    "gt_raw": "sushi",
+    "gt": "sushi",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1905.png",
+    "group": "wordart15:testA:new1905.png",
+    "source_id": "new1905.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1905.png",
+    "gt_raw": "wizard",
+    "gt": "wizard",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1736.png",
+    "group": "wordart15:testA:new1736.png",
+    "source_id": "new1736.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1736.png",
+    "gt_raw": "Gaga",
+    "gt": "gaga",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4186.png",
+    "group": "wordart15:testA:new4186.png",
+    "source_id": "new4186.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4186.png",
+    "gt_raw": "Day",
+    "gt": "day",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2243.png",
+    "group": "wordart15:testA:new2243.png",
+    "source_id": "new2243.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2243.png",
+    "gt_raw": "TAKKEP",
+    "gt": "takkep",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new406.png",
+    "group": "wordart15:testA:new406.png",
+    "source_id": "new406.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new406.png",
+    "gt_raw": "BAG",
+    "gt": "bag",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4450.png",
+    "group": "wordart15:testA:new4450.png",
+    "source_id": "new4450.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4450.png",
+    "gt_raw": "UNIVERSAL",
+    "gt": "universal",
+    "min_steps": 9,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5662.png",
+    "group": "wordart15:testA:new5662.png",
+    "source_id": "new5662.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5662.png",
+    "gt_raw": "BAR",
+    "gt": "bar",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new981.png",
+    "group": "wordart15:testA:new981.png",
+    "source_id": "new981.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new981.png",
+    "gt_raw": "TWO",
+    "gt": "two",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new481.png",
+    "group": "wordart15:testA:new481.png",
+    "source_id": "new481.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new481.png",
+    "gt_raw": "Milk",
+    "gt": "milk",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1105.png",
+    "group": "wordart15:testA:new1105.png",
+    "source_id": "new1105.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1105.png",
+    "gt_raw": "RESEL",
+    "gt": "resel",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2846.png",
+    "group": "wordart15:testA:new2846.png",
+    "source_id": "new2846.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2846.png",
+    "gt_raw": "Nice",
+    "gt": "nice",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new573.png",
+    "group": "wordart15:testA:new573.png",
+    "source_id": "new573.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new573.png",
+    "gt_raw": "McNugget",
+    "gt": "mcnugget",
+    "min_steps": 9,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5300.png",
+    "group": "wordart15:testA:new5300.png",
+    "source_id": "new5300.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5300.png",
+    "gt_raw": "HERE",
+    "gt": "here",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5937.png",
+    "group": "wordart15:testA:new5937.png",
+    "source_id": "new5937.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5937.png",
+    "gt_raw": "WITH",
+    "gt": "with",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1599.png",
+    "group": "wordart15:testA:new1599.png",
+    "source_id": "new1599.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1599.png",
+    "gt_raw": ".RED",
+    "gt": "red",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new3354.png",
+    "group": "wordart15:testA:new3354.png",
+    "source_id": "new3354.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new3354.png",
+    "gt_raw": "HAPPY",
+    "gt": "happy",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new601.png",
+    "group": "wordart15:testA:new601.png",
+    "source_id": "new601.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new601.png",
+    "gt_raw": "Champs",
+    "gt": "champs",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6733.png",
+    "group": "wordart15:testA:new6733.png",
+    "source_id": "new6733.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6733.png",
+    "gt_raw": "NOTCH",
+    "gt": "notch",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new4222.png",
+    "group": "wordart15:testA:new4222.png",
+    "source_id": "new4222.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new4222.png",
+    "gt_raw": "BEAR",
+    "gt": "bear",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5235.png",
+    "group": "wordart15:testA:new5235.png",
+    "source_id": "new5235.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5235.png",
+    "gt_raw": "Rock'n",
+    "gt": "rockn",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5242.png",
+    "group": "wordart15:testA:new5242.png",
+    "source_id": "new5242.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5242.png",
+    "gt_raw": "HAPPY",
+    "gt": "happy",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2899.png",
+    "group": "wordart15:testA:new2899.png",
+    "source_id": "new2899.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2899.png",
+    "gt_raw": "BABY",
+    "gt": "baby",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1396.png",
+    "group": "wordart15:testA:new1396.png",
+    "source_id": "new1396.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1396.png",
+    "gt_raw": "Burder",
+    "gt": "burder",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5896.png",
+    "group": "wordart15:testA:new5896.png",
+    "source_id": "new5896.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5896.png",
+    "gt_raw": "New",
+    "gt": "new",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5413.png",
+    "group": "wordart15:testA:new5413.png",
+    "source_id": "new5413.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5413.png",
+    "gt_raw": "STOMPY",
+    "gt": "stompy",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new989.png",
+    "group": "wordart15:testA:new989.png",
+    "source_id": "new989.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new989.png",
+    "gt_raw": "KEEPON",
+    "gt": "keepon",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new6742.png",
+    "group": "wordart15:testA:new6742.png",
+    "source_id": "new6742.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new6742.png",
+    "gt_raw": "Room",
+    "gt": "room",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1442.png",
+    "group": "wordart15:testA:new1442.png",
+    "source_id": "new1442.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1442.png",
+    "gt_raw": "DONER",
+    "gt": "doner",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1274.png",
+    "group": "wordart15:testA:new1274.png",
+    "source_id": "new1274.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1274.png",
+    "gt_raw": "FLUXOS",
+    "gt": "fluxos",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1496.png",
+    "group": "wordart15:testA:new1496.png",
+    "source_id": "new1496.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1496.png",
+    "gt_raw": "Shamrock",
+    "gt": "shamrock",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new605.png",
+    "group": "wordart15:testA:new605.png",
+    "source_id": "new605.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new605.png",
+    "gt_raw": "1989",
+    "gt": "1989",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1267.png",
+    "group": "wordart15:testA:new1267.png",
+    "source_id": "new1267.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1267.png",
+    "gt_raw": "The",
+    "gt": "the",
+    "min_steps": 3,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2156.png",
+    "group": "wordart15:testA:new2156.png",
+    "source_id": "new2156.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2156.png",
+    "gt_raw": "Attractive",
+    "gt": "attractive",
+    "min_steps": 11,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1551.png",
+    "group": "wordart15:testA:new1551.png",
+    "source_id": "new1551.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1551.png",
+    "gt_raw": "SNOW",
+    "gt": "snow",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5304.png",
+    "group": "wordart15:testA:new5304.png",
+    "source_id": "new5304.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5304.png",
+    "gt_raw": "Christmas",
+    "gt": "christmas",
+    "min_steps": 9,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new607.png",
+    "group": "wordart15:testA:new607.png",
+    "source_id": "new607.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new607.png",
+    "gt_raw": "World",
+    "gt": "world",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new706.png",
+    "group": "wordart15:testA:new706.png",
+    "source_id": "new706.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new706.png",
+    "gt_raw": "Suspend",
+    "gt": "suspend",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new2660.png",
+    "group": "wordart15:testA:new2660.png",
+    "source_id": "new2660.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new2660.png",
+    "gt_raw": "Bear",
+    "gt": "bear",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new80.png",
+    "group": "wordart15:testA:new80.png",
+    "source_id": "new80.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new80.png",
+    "gt_raw": "GIRAFFE",
+    "gt": "giraffe",
+    "min_steps": 8,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1542.png",
+    "group": "wordart15:testA:new1542.png",
+    "source_id": "new1542.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1542.png",
+    "gt_raw": "Amazing",
+    "gt": "amazing",
+    "min_steps": 7,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new5565.png",
+    "group": "wordart15:testA:new5565.png",
+    "source_id": "new5565.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new5565.png",
+    "gt_raw": "NiNE",
+    "gt": "nine",
+    "min_steps": 4,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new358.png",
+    "group": "wordart15:testA:new358.png",
+    "source_id": "new358.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new358.png",
+    "gt_raw": "1998",
+    "gt": "1998",
+    "min_steps": 5,
+    "partition": "final_holdout"
+  },
+  {
+    "id": "wordart15:testA:new1564.png",
+    "group": "wordart15:testA:new1564.png",
+    "source_id": "new1564.png",
+    "source": "wordart15_testA",
+    "bucket": "artistic",
+    "archive_path": "images/new1564.png",
+    "gt_raw": "Savour",
+    "gt": "savour",
+    "min_steps": 6,
+    "partition": "final_holdout"
+  }
+]

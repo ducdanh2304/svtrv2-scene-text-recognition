@@ -1,0 +1,39 @@
+{
+  "scope": "Fresh selected official test crops; exact registry and source-ID exclusion only. Upstream checkpoint exposure and near-duplicates not certified. WordArt is crop-level identity only.",
+  "planned": {
+    "long_56_100": 50,
+    "long_26_55": 100,
+    "word": 150,
+    "artistic": 150
+  },
+  "coverage_complete": false,
+  "selection_protocol": "V2_all_eligible_source_groups_before_hash_filtered_selection",
+  "accepted_counts": {
+    "word": 300,
+    "long_56_100": 6,
+    "long_26_55": 104,
+    "artistic": 300
+  },
+  "n": 710,
+  "groups": 355,
+  "issues": 0,
+  "selection_seed": "CS406_FINAL_ACCEPT_20261207_V1:",
+  "files": {
+    "manifest.jsonl": "fb89ec60a4186cebfdae99cf4f1f8ab5964f7b8c78f34fdb9628905dfccfff12",
+    "labels.jsonl": "7de5eae728774cbd48644fe20b21eeadf2dc1dabc16eb0b9ea4f2d6f70da53ed",
+    "blind_manifest.jsonl": "c192e5650f6c1b8286f6a616dbdf9038aa719d3d89b7c071df9c80ba4ddb00ed",
+    "plan.json": "f8dfdb393691ed8af202599c856e9b27d22d97abcb753cbb62b3c3635359ee68",
+    "issues.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reserve_screen.json": "cd62fd36b67daa380c0df2bea45e933581f579ac6aecc4a79882686a9f7a4055"
+  },
+  "downloads": {
+    "/tmp/cs406_joint_r16d5_20261207T021548Z/final_downloads/hiertext_test.jsonl.gz": "8a8f6cb6dd706b457b822634e9f19b7f51cc9813729d57401a3bb6ea45abd438",
+    "/tmp/cs406_joint_r16d5_20261207T021548Z/final_downloads/wordart_testA_labels.txt": "ad9e6557fc385d1f71c6738d6ce4d0835dd745eb5268202f8ab2984c2b6bc0ca",
+    "/tmp/cs406_joint_r16d5_20261207T021548Z/final_downloads/hiertext_test.tgz": "3ad9bbaad4e03df33898700febac701fe7aa6bcc88fc14634dfb6e9b007a97df",
+    "/tmp/cs406_joint_r16d5_20261207T021548Z/final_downloads/wordart_testA.zip": "39e0e71f71afa79983ab09908b4ce4bac42afbb7827b3e5f924cd9fb37209989"
+  },
+  "known_hiertext_ids": 1000,
+  "known_wordart_basenames": 900,
+  "reference_crop_count": 18546,
+  "reference_source_count": 5828
+}

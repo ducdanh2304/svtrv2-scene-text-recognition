@@ -1,0 +1,14 @@
+{
+  "n": 8,
+  "keys": [
+    "hiertext:00077e330dbb3c57:word:5:2:0::blur_moderate",
+    "hiertext:00077e330dbb3c57:word:5:2:0::clean",
+    "hiertext:0315a15ad51043c9:line:47:0::blur_moderate",
+    "hiertext:0315a15ad51043c9:line:47:0::clean",
+    "hiertext:13f5caa2ebb9e2c6:line:20:0::blur_moderate",
+    "hiertext:13f5caa2ebb9e2c6:line:20:0::clean",
+    "wordart15:testA:new108.png::blur_moderate",
+    "wordart15:testA:new108.png::clean"
+  ],
+  "passed": true
+}

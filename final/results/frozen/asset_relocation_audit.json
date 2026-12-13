@@ -1,0 +1,48 @@
+{
+  "reference_root": "/tmp/cs406_joint_r16d2_20261204T024729Z/E2E_final",
+  "current_root": "/tmp/cs406_joint_r16d5_20261210T101451Z/E2E_final",
+  "assets": {
+    "official_checkpoint": {
+      "mode": "exact_bytes",
+      "actual_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+      "reference_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+      "expected_sha256": "684f23bc3a2b1f724cadfd275e1a185456dd51b5e56c8830780d1998e90f77f6",
+      "path_replacements": 0
+    },
+    "official_config": {
+      "mode": "exact_bytes",
+      "actual_sha256": "f1ab35a0f5e44d3c24c940cdf1a07404068ad9191bad9fe232ad4fcf38bbbe29",
+      "reference_sha256": "f1ab35a0f5e44d3c24c940cdf1a07404068ad9191bad9fe232ad4fcf38bbbe29",
+      "expected_sha256": "f1ab35a0f5e44d3c24c940cdf1a07404068ad9191bad9fe232ad4fcf38bbbe29",
+      "path_replacements": 0
+    },
+    "r3_checkpoint": {
+      "mode": "exact_bytes",
+      "actual_sha256": "444fe69c2866c11f624a1f9c01ba4f547b52069f89979082114bf66e2f55b7e9",
+      "reference_sha256": "444fe69c2866c11f624a1f9c01ba4f547b52069f89979082114bf66e2f55b7e9",
+      "expected_sha256": "444fe69c2866c11f624a1f9c01ba4f547b52069f89979082114bf66e2f55b7e9",
+      "path_replacements": 0
+    },
+    "r3_config": {
+      "mode": "workspace_prefix_only",
+      "actual_sha256": "57d6097ef5b0d408a41fd492fb7761f9b0ce8691f213d6614ba81953ae9e9f7b",
+      "reference_sha256": "0893391054002b55f5cba61eebb0f84629fad57bcced76b5a1894ad97af2e66f",
+      "expected_sha256": "0893391054002b55f5cba61eebb0f84629fad57bcced76b5a1894ad97af2e66f",
+      "path_replacements": 2
+    },
+    "waterec_checkpoint": {
+      "mode": "exact_bytes",
+      "actual_sha256": "cdc3e33a61a08a1fb7f00cb3054cd74a9259863830869d7546ec5e2bc8714801",
+      "reference_sha256": "cdc3e33a61a08a1fb7f00cb3054cd74a9259863830869d7546ec5e2bc8714801",
+      "expected_sha256": "cdc3e33a61a08a1fb7f00cb3054cd74a9259863830869d7546ec5e2bc8714801",
+      "path_replacements": 0
+    },
+    "waterec_config": {
+      "mode": "workspace_prefix_only",
+      "actual_sha256": "0401a629bfab54038b89949fda53cac41ff435cb6d80008c2556dbeae4980957",
+      "reference_sha256": "c047820ae72d85e534ed9731a98e5d433389a66a70cc309c341b246d0a37a99d",
+      "expected_sha256": "c047820ae72d85e534ed9731a98e5d433389a66a70cc309c341b246d0a37a99d",
+      "path_replacements": 2
+    }
+  }
+}

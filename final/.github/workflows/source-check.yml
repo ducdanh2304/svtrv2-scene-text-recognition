@@ -1,0 +1,13 @@
+name: Source integrity and CPU audit
+on: [push, pull_request]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/verify_source.py
+      - run: pip install -r requirements-audit.txt
+      - run: python results/audit/verify_release.py results/evidence/CS406_ADAPTER_ABLATION_20261210T101451Z.zip audit_recheck
