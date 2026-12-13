@@ -1,0 +1,10 @@
+test_ar_repeat_scope_and_support (__main__.Tests.test_ar_repeat_scope_and_support) ... ok
+test_ast_identical (__main__.Tests.test_ast_identical) ... ok
+test_manifest (__main__.Tests.test_manifest) ... ok
+test_parity (__main__.Tests.test_parity) ... ok
+test_restore_on_exception (__main__.Tests.test_restore_on_exception) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.014s
+
+OK
